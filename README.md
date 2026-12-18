@@ -58,19 +58,19 @@ For GPU, install the matching `torch`/`torchvision` build from pytorch.org first
 The Mask R-CNN weights (`best.pth`, 184 MB) are larger than GitHub's 100 MB file
 limit and are distributed separately:
 
-- **Download:** [best.pth (release v1.0)](https://github.com/670710127/AUCC_SU_2027/releases/download/v1.0/best.pth)
-- Size 183,895,165 bytes
+- **Download:** [best.pth.zip (release v1.0)](https://github.com/670710127/AUCC_SU_2027/releases/download/v1.0/best.pth.zip) (zip of `best.pth`)
+- `best.pth` (after unzip): 183,895,165 bytes
 - MD5 `5ea783fe94f71ae09dda41ea8cab5b69`
 - SHA-256 `010eb7c03145a5039d123407d41143e6ff88b4a721b40199c0f58ad821a8160f`
 
 Place the file at `final/seg/weights/best.pth`, e.g.
 
 ```bash
-curl -L -o final/seg/weights/best.pth https://github.com/670710127/AUCC_SU_2027/releases/download/v1.0/best.pth
+curl -L -o best.pth.zip https://github.com/670710127/AUCC_SU_2027/releases/download/v1.0/best.pth.zip
+unzip best.pth.zip -d final/seg/weights/
 ```
 
- It is read together with
-`final/seg/weights/model_config.json`.
+It is read together with `final/seg/weights/model_config.json`.
 
 ## Quick start (inference)
 
