@@ -1,0 +1,61 @@
+image_id,condition,column_det_status,n_headers,n_lines,n_fallback,divider_err_norm,ms,headers
+LINE_ALBUM_กระดาน_261210_1_mixed0001,normal,ok,5,5,0,0.0016933529120394491,347.69752800002607,Backlog:Backlog|Todo:Todo|Doing:Doing|Review:Revler|Done:Done
+LINE_ALBUM_กระดาน_261210_1_mixed0007,normal,ok,5,7,0,0.0027034919119545042,332.7651119998336,Backlog:Backlog|Todo:Todo|Doing:Doing|Review:Revlenv|Done:Done
+LINE_ALBUM_กระดาน_261210_1_mixed0011,tilted,ok,5,7,0,0.0026902402494819334,338.51608800023314,Backlog:Backlog|Todo:Todo|Doing:Doing|Review:Revler|Done:Done
+LINE_ALBUM_กระดาน_261210_1_mixed0018,combined,ok,5,6,0,0.001407543962457276,338.65914599982716,Backlog:Backlog|Todo:Todo|Doing:Doing|Review:RevlerJ|Done:one
+LINE_ALBUM_กระดาน_261210_1_mixed0021,bright,failed,1,0,0,,243.3462479998525,Backlog:Back loq
+LINE_ALBUM_กระดาน_261210_1_mixed0028,uneven_shadow,partial,5,1,3,0.005629213152394681,333.3035440000458,Backlog:Backlog|Todo:Todo|Doing:Doino|Review:Revlerv|Done:Done
+LINE_ALBUM_กระดาน_261210_1_mixed0031,normal,ok,5,5,0,0.0015911362390712454,333.5295909996603,Backlog:Backlog|Todo:Tooo|Doing:Doing|Review:Revler|Done:Done
+LINE_ALBUM_กระดาน_261210_1_mixed0040,uneven_shadow,partial,5,1,3,0.005270867936659471,329.0403280002465,Backlog:Backlog|Todo:Todo|Doing:Doino |Review:Revler/|Done:Done
+LINE_ALBUM_กระดาน_261210_1_mixed0042,combined,ok,5,5,0,0.0025697985684150935,341.1496389999229,Backlog:Backlog|Todo:Todo|Doing:Doino|Review:RevlerJ|Done:Done
+LINE_ALBUM_กระดาน_261210_1_mixed0048,combined,partial,5,2,2,0.0036309503514317986,326.28655500002424,Backlog:Back log|Todo:Todo|Doing:Doing|Review:RevlenJ|Done:Done
+LINE_ALBUM_กระดาน_261210_1_mixed0052,uneven_shadow,partial,5,3,1,0.0019438342352522853,327.20506900022883,Backlog:Backlog|Todo:Todo|Doing:Doing|Review:RevlerJ|Done:Done
+LINE_ALBUM_กระดาน_261210_1_mixed0056,low_light,ok,5,5,0,0.0016472849568076736,331.9473840001592,Backlog:Backloa|Todo:Todo|Doing:Doino|Review:RevlenJ|Done:Done
+LINE_ALBUM_กระดาน_261210_2_mixed0005,tilted,ok,5,5,0,0.006065927555856462,341.0804659997666,Backlog:pack log|Todo:Todo|Doing:Doing|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_2_mixed0006,combined,ok,5,5,0,0.005967423983936638,333.51462300015555,Backlog:pack log|Todo:Todo|Doing:Doing|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_2_mixed0014,low_light,ok,5,5,0,0.005643891324922802,343.98377000024993,Backlog:pack loc|Todo:Todo|Doing:Doing|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_2_mixed0019,normal,ok,5,5,0,0.005926470614505984,347.65747300025396,Backlog:pack loc|Todo:Todo|Doing:Doing|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_2_mixed0024,combined,ok,5,5,0,0.006220356992205099,347.9864699997961,Backlog:pack loc|Todo:Todo|Doing:Doing|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_2_mixed0029,tilted,ok,5,5,0,0.006149160095623038,352.04066799997236,Backlog:pack loc|Todo:Todo|Doing:Doing|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_2_mixed0034,uneven_shadow,ok,5,5,0,0.007842349356804326,348.42313900026056,Backlog:pack loc|Todo:Todo|Doing:Doing|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_2_mixed0038,low_light,ok,5,5,0,0.005735467836671874,343.2633080001324,Backlog:pack loc|Todo:Todo|Doing:Doing|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_2_mixed0044,low_light,ok,5,5,0,0.0055117807253934024,344.7003010001026,Backlog:pack loc|Todo:Todo|Doing:Doing|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_2_mixed0049,normal,ok,5,5,0,0.006035905966542163,345.7707869997648,Backlog:pack loc|Todo:Todo|Doing:Doing|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_2_mixed0051,bright,ok,5,5,0,0.005801271672897464,340.6108240001231,Backlog:Pack loq|Todo:Todo|Doing:Doing|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_2_mixed0057,bright,ok,5,5,0,0.006325431015232686,330.48632500003805,Backlog:Pack loc|Todo:Todo|Doing:Doing|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_3_mixed0002,low_light,ok,5,6,0,0.0026085752286040733,377.93669400025465,Backlog:Back!|Todo:Todo|Doing:Doing|Review:Revien|Done:Done
+LINE_ALBUM_กระดาน_261210_3_mixed0008,low_light,ok,5,5,0,0.003027284591811276,347.22519000024477,Backlog:Back!|Todo:Todo|Doing:Doing|Review:Revien|Done:Done
+LINE_ALBUM_กระดาน_261210_3_mixed0015,bright,ok,5,7,0,0.004356690599736155,349.9136750001526,Backlog:Back|Todo:Todo|Doing:Doirg|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_3_mixed0020,low_light,ok,5,6,0,0.004522932445549233,366.40287199998056,Backlog:Back!|Todo:Todo|Doing:Doing|Review:Revien|Done:Done
+LINE_ALBUM_กระดาน_261210_3_mixed0025,normal,ok,5,7,0,0.004349933499428652,348.0675420000807,Backlog:Back|Todo:Todo|Doing:Doing|Review:Revien|Done:Done
+LINE_ALBUM_กระดาน_261210_3_mixed0026,low_light,ok,5,6,0,0.003565928114845938,341.2096029996974,Backlog:Backloq|Todo:Todo|Doing:Doing|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_3_mixed0032,low_light,ok,5,5,0,0.002336618666723752,359.2555810000704,Backlog:Backloa|Todo:Todo|Doing:Doing|Review:Revien|Done:Done
+LINE_ALBUM_กระดาน_261210_3_mixed0037,normal,ok,5,6,0,0.002972923429342138,368.82476500022676,Backlog:Backbg|Todo:Todo|Doing:Doirg|Review:Revien|Done:Done
+LINE_ALBUM_กระดาน_261210_3_mixed0043,normal,ok,5,5,0,0.0025110655880282765,337.6437940000869,Backlog:Backbz|Todo:Todo|Doing:Doing|Review:Revien|Done:Done
+LINE_ALBUM_กระดาน_261210_3_mixed0047,tilted,ok,5,6,0,0.0020454466284256824,347.0099890000711,Backlog:Backbz|Todo:Todo|Doing:Doirg|Review:Peview|Done:Done
+LINE_ALBUM_กระดาน_261210_3_mixed0054,combined,ok,5,6,0,0.0027381978211362306,336.7571140001928,Backlog:Backbz|Todo:Todlo|Doing:Doing|Review:Revien|Done:Done
+LINE_ALBUM_กระดาน_261210_3_mixed0060,combined,partial,4,5,0,0.0035288223924929145,339.1578529999606,Todo:Todb|Doing:Doinj|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_4_mixed0003,bright,ok,5,6,0,0.0031659714405072297,417.3742480002147,Backlog:Bock log|Todo:Toco|Doing:Doing|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_4_mixed0009,bright,ok,5,7,0,0.0033983079971930475,437.1581730001708,Backlog:Bock log|Todo:Toao|Doing:Doing|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_4_mixed0012,combined,ok,5,7,0,0.0037459400162040903,430.37225099988063,Backlog:back log|Todo:Todo|Doing:Doing|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_4_mixed0017,tilted,ok,5,6,0,0.0035855850310826626,451.68918199988184,Backlog:Bock log|Todo:Todb|Doing:Doig|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_4_mixed0023,tilted,ok,5,6,0,0.0029703051427997914,416.27728699995714,Backlog:back log|Todo:Todo|Doing:Doing|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_4_mixed0030,combined,ok,5,6,0,0.002318198253195486,408.36914499959676,Backlog:bocklog|Todo:Todo|Doing:Doing|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_4_mixed0035,tilted,ok,5,6,0,0.00384065292951911,415.28311599995504,Backlog:Bock log|Todo:Todo|Doing:Doing|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_4_mixed0036,combined,ok,5,6,0,0.00354108432167672,413.4707180000987,Backlog:Back log|Todo:Toco|Doing:Doig|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_4_mixed0045,bright,ok,5,5,0,0.0033200194203198558,424.53579700031696,Backlog:back log|Todo:Toco|Doing:Doig|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_4_mixed0046,uneven_shadow,partial,4,7,0,0.003657906074967689,418.75604000006206,Backlog:Bockltg|Doing:Doing|Review:Reviewv|Done:Done
+LINE_ALBUM_กระดาน_261210_4_mixed0053,tilted,ok,5,6,0,0.0035525050266466103,417.5895789999231,Backlog:Bock log|Todo:Toco|Doing:Doing|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_4_mixed0059,tilted,ok,5,7,0,0.003637129973709171,416.937930000131,Backlog:Bock log|Todo:Toco|Doing:Doing|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_5_mixed0004,uneven_shadow,partial,5,4,1,0.003368638821693923,357.2674389997701,Backlog:Backlod|Todo:Todof|Doing:Doinq|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_5_mixed0010,uneven_shadow,partial,4,0,4,0.012694651320243727,317.66944499986494,Backlog:Dackloc|Todo:Todot|Doing:Doiac|Review:Reviet
+LINE_ALBUM_กระดาน_261210_5_mixed0013,normal,ok,5,5,0,0.003018989380215292,349.85073400002875,Backlog:Backloq|Todo:Todol|Doing:Doinq|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_5_mixed0016,uneven_shadow,partial,5,1,4,0.015402843601895746,327.92790199982846,Backlog:Dackloc|Todo:Todof|Doing:Doinq|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_5_mixed0022,uneven_shadow,partial,5,2,3,0.011306376015245333,328.1882940000287,Backlog:Backloc|Todo:Todof|Doing:Doinq|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_5_mixed0027,bright,ok,5,5,0,0.0027437956715616737,335.7090659997084,Backlog:Dackloc|Todo:Todol|Doing:Doinc|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_5_mixed0033,bright,ok,5,5,0,0.004077854483025452,327.5384359999407,Backlog:Backloa|Todo:Todof|Doing:Doinq|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_5_mixed0039,bright,ok,5,6,0,0.0016418199259922478,360.41969799998697,Backlog:Backloq|Todo:Todof|Doing:Doinq|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_5_mixed0041,tilted,ok,5,5,0,0.0030192789654775046,331.12160400014545,Backlog:Dackloq|Todo:Todof|Doing:Doinq|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_5_mixed0050,low_light,ok,5,5,0,0.0032806961647218213,381.26821200012273,Backlog:Backlod|Todo:Todof|Doing:Doinq|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_5_mixed0055,normal,ok,5,5,0,0.003018989380215292,328.6226899999747,Backlog:Backloq|Todo:Todof|Doing:Doinq|Review:Review|Done:Done
+LINE_ALBUM_กระดาน_261210_5_mixed0058,uneven_shadow,ok,5,5,0,0.0016687027170233376,322.2417779998068,Backlog:Dackloc|Todo:Todof|Doing:Doinq|Review:Review|Done:Done

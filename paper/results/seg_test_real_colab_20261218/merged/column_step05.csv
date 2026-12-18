@@ -1,0 +1,17 @@
+﻿run,Unnamed: 0,step 05 (GT masks)
+20261218_1519_test_real,images,23.0
+20261218_1519_test_real,status ok %,86.95652173913044
+20261218_1519_test_real,status failed %,0.0
+20261218_1519_test_real,headers found (of 5),4.869565217391305
+20261218_1519_test_real,divider fallback / image,0.0
+20261218_1519_test_real,divider error (% width),0.4250316446380737
+20261218_1519_test_real,time ms,388.8044721739176
+20261218_1519_test_real,notes,461.0
+20261218_1519_test_real,Column Accuracy,0.93058568329718
+20261218_1519_test_real,ambiguous %,1.084598698481562
+20261218_1519_test_real,unassigned %,5.856832971800434
+20261218_1519_test_real,acc Backlog,0.8476190476190476
+20261218_1519_test_real,acc Todo,1.0
+20261218_1519_test_real,acc Doing,1.0
+20261218_1519_test_real,acc Review,1.0
+20261218_1519_test_real,acc Done,0.9310344827586208

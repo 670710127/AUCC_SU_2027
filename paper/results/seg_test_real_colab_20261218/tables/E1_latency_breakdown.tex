@@ -1,0 +1,13 @@
+\begin{table}
+\caption{Mean latency per stage (ms)}
+\label{tab:E1_latency_breakdown}
+\begin{tabular}{lrrrrr}
+\toprule
+ & preprocess_ms & inference_ms & postprocess_ms & crop_quality_ms & column_assignment_ms \\
+model &  &  &  &  &  \\
+\midrule
+YOLO11m-seg & 14.274 & 14.280 & 3.375 & 22.323 & 400.981 \\
+GDINO+SAM2 & 22.624 & 440.683 & 0.074 & 27.672 & 390.712 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Effect of dictionary-based post-correction (PyThaiNLP) on CER / WER (\%). Negative delta = improvement.}
+\label{tab:e2_ocr_postcorrection}
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & CER raw & CER +dict & dCER & WER raw & WER +dict & dWER \\
+\midrule
+EasyOCR (th+en) & 45.4 & 48.3 & 3.0 & 145.3 & 145.3 & 0.0 \\
+OpenThai2.2 OCR-Text (CPU) & 78.4 & 79.2 & 0.7 & 100.0 & 98.1 & -1.9 \\
+Typhoon OCR2 0.8B (bf16) & 21.6 & 21.6 & 0.0 & 47.2 & 47.2 & 0.0 \\
+Typhoon OCR2 2B (bf16) & 10.4 & 10.8 & 0.4 & 32.1 & 32.1 & 0.0 \\
+Typhoon OCR 7B (bf16) & 196.3 & 196.3 & 0.0 & 235.8 & 235.8 & 0.0 \\
+Gemma 4 E2B (bf16) & 75.5 & 75.5 & 0.0 & 69.8 & 69.8 & 0.0 \\
+Gemma 4 E4B (bf16) & 24.2 & 24.5 & 0.4 & 60.4 & 60.4 & 0.0 \\
+Gemma 4 31B (4bit) & 3.7 & \textbf{3.0} & -0.7 & 11.3 & \textbf{7.5} & \textbf{-3.8} \\
+OpenThai 2.0 27B (4bit) & 30.5 & 29.4 & \textbf{-1.1} & 66.0 & 62.3 & \textbf{-3.8} \\
+\bottomrule
+\end{tabular}
+\end{table}

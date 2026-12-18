@@ -1,0 +1,15 @@
+# model weights are distributed separately (see README)
+*.pth
+*.pt
+*.safetensors
+# runtime outputs
+final/seg/seg_out/
+final/ocr/ocr_out/
+paper/results/eval_runs/*/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+.env
+*.zip

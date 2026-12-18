@@ -1,0 +1,16 @@
+\begin{table}
+\caption{Recall by ink colour (n = GT notes)}
+\label{tab:E2_recall_by_ink}
+\begin{tabular}{lrrrrr}
+\toprule
+ & black (n=221) & blue (n=208) & mixed (n=53) & none (n=194) & red (n=253) \\
+model &  &  &  &  &  \\
+\midrule
+YOLO11m-seg & 0.995 & 0.995 & 1.000 & 0.990 & 0.996 \\
+Mask R-CNN & 1.000 & 1.000 & 1.000 & 1.000 & 1.000 \\
+GDINO+SAM2 & 0.928 & 0.933 & 0.981 & 0.902 & 0.945 \\
+Gemini (seg) & NaN & NaN & NaN & NaN & NaN \\
+OpenCV & 0.756 & 0.721 & 0.717 & 0.758 & 0.791 \\
+\bottomrule
+\end{tabular}
+\end{table}

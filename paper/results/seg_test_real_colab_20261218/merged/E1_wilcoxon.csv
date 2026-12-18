@@ -1,0 +1,3 @@
+﻿run,model,reference,n_images,mean diff F1,wilcoxon p
+seg_test_real_local_20261217,OpenCV,Mask R-CNN,23,0.5862310762863333,2.6929243565254072e-05
+20261218_1519_test_real,YOLO11m-seg,GDINO+SAM2,23,0.0020715677328664,0.4929185128686969

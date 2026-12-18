@@ -1,0 +1,236 @@
+{
+ "run_id": "20261213_1728_test_zip",
+ "timestamp": "2026-12-13T17:39:07",
+ "dataset": {
+  "name": "test_zip",
+  "source": "/content/drive/MyDrive/AUCC/test_zip.zip",
+  "n_images": 60,
+  "n_notes": 929,
+  "conditions": {
+   "bright": 10,
+   "combined": 10,
+   "low_light": 10,
+   "normal": 10,
+   "tilted": 10,
+   "uneven_shadow": 10
+  },
+  "board_template_version": [
+   "LINE_ALBUM_กระดาน_261210_1.json",
+   "LINE_ALBUM_กระดาน_261210_2.json",
+   "LINE_ALBUM_กระดาน_261210_3.json",
+   "LINE_ALBUM_กระดาน_261210_4.json",
+   "LINE_ALBUM_กระดาน_261210_5.json"
+  ]
+ },
+ "models": {
+  "YOLO11m-seg": {
+   "adapter": "yolo",
+   "output": "mask",
+   "version": "ultralytics 8.4.236, best.pt",
+   "weights": "/content/drive/MyDrive/AUCC/train_runs/weights/yolo11m-seg_exp_FINAL_newdata/best.pt",
+   "conf_operational": 0.25
+  },
+  "Mask R-CNN": {
+   "adapter": "maskrcnn",
+   "output": "mask",
+   "version": "torchvision 0.29.1+cu130 maskrcnn_resnet50_fpn_v2 fine-tuned, final.pth",
+   "weights": "/content/drive/MyDrive/AUCC/train_runs/weights/maskrcnn_r50fpnv2_aug_exp_FINAL_newdata/final.pth",
+   "conf_operational": 0.5
+  },
+  "GDINO+SAM2": {
+   "adapter": "gdino_sam2",
+   "output": "mask",
+   "version": "IDEA-Research/grounding-dino-tiny (transformers 5.27.1) + sam2.1_b.pt",
+   "weights": null,
+   "conf_operational": 0.3
+  },
+  "Gemini (seg)": {
+   "adapter": "gemini_seg",
+   "output": "mask",
+   "version": "gemini-3.8-flash (segmentation prompt)",
+   "weights": null,
+   "conf_operational": 0.0
+  },
+  "OpenCV": {
+   "adapter": "opencv",
+   "output": "mask",
+   "version": "opencv 4.14.0",
+   "weights": null,
+   "conf_operational": 0.0
+  }
+ },
+ "input_size": 640,
+ "maskrcnn_input": [
+  640,
+  1024
+ ],
+ "batch": 1,
+ "precision": "fp32",
+ "yolo_device": "0",
+ "column_assignment": {
+  "source": "detected",
+  "method": "EasyOCR header fuzzy match + black-hat/HoughLinesP dividers, fallback midpoint",
+  "ocr_min_score": 0.55,
+  "header_row_tol": 0.08,
+  "line_max_tilt_deg": 15,
+  "line_min_len": 0.12,
+  "ambiguous_frac": 0.7,
+  "min_inside_frac": 0.3
+ },
+ "thresholds": {
+  "conf_map": 0.001,
+  "iou_match": 0.5,
+  "ambiguous_frac": 0.7,
+  "gdino_box": 0.15,
+  "gdino_text": 0.15,
+  "opencv_sat_min": 60,
+  "opencv_val_min": 60,
+  "opencv_area": [
+   0.001,
+   0.05
+  ]
+ },
+ "quality": {
+  "min_area": 0.0008,
+  "min_side": 32,
+  "max_aspect": 2.0,
+  "angle_range": [
+   60,
+   120
+  ],
+  "blur_min": 30.0,
+  "dup_iou": 0.8
+ },
+ "latency": {
+  "warmup": 3,
+  "repeats": 3,
+  "gemini_repeats": 1
+ },
+ "preprocessing_default": "none",
+ "e3_variants": [
+  "original",
+  "clahe",
+  "gamma"
+ ],
+ "clahe": [
+  2.0,
+  8
+ ],
+ "gamma_target": 0.5,
+ "prompts": {
+  "gdino": "a sticky note.",
+  "gemini": "Detect every sticky note (paper post-it note) in this image, including notes that are partially covered by other notes and notes with handwriting on them. Do not return the board, magnets, pens or other objects. Return a JSON list; each item is {\"box_2d\": [ymin, xmin, ymax, xmax], \"label\": \"sticky note\", \"confidence\": <0-1>} with box_2d normalized to 0-1000. Return [] if there are no sticky notes.",
+  "gemini_seg": "Give the segmentation masks for every sticky note (paper post-it note) in this image, including notes that are partially covered by other notes and notes with handwriting on them. Do not return the board, magnets, pens or other objects. Output a JSON list where each entry contains the 2D bounding box in \"box_2d\" as [ymin, xmin, ymax, xmax] normalized to 0-1000, the segmentation mask in \"mask\", a \"label\" (\"sticky note\") and \"confidence\" (0-1). Return [] if there are no sticky notes.",
+  "gemini_thinking": "minimal"
+ },
+ "seed": 0,
+ "maskrcnn_train": {
+  "arch": "maskrcnn_resnet50_fpn_v2 (torchvision, COCO pretrained)",
+  "torchvision": "0.29.1+cu130",
+  "train_zip": "/content/drive/MyDrive/AUCC/final.zip",
+  "exp": "exp_FINAL",
+  "n_train": 652,
+  "n_val": 7,
+  "n_test": 0,
+  "val_frac": 0.2,
+  "val_seed": 0,
+  "batch": 4,
+  "lr": 0.01,
+  "weight_decay": 0.0001,
+  "schedule": "SGD m0.9, warmup 300 it, x0.1 when val stalls 6 ep (max 2), early stop 14 ep, cap 80",
+  "trainable_backbone_layers": 3,
+  "freeze_backbone_bn": true,
+  "amp": true,
+  "input": [
+   640,
+   1024
+  ],
+  "augment": {
+   "mosaic": 0.5,
+   "mosaic_size": 1024,
+   "mosaic_scale": [
+    0.6,
+    1.1
+   ],
+   "degrees": 5.0,
+   "translate": 0.1,
+   "scale": 0.4,
+   "perspective": 0.0005,
+   "shear": 0.0,
+   "fliplr": 0.0,
+   "hsv_h": 0.0,
+   "hsv_s": 0.5,
+   "hsv_v": 0.4,
+   "blur": 0.1,
+   "noise": 0.1,
+   "min_visible": 0.3
+  },
+  "selection": "max val (box mAP50-95 + mask mAP50-95)",
+  "epochs_trained": 47,
+  "best_epoch": 21,
+  "train_minutes": 102.5,
+  "results": [
+   {
+    "split": "val",
+    "condition": "ทั้งหมด",
+    "box mAP50-95": 0.9334669716649738,
+    "box mAP50": 1.0,
+    "mask mAP50-95": 0.900755439885972,
+    "mask mAP50": 1.0,
+    "P": 0.9722222222222222,
+    "R": 1.0,
+    "F1": 0.9859154929577464,
+    "Count MAE": 0.5714285714285714,
+    "นับถูก %": 71.42857142857143,
+    "GPU ms/ภาพ": 97.21395050019055,
+    "images": 7,
+    "fitness": 1.8342224115509458
+   }
+  ]
+ },
+ "hardware": {
+  "cpu": "x86_64",
+  "cpu_count": 2,
+  "ram_gb": 12.7,
+  "gpu": "Tesla T4",
+  "python": "3.13.18"
+ },
+ "resources": {
+  "YOLO11m-seg": {
+   "peak_rss_mb": 2030.71875,
+   "peak_vram_mb": 1179.91064453125
+  },
+  "Mask R-CNN": {
+   "peak_rss_mb": 2178.1484375,
+   "peak_vram_mb": 1347.3115234375
+  },
+  "GDINO+SAM2": {
+   "peak_rss_mb": 2798.15234375,
+   "peak_vram_mb": 2589.318359375
+  },
+  "Gemini (seg)": {
+   "peak_rss_mb": 2821.8125,
+   "peak_vram_mb": 1486.716796875
+  },
+  "OpenCV": {
+   "peak_rss_mb": 2825.67578125,
+   "peak_vram_mb": 2418.455078125
+  }
+ },
+ "gemini_tokens": {
+  "Gemini (seg)": {
+   "prompt": 0,
+   "output": 0
+  }
+ },
+ "gemini_seg_no_mask": {
+  "Gemini (seg)": "0/0"
+ },
+ "pen_brand": "Horse",
+ "pen_type": "water-based marker",
+ "allowed_ink_colors": [
+  "blue",
+  "red",
+  "black"
+ ]
+}

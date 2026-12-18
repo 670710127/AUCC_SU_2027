@@ -1,0 +1,12 @@
+\begin{table}
+\caption{E1: instance segmentation models from different families on the same test set (box-only models have no mask metrics)}
+\label{tab:E1_main}
+\begin{tabular}{lllrrrrrrrrrr}
+\toprule
+ & family & training & box mAP@50 & box mAP@50:95 & mask mAP@50 & mask mAP@50:95 & mask IoU & P & R & F1 & Count MAE & latency ms \\
+\midrule
+Mask R-CNN & Mask R-CNN (two-stage) & fine-tuned, same data & 1.000 & 0.874 & 1.000 & 0.892 & 0.927 & 0.954 & 1.000 & 0.977 & 0.957 & 842.281 \\
+OpenCV & Classical (HSV + contour) & no training & 0.269 & 0.168 & 0.261 & 0.165 & 0.799 & 0.639 & 0.289 & 0.398 & 11.000 & 680.177 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,7 @@
+GT,Backlog,Todo,Doing,Review,Done,ambiguous,unassigned
+Backlog,195,0,0,0,0,0,4
+Todo,0,164,0,0,0,0,3
+Doing,0,0,168,0,0,0,4
+Review,0,0,0,179,0,0,3
+Done,0,0,0,0,187,0,3
+ambiguous,0,4,0,0,0,15,0

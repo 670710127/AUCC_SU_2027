@@ -1,0 +1,9 @@
+{
+ "arch": "maskrcnn_resnet50_fpn_v2",
+ "num_classes": 2,
+ "min_size": 640,
+ "max_size": 1024,
+ "conf": 0.9268,
+ "note": "min_size/max_size ตาม train_maskrcnn_colab.ipynb (640, 1024); ถ้าวาง model_config.json จาก Drive ทับ ต้องแก้ conf เป็น 0.9268 ด้วย",
+ "conf_source": "18 ธ.ค. 2026: เลือกจาก validation ภาพจริง 11 ภาพ (F1 สูงสุด, กึ่งกลางช่วง 0.873–0.981) เดิม 0.50"
+}

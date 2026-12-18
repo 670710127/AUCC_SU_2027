@@ -1,0 +1,12 @@
+\begin{table}
+\caption{Column assignment end-to-end (columns: detected)}
+\label{tab:column_end_to_end}
+\begin{tabular}{lllllllllllllll}
+\toprule
+ & source & GT notes & matched (TP) & Column Accuracy (TP) & Column Accuracy E2E & ambiguous % & unassigned % & acc Backlog & acc Todo & acc Doing & acc Review & acc Done & divider error (% width) & column ms \\
+\midrule
+YOLO11m-seg & detected & 461 & 461 & 0.946 & 0.946 & 1.302 & 4.121 & 0.914 & 1.000 & 1.000 & 1.000 & 0.931 & 0.470 & 400.981 \\
+GDINO+SAM2 & detected & 461 & 461 & 0.944 & 0.944 & 1.085 & 4.555 & 0.905 & 1.000 & 1.000 & 1.000 & 0.931 & 0.370 & 390.712 \\
+\bottomrule
+\end{tabular}
+\end{table}

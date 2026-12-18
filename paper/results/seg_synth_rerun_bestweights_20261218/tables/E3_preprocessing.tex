@@ -1,0 +1,15 @@
+\begin{table}
+\caption{E3: preprocessing ablation (F1 by condition)}
+\label{tab:E3_preprocessing}
+\begin{tabular}{llrrrrrrrrr}
+\toprule
+ & condition & ทั้งหมด & normal & low_light & bright & uneven_shadow & tilted & combined & mask mAP50-95 & added ms \\
+model & variant &  &  &  &  &  &  &  &  &  \\
+\midrule
+\multirow[t]{3}{*}{YOLO11m-seg} & clahe & 0.997 & 1.000 & 1.000 & 0.984 & 1.000 & 1.000 & 0.997 & 0.935 & 42.718 \\
+ & gamma & 0.997 & 1.000 & 0.997 & 0.987 & 1.000 & 1.000 & 1.000 & 0.933 & 4.975 \\
+ & original & 0.997 & 1.000 & 1.000 & 0.984 & 1.000 & 1.000 & 0.997 & 0.934 & 0.001 \\
+\cline{1-11}
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,126 @@
+{
+ "run_id": "20261217_0002_test_real",
+ "timestamp": "2026-12-17T00:03:42",
+ "dataset": {
+  "name": "test_real",
+  "source": "/home/first/DATA/Day3/AUCC/data/test_real",
+  "n_images": 23,
+  "n_notes": 461,
+  "conditions": {
+   "bright": 8,
+   "low_light": 8,
+   "normal": 7
+  },
+  "board_template_version": [
+   "auto_ocr"
+  ]
+ },
+ "models": {
+  "Mask R-CNN": {
+   "adapter": "maskrcnn",
+   "output": "mask",
+   "version": "torchvision 0.29.2+cu132 maskrcnn_resnet50_fpn_v2 fine-tuned, best.pth",
+   "weights": "/home/first/DATA/Day3/AUCC/final/seg/weights/best.pth",
+   "conf_operational": 0.5
+  },
+  "OpenCV": {
+   "adapter": "opencv",
+   "output": "mask",
+   "version": "opencv 5.1.0",
+   "weights": null,
+   "conf_operational": 0.0
+  }
+ },
+ "input_size": 640,
+ "maskrcnn_input": [
+  640,
+  1024
+ ],
+ "batch": 1,
+ "precision": "fp32",
+ "yolo_device": "0",
+ "column_assignment": {
+  "source": "detected",
+  "method": "EasyOCR header fuzzy match + black-hat/HoughLinesP dividers, fallback midpoint",
+  "ocr_min_score": 0.55,
+  "header_row_tol": 0.08,
+  "line_max_tilt_deg": 15,
+  "line_min_len": 0.12,
+  "ambiguous_frac": 0.7,
+  "min_inside_frac": 0.3
+ },
+ "thresholds": {
+  "conf_map": 0.001,
+  "iou_match": 0.5,
+  "ambiguous_frac": 0.7,
+  "gdino_box": 0.15,
+  "gdino_text": 0.15,
+  "opencv_sat_min": 60,
+  "opencv_val_min": 60,
+  "opencv_area": [
+   0.001,
+   0.05
+  ]
+ },
+ "quality": {
+  "min_area": 0.0008,
+  "min_side": 32,
+  "max_aspect": 2.0,
+  "angle_range": [
+   60,
+   120
+  ],
+  "blur_min": 30.0,
+  "dup_iou": 0.8
+ },
+ "latency": {
+  "warmup": 3,
+  "repeats": 3,
+  "gemini_repeats": 1
+ },
+ "preprocessing_default": "none",
+ "e3_variants": [
+  "original",
+  "clahe",
+  "gamma"
+ ],
+ "clahe": [
+  2.0,
+  8
+ ],
+ "gamma_target": 0.5,
+ "prompts": {
+  "gdino": "a sticky note.",
+  "gemini": "Detect every sticky note (paper post-it note) in this image, including notes that are partially covered by other notes and notes with handwriting on them. Do not return the board, magnets, pens or other objects. Return a JSON list; each item is {\"box_2d\": [ymin, xmin, ymax, xmax], \"label\": \"sticky note\", \"confidence\": <0-1>} with box_2d normalized to 0-1000. Return [] if there are no sticky notes.",
+  "gemini_seg": "Give the segmentation masks for every sticky note (paper post-it note) in this image, including notes that are partially covered by other notes and notes with handwriting on them. Do not return the board, magnets, pens or other objects. Output a JSON list where each entry contains the 2D bounding box in \"box_2d\" as [ymin, xmin, ymax, xmax] normalized to 0-1000, the segmentation mask in \"mask\", a \"label\" (\"sticky note\") and \"confidence\" (0-1). Return [] if there are no sticky notes.",
+  "gemini_thinking": "minimal"
+ },
+ "seed": 0,
+ "maskrcnn_train": null,
+ "hardware": {
+  "cpu": "x86_64",
+  "cpu_count": 12,
+  "ram_gb": 39.1,
+  "gpu": "NVIDIA GeForce GTX 1650 SUPER",
+  "python": "3.14.10"
+ },
+ "resources": {
+  "Mask R-CNN": {
+   "peak_rss_mb": 1813.0703125,
+   "peak_vram_mb": 1409.041015625
+  },
+  "OpenCV": {
+   "peak_rss_mb": 1815.87890625,
+   "peak_vram_mb": 1209.255859375
+  }
+ },
+ "gemini_tokens": {},
+ "gemini_seg_no_mask": {},
+ "pen_brand": "Horse",
+ "pen_type": "water-based marker",
+ "allowed_ink_colors": [
+  "blue",
+  "red",
+  "black"
+ ]
+}

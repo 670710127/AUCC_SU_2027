@@ -1,0 +1,19 @@
+\begin{table}
+\caption{E4: rectification methods (coverage of the GT note / background leakage)}
+\label{tab:E4_crop_methods}
+\begin{tabular}{llrrr}
+\toprule
+ &  & coverage & background leakage & corner err px \\
+model & crop method &  &  &  \\
+\midrule
+\multirow[t]{3}{*}{Mask R-CNN} & warpPerspective (4 corners) & 0.978 & 0.033 & 2.595 \\
+ & bbox crop & 0.999 & 0.201 & 10.994 \\
+ & warpAffine (minAreaRect) & 0.999 & 0.160 & 8.412 \\
+\cline{1-5}
+\multirow[t]{3}{*}{OpenCV} & warpPerspective (4 corners) & 0.892 & 0.103 & 10.791 \\
+ & bbox crop & 0.972 & 0.258 & 19.307 \\
+ & warpAffine (minAreaRect) & 0.969 & 0.234 & 17.853 \\
+\cline{1-5}
+\bottomrule
+\end{tabular}
+\end{table}

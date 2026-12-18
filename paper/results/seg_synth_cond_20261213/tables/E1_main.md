@@ -1,0 +1,7 @@
+|              | family                             | training               |   box mAP@50 |   box mAP@50:95 |   mask mAP@50 |   mask mAP@50:95 |   mask IoU |       P |       R |      F1 |   Count MAE |   latency ms |
+|:-------------|:-----------------------------------|:-----------------------|-------------:|----------------:|--------------:|-----------------:|-----------:|--------:|--------:|--------:|------------:|-------------:|
+| YOLO11m-seg  | YOLO-seg (one-stage)               | fine-tuned (ours)      |        0.990 |           0.987 |         0.990 |            0.934 |      0.952 |   0.999 |   0.995 |   0.997 |       0.067 |     1007.308 |
+| Mask R-CNN   | Mask R-CNN (two-stage)             | fine-tuned, same data  |        1.000 |           0.985 |         1.000 |            0.994 |      0.972 |   1.000 |   1.000 |   1.000 |       0.000 |      779.799 |
+| GDINO+SAM2   | SAM-based (open-vocab det + SAM 2) | zero-shot              |        0.990 |           0.935 |         0.990 |            0.984 |      0.976 |   1.000 |   0.931 |   0.964 |       1.067 |     1505.053 |
+| OpenCV       | Classical (HSV + contour)          | no training            |        0.738 |           0.683 |         0.749 |            0.700 |      0.944 |   0.779 |   0.756 |   0.767 |       3.233 |      641.870 |
+| Gemini (seg) | VLM (cloud)                        | zero-shot, mask prompt |      nan     |         nan     |       nan     |          nan     |    nan     | nan     | nan     | nan     |     nan     |      nan     |

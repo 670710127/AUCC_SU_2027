@@ -1,0 +1,327 @@
+﻿pred_corr,char_err_corr,word_err_corr,tag,note_id,condition,ink,lang,gt_text,pred_text,char_err,n_char,word_err,n_word,exact,ms
+เพอม drk mooe,6,4,easyocr,test10_261225_normal_010__NOTE_001,normal,black,mixed,เพิ่ม Dark Mode,เพืม drk mooe,6,13,4,3,0,45.1
+export csv,4,2,easyocr,test10_261225_normal_010__NOTE_002,normal,blue,en,Export CSV,export csv,4,9,2,2,0,19.5
+sอบ แจ้งเป็น,6,3,easyocr,test10_261225_normal_010__NOTE_003,normal,black,th,ระบบแจ้งเตือน,sบบ แจ้งเต็จน,4,13,3,3,0,38.7
+รรำวรบ คุณนา,9,6,easyocr,test10_261225_normal_010__NOTE_004,normal,black,th,สร้างระบบค้นหา,รรำวรบ คิณนา,9,14,6,3,0,38.5
+เล่า api,10,2,easyocr,test10_261225_normal_010__NOTE_005,normal,black,mixed,เชื่อมต่อ API,เลมต่า api,8,12,2,2,0,33.3
+เมื่มถ็วกรอ9 ภาน,6,6,easyocr,test10_261225_normal_010__NOTE_006,normal,red,th,เพิ่มตัวกรองงาน,เมื่มถ็วกรอ9 ภาน,6,15,6,4,0,47.8
+กรวาสอน date base,5,5,easyocr,test10_261225_normal_010__NOTE_007,normal,black,mixed,ตรวจสอบ Database,ตรวาสอน date base,4,15,5,2,0,74.8
+ทออบ register,3,3,easyocr,test10_261225_normal_010__NOTE_008,normal,red,mixed,ทดสอบ Register,ทอฮอบ register,3,13,3,2,0,31.9
+revien auh ari,7,3,easyocr,test10_261225_normal_010__NOTE_009,normal,blue,en,Review Auth API,revien auh ari,7,13,3,3,0,35.9
+setvp rroject,3,2,easyocr,test10_261225_normal_010__NOTE_010,normal,red,en,Setup Project,setvp rroject,3,12,2,2,0,31.8
+kรานนา vgin,7,4,easyocr,test10_261225_normal_010__NOTE_011,normal,black,mixed,สร้างหน้า Login,kรานนา vgin,7,14,4,3,0,32.2
+สร้า)หน1 dashbod,6,6,easyocr,test10_261225_normal_010__NOTE_012,normal,black,mixed,สร้างหน้า Dashboard,สร้า)หน1 dashbod,6,18,6,3,0,31.8
+พัฒนา kanban,1,1,easyocr,test10_261225_normal_010__NOTE_013,normal,black,mixed,พัฒนา Kanban,พัฒนา kanban,1,11,1,2,0,32.9
+กำนาด ro duenet,9,4,easyocr,test10_261225_normal_010__NOTE_014,normal,blue,mixed,กำหนด Requirement,กำนนด ro duenet,8,16,4,2,0,36.4
+ตราารวบ ul d.การ,12,7,easyocr,test10_261225_normal_010__NOTE_015,normal,black,mixed,ตรวจสอบ UI Design,ตราารวบ ul d.าร,12,15,7,3,0,48.9
+ออกแบบ wire feont,5,2,easyocr,test10_261225_normal_010__NOTE_016,normal,blue,mixed,ออกแบบ Wireframe,ออกแบบ wire feont,5,15,2,2,0,47.0
+"ก14 gil &tr""^1",17,4,easyocr,test10_261225_normal_010__NOTE_017,normal,black,mixed,สร้าง Git Repository,"ก14 gil &tr""^1",17,18,4,3,0,64.2
+เก้า lask api,7,3,easyocr,test10_261225_normal_010__NOTE_018,normal,black,mixed,สร้าง Task API,เก้า lask api,7,12,3,3,0,32.3
+รบบ วางาน,3,3,easyocr,test10_261225_normal_010__NOTE_019,normal,black,th,ระบบลบงาน,รบบ วบงาน,2,9,3,3,0,32.6
+วะอบ แกไขงภาน,4,7,easyocr,test10_261225_normal_010__NOTE_020,normal,blue,th,ระบบแก้ไขงาน,วะบบ แก๊ไขงภาน,3,12,7,3,0,31.8
+เพิ่ม,8,2,openthai2.2-ocr-text,test10_261225_normal_010__NOTE_001,normal,black,mixed,เพิ่ม Dark Mode,เนิ่ม,9,13,3,3,0,126.5
+Exporl CSy,2,2,openthai2.2-ocr-text,test10_261225_normal_010__NOTE_002,normal,blue,en,Export CSV,Exporl CSy,2,9,2,2,0,73.9
+(แจ้งเตือน,4,1,openthai2.2-ocr-text,test10_261225_normal_010__NOTE_003,normal,black,th,ระบบแจ้งเตือน,(แจ้งเตือน,4,13,1,3,0,123.9
+,14,3,openthai2.2-ocr-text,test10_261225_normal_010__NOTE_004,normal,black,th,สร้างระบบค้นหา,,14,14,3,3,0,175.1
+เกaaต่อ APf,6,4,openthai2.2-ocr-text,test10_261225_normal_010__NOTE_005,normal,black,mixed,เชื่อมต่อ API,เชaaต่อ APf,5,12,4,2,0,84.2
+,15,4,openthai2.2-ocr-text,test10_261225_normal_010__NOTE_006,normal,red,th,เพิ่มตัวกรองงาน,,15,15,4,4,0,75.9
+รุจ๕อบ,11,3,openthai2.2-ocr-text,test10_261225_normal_010__NOTE_007,normal,black,mixed,ตรวจสอบ Database,รจจ๕อบ,11,15,3,2,0,134.1
+Regis'er,6,2,openthai2.2-ocr-text,test10_261225_normal_010__NOTE_008,normal,red,mixed,ทดสอบ Register,Regis'er,6,13,2,2,0,131.9
+,13,3,openthai2.2-ocr-text,test10_261225_normal_010__NOTE_009,normal,blue,en,Review Auth API,,13,13,3,3,0,73.0
+troject,5,2,openthai2.2-ocr-text,test10_261225_normal_010__NOTE_010,normal,red,en,Setup Project,troject,5,12,2,2,0,104.0
+,14,3,openthai2.2-ocr-text,test10_261225_normal_010__NOTE_011,normal,black,mixed,สร้างหน้า Login,,14,14,3,3,0,100.0
+,18,3,openthai2.2-ocr-text,test10_261225_normal_010__NOTE_012,normal,black,mixed,สร้างหน้า Dashboard,,18,18,3,3,0,97.5
+,11,2,openthai2.2-ocr-text,test10_261225_normal_010__NOTE_013,normal,black,mixed,พัฒนา Kanban,,11,11,2,2,0,65.8
+,16,2,openthai2.2-ocr-text,test10_261225_normal_010__NOTE_014,normal,blue,mixed,กำหนด Requirement,,16,16,2,2,0,66.9
+รวม5๑,13,3,openthai2.2-ocr-text,test10_261225_normal_010__NOTE_015,normal,black,mixed,ตรวจสอบ UI Design,รวจ5๑,12,15,3,3,0,185.9
+,15,2,openthai2.2-ocr-text,test10_261225_normal_010__NOTE_016,normal,blue,mixed,ออกแบบ Wireframe,,15,15,2,2,0,78.4
+,18,3,openthai2.2-ocr-text,test10_261225_normal_010__NOTE_017,normal,black,mixed,สร้าง Git Repository,,18,18,3,3,0,119.8
+,12,3,openthai2.2-ocr-text,test10_261225_normal_010__NOTE_018,normal,black,mixed,สร้าง Task API,,12,12,3,3,0,126.4
+คงทน,7,3,openthai2.2-ocr-text,test10_261225_normal_010__NOTE_019,normal,black,th,ระบบลบงาน,ฉบงทน,6,9,3,3,0,54.9
+แก้ไพงาน,5,2,openthai2.2-ocr-text,test10_261225_normal_010__NOTE_020,normal,blue,th,ระบบแก้ไขงาน,แก้ไพงาน,5,12,2,3,0,123.8
+เพิ่ม Dark Mode,0,0,typhoon-ocr2-0.8b,test10_261225_normal_010__NOTE_001,normal,black,mixed,เพิ่ม Dark Mode,เพิ่ม Dark Mode,0,13,0,3,1,606.1
+Export CSV,0,0,typhoon-ocr2-0.8b,test10_261225_normal_010__NOTE_002,normal,blue,en,Export CSV,Export CSV,0,9,0,2,1,435.1
+"ระบุ
+แจ้งเตือน",1,1,typhoon-ocr2-0.8b,test10_261225_normal_010__NOTE_003,normal,black,th,ระบบแจ้งเตือน,"ระบุ
+แจ้งเตือน",1,13,1,3,0,691.8
+"ร่ำรวย
+คืนนา",9,3,typhoon-ocr2-0.8b,test10_261225_normal_010__NOTE_004,normal,black,th,สร้างระบบค้นหา,"ร่ำรวย
+คืนนา",9,14,3,3,0,593.4
+เพื่อลด API,5,2,typhoon-ocr2-0.8b,test10_261225_normal_010__NOTE_005,normal,black,mixed,เชื่อมต่อ API,เพื่อลด API,5,12,2,2,0,564.2
+"เนมตัวกรอง
+ราห",5,3,typhoon-ocr2-0.8b,test10_261225_normal_010__NOTE_006,normal,red,th,เพิ่มตัวกรองงาน,"เนมตัวกรอง
+ราห",5,15,3,4,0,698.2
+ตรวจสอบ Database,0,0,typhoon-ocr2-0.8b,test10_261225_normal_010__NOTE_007,normal,black,mixed,ตรวจสอบ Database,ตรวจสอบ Database,0,15,0,2,1,417.0
+ทดสอบ Register,0,0,typhoon-ocr2-0.8b,test10_261225_normal_010__NOTE_008,normal,red,mixed,ทดสอบ Register,ทดสอบ Register,0,13,0,2,1,419.8
+Review Auth API,0,0,typhoon-ocr2-0.8b,test10_261225_normal_010__NOTE_009,normal,blue,en,Review Auth API,Review Auth API,0,13,0,3,1,473.1
+Setup Project,0,0,typhoon-ocr2-0.8b,test10_261225_normal_010__NOTE_010,normal,red,en,Setup Project,Setup Project,0,12,0,2,1,397.0
+Login,9,2,typhoon-ocr2-0.8b,test10_261225_normal_010__NOTE_011,normal,black,mixed,สร้างหน้า Login,Login,9,14,2,3,0,421.3
+สรางหน้า Dashboard,1,2,typhoon-ocr2-0.8b,test10_261225_normal_010__NOTE_012,normal,black,mixed,สร้างหน้า Dashboard,สรางหน้า Dashboard,1,18,2,3,0,553.0
+"พัฒนา
+Kamban",1,1,typhoon-ocr2-0.8b,test10_261225_normal_010__NOTE_013,normal,black,mixed,พัฒนา Kanban,"พัฒนา
+Kamban",1,11,1,2,0,682.9
+การทำ Requirement,4,2,typhoon-ocr2-0.8b,test10_261225_normal_010__NOTE_014,normal,blue,mixed,กำหนด Requirement,การทำ Requirement,4,16,2,2,0,396.1
+"การออกแบบ
+UI Design",7,2,typhoon-ocr2-0.8b,test10_261225_normal_010__NOTE_015,normal,black,mixed,ตรวจสอบ UI Design,"การออกแบบ
+UI Design",7,15,2,3,0,488.0
+ออกแบบ Wireframe,0,0,typhoon-ocr2-0.8b,test10_261225_normal_010__NOTE_016,normal,blue,mixed,ออกแบบ Wireframe,ออกแบบ Wireframe,0,15,0,2,1,563.8
+"ธำรง
+Git Repository",4,1,typhoon-ocr2-0.8b,test10_261225_normal_010__NOTE_017,normal,black,mixed,สร้าง Git Repository,"ธำรง
+Git Repository",4,18,1,3,0,587.4
+สำกัง Task API,3,2,typhoon-ocr2-0.8b,test10_261225_normal_010__NOTE_018,normal,black,mixed,สร้าง Task API,สำกัง Task API,3,12,2,3,0,608.1
+"รับบ
+งาน",3,2,typhoon-ocr2-0.8b,test10_261225_normal_010__NOTE_019,normal,black,th,ระบบลบงาน,"รับบ
+งาน",3,9,2,3,0,559.5
+"รับบริษัท
+แก้ไขงาน",6,2,typhoon-ocr2-0.8b,test10_261225_normal_010__NOTE_020,normal,blue,th,ระบบแก้ไขงาน,"รับบริษัท
+แก้ไขงาน",6,12,2,3,0,881.0
+"เพิ่ม
+Dark Mode",0,0,typhoon-ocr2-2b,test10_261225_normal_010__NOTE_001,normal,black,mixed,เพิ่ม Dark Mode,"เพิ่ม
+Dark Mode",0,13,0,3,1,875.0
+Export CSV,0,0,typhoon-ocr2-2b,test10_261225_normal_010__NOTE_002,normal,blue,en,Export CSV,Export CSV,0,9,0,2,1,800.6
+"ร่ำบ
+แจ้งเตือน",2,2,typhoon-ocr2-2b,test10_261225_normal_010__NOTE_003,normal,black,th,ระบบแจ้งเตือน,"ร่ำบ
+แจ้งเตือน",2,13,2,3,0,951.2
+"รู้รักระบบ
+คนนา",7,4,typhoon-ocr2-2b,test10_261225_normal_010__NOTE_004,normal,black,th,สร้างระบบค้นหา,"รู้รักระบบ
+คนนา",7,14,4,3,0,859.3
+เชื่อมต่อกับ API,3,1,typhoon-ocr2-2b,test10_261225_normal_010__NOTE_005,normal,black,mixed,เชื่อมต่อ API,เชื่อมต่อกับ API,3,12,1,2,0,897.2
+"เพิ่มตัวกรอง
+ราน",1,1,typhoon-ocr2-2b,test10_261225_normal_010__NOTE_006,normal,red,th,เพิ่มตัวกรองงาน,"เพิ่มตัวกรอง
+ราน",1,15,1,4,0,845.7
+ตรวจสอบ Database,0,0,typhoon-ocr2-2b,test10_261225_normal_010__NOTE_007,normal,black,mixed,ตรวจสอบ Database,ตรวจสอบ Database,0,15,0,2,1,747.2
+"ทดสอบ
+Register",0,0,typhoon-ocr2-2b,test10_261225_normal_010__NOTE_008,normal,red,mixed,ทดสอบ Register,"ทดสอบ
+Register",0,13,0,2,1,815.4
+Review Auth API,0,0,typhoon-ocr2-2b,test10_261225_normal_010__NOTE_009,normal,blue,en,Review Auth API,Review Auth API,0,13,0,3,1,811.9
+Setup Project,0,0,typhoon-ocr2-2b,test10_261225_normal_010__NOTE_010,normal,red,en,Setup Project,Setup Project,0,12,0,2,1,717.9
+"รบกวน
+login",8,3,typhoon-ocr2-2b,test10_261225_normal_010__NOTE_011,normal,black,mixed,สร้างหน้า Login,"รบกวน
+login",8,14,3,3,0,853.1
+สร้างหน้า Dashboard,0,0,typhoon-ocr2-2b,test10_261225_normal_010__NOTE_012,normal,black,mixed,สร้างหน้า Dashboard,สร้างหน้า Dashboard,0,18,0,3,1,836.0
+"พันนา
+Kanban",1,2,typhoon-ocr2-2b,test10_261225_normal_010__NOTE_013,normal,black,mixed,พัฒนา Kanban,"พัตนา
+Kanban",1,11,2,2,0,918.5
+กำหนด Requirement,0,0,typhoon-ocr2-2b,test10_261225_normal_010__NOTE_014,normal,blue,mixed,กำหนด Requirement,กำหนด Requirement,0,16,0,2,1,687.7
+"ตราวาson
+UI Design",5,3,typhoon-ocr2-2b,test10_261225_normal_010__NOTE_015,normal,black,mixed,ตรวจสอบ UI Design,"ตราวจson
+UI Design",4,15,3,3,0,815.5
+ออกแบบ Wireframe,0,0,typhoon-ocr2-2b,test10_261225_normal_010__NOTE_016,normal,blue,mixed,ออกแบบ Wireframe,ออกแบบ Wireframe,0,15,0,2,1,772.4
+"สร้าง
+Git Repository",0,0,typhoon-ocr2-2b,test10_261225_normal_010__NOTE_017,normal,black,mixed,สร้าง Git Repository,"สร้าง
+Git Repository",0,18,0,3,1,823.9
+สร้าง Task API,0,0,typhoon-ocr2-2b,test10_261225_normal_010__NOTE_018,normal,black,mixed,สร้าง Task API,สร้าง Task API,0,12,0,3,1,821.8
+"ระบบ
+งาน",2,1,typhoon-ocr2-2b,test10_261225_normal_010__NOTE_019,normal,black,th,ระบบลบงาน,"ระบบ
+งาน",2,9,1,3,0,813.8
+"ระบบ
+แก้ไขงาน",0,0,typhoon-ocr2-2b,test10_261225_normal_010__NOTE_020,normal,blue,th,ระบบแก้ไขงาน,"ระบบ
+แก้ไขงาน",0,12,0,3,1,859.2
+"{""Text"": ""# เพิ่ม\n## Dark Mode""}",14,4,typhoon-ocr-7b,test10_261225_normal_010__NOTE_001,normal,black,mixed,เพิ่ม Dark Mode,"{""Text"": ""# เพิ่ม\n## Dark Mode""}",14,13,4,3,0,2849.5
+"{""natural_text"": ""Export CSV""}",19,3,typhoon-ocr-7b,test10_261225_normal_010__NOTE_002,normal,blue,en,Export CSV,"{""natural_text"": ""Export CSV""}",19,9,3,2,0,2578.3
+"{""natural_text"": ""ระนอง\nแจ้งเตือน""}",22,4,typhoon-ocr-7b,test10_261225_normal_010__NOTE_003,normal,black,th,ระบบแจ้งเตือน,"{""natural_text"": ""ระนอง\nแจ้งเตือน""}",22,13,4,3,0,2836.2
+"{""natural_text"": ""สร้างระบบ\nคนนา""}",21,5,typhoon-ocr-7b,test10_261225_normal_010__NOTE_004,normal,black,th,สร้างระบบค้นหา,"{""natural_text"": ""สร้างระบบ\nคนนา""}",21,14,5,3,0,2426.2
+"{""natural_text"": ""เชื่อมต่อ APL""}",20,4,typhoon-ocr-7b,test10_261225_normal_010__NOTE_005,normal,black,mixed,เชื่อมต่อ API,"{""natural_text"": ""เชื่อมต่อ APL""}",20,12,4,2,0,2741.9
+"{""natural_text"": ""หนึ่งล้านสี่แสนหกร้อยเจ็ดสิบเอ็ดบาทถ้วน""}",52,12,typhoon-ocr-7b,test10_261225_normal_010__NOTE_006,normal,red,th,เพิ่มตัวกรองงาน,"{""natural_text"": ""หนึ่งล้านสี่แสนหกร้อยเจ็ดสิบเอ็ดบาทถ้วน""}",52,15,12,4,0,3563.1
+"{""natural_text"": ""# ตราจส์อน\n## Dutch base""}",28,7,typhoon-ocr-7b,test10_261225_normal_010__NOTE_007,normal,black,mixed,ตรวจสอบ Database,"{""natural_text"": ""# ตราจส์อน\n## Dutch base""}",28,15,7,2,0,2887.9
+"{""natural_text"": ""# ทดสอบ\n## Roodie Stey""}",28,6,typhoon-ocr-7b,test10_261225_normal_010__NOTE_008,normal,red,mixed,ทดสอบ Register,"{""natural_text"": ""# ทดสอบ\n## Roodie Stey""}",28,13,6,2,0,2907.6
+"{""natural_text"": ""# Review\n## Auth API""}",22,4,typhoon-ocr-7b,test10_261225_normal_010__NOTE_009,normal,blue,en,Review Auth API,"{""natural_text"": ""# Review\n## Auth API""}",22,13,4,3,0,2676.8
+"{""Text"": ""Setup\nProject""}",11,3,typhoon-ocr-7b,test10_261225_normal_010__NOTE_010,normal,red,en,Setup Project,"{""Text"": ""Setup\nProject""}",11,12,3,2,0,2344.6
+"{""Text"": ""สวัสดีครัช เราเคยรู้จักกันหรือเปล่า""}",41,11,typhoon-ocr-7b,test10_261225_normal_010__NOTE_011,normal,black,mixed,สร้างหน้า Login,"{""Text"": ""สวัสดีครัช เราเคยรู้จักกันหรือเปล่า""}",41,14,11,3,0,3453.8
+"{""Text"": ""สวัสดีครัช เราเคยรู้จักกันหรือเปล่า""}",41,11,typhoon-ocr-7b,test10_261225_normal_010__NOTE_012,normal,black,mixed,สร้างหน้า Dashboard,"{""Text"": ""สวัสดีครัช เราเคยรู้จักกันหรือเปล่า""}",41,18,11,3,0,3523.6
+"{""Text"": ""ผู้สมัคร\nH&N\nH&N""}",24,7,typhoon-ocr-7b,test10_261225_normal_010__NOTE_013,normal,black,mixed,พัฒนา Kanban,"{""Text"": ""ผู้สมัคร\nH&N\nH&N""}",24,11,7,2,0,3032.4
+"{""Text"": ""กำแพง\nReddy Wrench Head""}",24,7,typhoon-ocr-7b,test10_261225_normal_010__NOTE_014,normal,blue,mixed,กำหนด Requirement,"{""Text"": ""กำแพง\nReddy Wrench Head""}",24,16,7,2,0,2516.2
+"{""natural_text"": ""# ตรวจสอบ\n## บุคคล\n- Down""}",31,7,typhoon-ocr-7b,test10_261225_normal_010__NOTE_015,normal,black,mixed,ตรวจสอบ UI Design,"{""natural_text"": ""# ตรวจสอบ\n## บุคคล\n- Down""}",31,15,7,3,0,2648.8
+"{""Text"": ""# ออกแบบ\n## Firefrance""}",17,5,typhoon-ocr-7b,test10_261225_normal_010__NOTE_016,normal,blue,mixed,ออกแบบ Wireframe,"{""Text"": ""# ออกแบบ\n## Firefrance""}",17,15,5,2,0,2561.5
+"{""natural_text"": ""สร้าง\nGri\nResilience""}",28,5,typhoon-ocr-7b,test10_261225_normal_010__NOTE_017,normal,black,mixed,สร้าง Git Repository,"{""natural_text"": ""สร้าง\nGri\nResilience""}",28,18,5,3,0,2855.9
+"{""natural_text"": ""# สร้างโปรไฟล์\n\n## API""}",29,5,typhoon-ocr-7b,test10_261225_normal_010__NOTE_018,normal,black,mixed,สร้าง Task API,"{""natural_text"": ""# สร้างโปรไฟล์\n\n## API""}",29,12,5,3,0,3165.7
+"{""natural_text"": ""ระบบ\nสำเนา""}",23,4,typhoon-ocr-7b,test10_261225_normal_010__NOTE_019,normal,black,th,ระบบลบงาน,"{""natural_text"": ""ระบบ\nสำเนา""}",23,9,4,3,0,2656.1
+"{""Text"": ""ลายมือของเรามันสวยกว่ามากๆ""}",33,11,typhoon-ocr-7b,test10_261225_normal_010__NOTE_020,normal,blue,th,ระบบแก้ไขงาน,"{""Text"": ""ลายมือของเรามันสวยกว่ามากๆ""}",33,12,11,3,0,2938.7
+"เดิม
+Dark Mode",2,1,gemma4-e2b-bf16,test10_261225_normal_010__NOTE_001,normal,black,mixed,เพิ่ม Dark Mode,"เฟิม
+Dark Mode",2,13,1,3,0,635.7
+Export CSV,0,0,gemma4-e2b-bf16,test10_261225_normal_010__NOTE_002,normal,blue,en,Export CSV,Export CSV,0,9,0,2,1,407.6
+"ร ะ บ
+แจงเตียน",4,5,gemma4-e2b-bf16,test10_261225_normal_010__NOTE_003,normal,black,th,ระบบแจ้งเตือน,"ร ะ บ
+แจงเตียน",4,13,5,3,0,930.6
+"รำลี อินทร์บ
+คูณมา",13,6,gemma4-e2b-bf16,test10_261225_normal_010__NOTE_004,normal,black,th,สร้างระบบค้นหา,"รำลี อินทร์บ
+คูณมา",13,14,6,3,0,1144.7
+เชลล์ API,7,1,gemma4-e2b-bf16,test10_261225_normal_010__NOTE_005,normal,black,mixed,เชื่อมต่อ API,เชลล์ API,7,12,1,2,0,484.8
+"เนื้อตัวกรอง
+งาน",4,2,gemma4-e2b-bf16,test10_261225_normal_010__NOTE_006,normal,red,th,เพิ่มตัวกรองงาน,"เนื้อตัวกรอง
+งาน",4,15,2,4,0,703.5
+"ธรวงษ์ลบ
+Database",5,3,gemma4-e2b-bf16,test10_261225_normal_010__NOTE_007,normal,black,mixed,ตรวจสอบ Database,"ธรวงษ์ลบ
+Database",5,15,3,2,0,937.2
+"ທລະນավ
+Register",6,1,gemma4-e2b-bf16,test10_261225_normal_010__NOTE_008,normal,red,mixed,ทดสอบ Register,"ທລະນավ
+Register",6,13,1,2,0,702.3
+"Review
+Auth API",0,0,gemma4-e2b-bf16,test10_261225_normal_010__NOTE_009,normal,blue,en,Review Auth API,"Review
+Auth API",0,13,0,3,1,563.1
+"Setup
+Project",0,0,gemma4-e2b-bf16,test10_261225_normal_010__NOTE_010,normal,red,en,Setup Project,"Setup
+Project",0,12,0,2,1,485.4
+"ร่างหน้า
+Login",2,1,gemma4-e2b-bf16,test10_261225_normal_010__NOTE_011,normal,black,mixed,สร้างหน้า Login,"ร่างหน้า
+Login",2,14,1,3,0,586.2
+"สร้างหน้า
+Dashboard",0,0,gemma4-e2b-bf16,test10_261225_normal_010__NOTE_012,normal,black,mixed,สร้างหน้า Dashboard,"สร้างหน้า
+Dashboard",0,18,0,3,1,555.0
+"วิธีม7
+Kanban",6,3,gemma4-e2b-bf16,test10_261225_normal_010__NOTE_013,normal,black,mixed,พัฒนา Kanban,"วิธีม7
+Kanban",6,11,3,2,0,751.4
+"ก่านน
+Requirement",3,2,gemma4-e2b-bf16,test10_261225_normal_010__NOTE_014,normal,blue,mixed,กำหนด Requirement,"ก่านน
+Requirement",3,16,2,2,0,646.2
+โครงการ UI Design,7,1,gemma4-e2b-bf16,test10_261225_normal_010__NOTE_015,normal,black,mixed,ตรวจสอบ UI Design,โครงการ UI Design,7,15,1,3,0,479.8
+​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​,128,2,gemma4-e2b-bf16,test10_261225_normal_010__NOTE_016,normal,blue,mixed,ออกแบบ Wireframe,​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​​,128,15,2,2,0,9771.4
+"srin
+Git Repository",5,1,gemma4-e2b-bf16,test10_261225_normal_010__NOTE_017,normal,black,mixed,สร้าง Git Repository,"srin
+Git Repository",5,18,1,3,0,637.4
+"Task
+API",5,1,gemma4-e2b-bf16,test10_261225_normal_010__NOTE_018,normal,black,mixed,สร้าง Task API,"Task
+API",5,12,1,3,0,488.9
+"รรับบ
+มงใน",5,5,gemma4-e2b-bf16,test10_261225_normal_010__NOTE_019,normal,black,th,ระบบลบงาน,"รรับบ
+มงฑน",5,9,5,3,0,854.3
+"ระบา
+แก้ไขงาน",1,2,gemma4-e2b-bf16,test10_261225_normal_010__NOTE_020,normal,blue,th,ระบบแก้ไขงาน,"ระบป
+แก้ไขงาน",1,12,2,3,0,707.7
+"เพิ่ม
+Dark Mode",0,0,gemma4-e4b-bf16,test10_261225_normal_010__NOTE_001,normal,black,mixed,เพิ่ม Dark Mode,"เพิ่ม
+Dark Mode",0,13,0,3,1,686.7
+Export CSV,0,0,gemma4-e4b-bf16,test10_261225_normal_010__NOTE_002,normal,blue,en,Export CSV,Export CSV,0,9,0,2,1,524.9
+"ระ อบ
+แจ้งเตือน",1,2,gemma4-e4b-bf16,test10_261225_normal_010__NOTE_003,normal,black,th,ระบบแจ้งเตือน,"ระ บบ
+แจ้งเตือน",0,13,2,3,1,995.4
+"รักรักรบ
+คนคงๆ",11,6,gemma4-e4b-bf16,test10_261225_normal_010__NOTE_004,normal,black,th,สร้างระบบค้นหา,"รักรักรบ
+คนคงๆ",11,14,6,3,0,1056.0
+เข้าลมาล API,7,4,gemma4-e4b-bf16,test10_261225_normal_010__NOTE_005,normal,black,mixed,เชื่อมต่อ API,เข้าลมาล API,7,12,4,2,0,781.8
+"เนื่องด้วยกรอบ
+งาน",8,3,gemma4-e4b-bf16,test10_261225_normal_010__NOTE_006,normal,red,th,เพิ่มตัวกรองงาน,"เนื่องด้วยกรอบ
+งาน",8,15,3,4,0,891.2
+"ตรวจสอบ
+Database",0,0,gemma4-e4b-bf16,test10_261225_normal_010__NOTE_007,normal,black,mixed,ตรวจสอบ Database,"ตรวจสอบ
+Database",0,15,0,2,1,590.3
+"ทะเบียน
+Register",6,1,gemma4-e4b-bf16,test10_261225_normal_010__NOTE_008,normal,red,mixed,ทดสอบ Register,"ทะเบียน
+Register",6,13,1,2,0,587.2
+"Review
+Auth API",0,0,gemma4-e4b-bf16,test10_261225_normal_010__NOTE_009,normal,blue,en,Review Auth API,"Review
+Auth API",0,13,0,3,1,692.0
+"Setup
+Project",0,0,gemma4-e4b-bf16,test10_261225_normal_010__NOTE_010,normal,red,en,Setup Project,"Setup
+Project",0,12,0,2,1,606.8
+"ล้างหน้า
+Login",2,2,gemma4-e4b-bf16,test10_261225_normal_010__NOTE_011,normal,black,mixed,สร้างหน้า Login,"ล้างหน้า
+Login",2,14,2,3,0,791.8
+"สร้างงานหน้า
+Dashboard",3,1,gemma4-e4b-bf16,test10_261225_normal_010__NOTE_012,normal,black,mixed,สร้างหน้า Dashboard,"สร้างงานหน้า
+Dashboard",3,18,1,3,0,776.0
+"พัฒนา7
+Kanban",1,1,gemma4-e4b-bf16,test10_261225_normal_010__NOTE_013,normal,black,mixed,พัฒนา Kanban,"พัฒนา7
+Kanban",1,11,1,2,0,774.8
+"กำหนด
+Requirement",0,0,gemma4-e4b-bf16,test10_261225_normal_010__NOTE_014,normal,blue,mixed,กำหนด Requirement,"กำหนด
+Requirement",0,16,0,2,1,594.3
+"ศราว950u
+UI Design",6,4,gemma4-e4b-bf16,test10_261225_normal_010__NOTE_015,normal,black,mixed,ตรวจสอบ UI Design,"ศราว950u
+UI Design",6,15,4,3,0,1148.3
+"ẹก66bu
+Wireframe",6,4,gemma4-e4b-bf16,test10_261225_normal_010__NOTE_016,normal,blue,mixed,ออกแบบ Wireframe,"ẹก66bu
+Wireframe",6,15,4,2,0,1069.4
+"สิ่งนี้
+Git Repository",6,2,gemma4-e4b-bf16,test10_261225_normal_010__NOTE_017,normal,black,mixed,สร้าง Git Repository,"สิ่งนี้
+Git Repository",6,18,2,3,0,802.0
+"מַאֲסָה Task
+API",7,1,gemma4-e4b-bf16,test10_261225_normal_010__NOTE_018,normal,black,mixed,สร้าง Task API,"מַאֲסָה Task
+API",7,12,1,3,0,1264.3
+"ระบบ
+งาน",2,1,gemma4-e4b-bf16,test10_261225_normal_010__NOTE_019,normal,black,th,ระบบลบงาน,"ระบบ
+งาน",2,9,1,3,0,591.2
+"ระบบ
+แก้ไขงาน",0,0,gemma4-e4b-bf16,test10_261225_normal_010__NOTE_020,normal,blue,th,ระบบแก้ไขงาน,"ระบบ
+แก้ไขงาน",0,12,0,3,1,690.0
+"เพิ่ม
+Dark Mode",0,0,gemma4-31b-4bit,test10_261225_normal_010__NOTE_001,normal,black,mixed,เพิ่ม Dark Mode,"เพิ่ม
+Dark Mode",0,13,0,3,1,2343.1
+Export CSV,0,0,gemma4-31b-4bit,test10_261225_normal_010__NOTE_002,normal,blue,en,Export CSV,Export CSV,0,9,0,2,1,2043.4
+"ระบบ
+แจ้งเตือน",0,0,gemma4-31b-4bit,test10_261225_normal_010__NOTE_003,normal,black,th,ระบบแจ้งเตือน,"ระบบ
+แจ้งเตือน",0,13,0,3,1,2511.4
+"สร้างระบบ
+ค้นหา",0,0,gemma4-31b-4bit,test10_261225_normal_010__NOTE_004,normal,black,th,สร้างระบบค้นหา,"สร้างระบบ
+ค้นหา",0,14,0,3,1,2490.2
+เชื่อมต่อ API,0,0,gemma4-31b-4bit,test10_261225_normal_010__NOTE_005,normal,black,mixed,เชื่อมต่อ API,เชื่อมต่อ API,0,12,0,2,1,2218.4
+"เพิ่มตัวกรอง
+งาน",0,0,gemma4-31b-4bit,test10_261225_normal_010__NOTE_006,normal,red,th,เพิ่มตัวกรองงาน,"เพิ่มตัวกรอง
+งาน",0,15,0,4,1,2694.7
+"ตรวจสอบ
+Database",0,0,gemma4-31b-4bit,test10_261225_normal_010__NOTE_007,normal,black,mixed,ตรวจสอบ Database,"ตรวจสอบ
+Database",0,15,0,2,1,2180.9
+"ทดสอบ
+Register",0,0,gemma4-31b-4bit,test10_261225_normal_010__NOTE_008,normal,red,mixed,ทดสอบ Register,"ทดสอบ
+Register",0,13,0,2,1,2366.0
+"Review
+Auth API",0,0,gemma4-31b-4bit,test10_261225_normal_010__NOTE_009,normal,blue,en,Review Auth API,"Review
+Auth API",0,13,0,3,1,2384.0
+"Setup
+Project",0,0,gemma4-31b-4bit,test10_261225_normal_010__NOTE_010,normal,red,en,Setup Project,"Setup
+Project",0,12,0,2,1,2205.5
+"ล็อกอินน้า
+Login",7,2,gemma4-31b-4bit,test10_261225_normal_010__NOTE_011,normal,black,mixed,สร้างหน้า Login,"ล็อกอินน้า
+Login",7,14,2,3,0,2847.7
+"สร้างหน้า
+Dashboard",0,0,gemma4-31b-4bit,test10_261225_normal_010__NOTE_012,normal,black,mixed,สร้างหน้า Dashboard,"สร้างหน้า
+Dashboard",0,18,0,3,1,2352.6
+"พัฒนา
+Kanban",0,0,gemma4-31b-4bit,test10_261225_normal_010__NOTE_013,normal,black,mixed,พัฒนา Kanban,"พัฒนา
+Kanban",0,11,0,2,1,2383.1
+"กำหนด
+Requirement",0,0,gemma4-31b-4bit,test10_261225_normal_010__NOTE_014,normal,blue,mixed,กำหนด Requirement,"กำหนด
+Requirement",0,16,0,2,1,2167.7
+"ตรวจรอบ
+UI Design",1,2,gemma4-31b-4bit,test10_261225_normal_010__NOTE_015,normal,black,mixed,ตรวจสอบ UI Design,"ตรวจรอบ
+UI Design",1,15,2,3,0,2490.8
+"ออกแบบ
+Wireframe",0,0,gemma4-31b-4bit,test10_261225_normal_010__NOTE_016,normal,blue,mixed,ออกแบบ Wireframe,"ออกเเบบ
+Wireframe",2,15,2,2,0,2851.1
+"สร้าง
+Git Repository",0,0,gemma4-31b-4bit,test10_261225_normal_010__NOTE_017,normal,black,mixed,สร้าง Git Repository,"สร้าง
+Git Repository",0,18,0,3,1,2344.3
+"สร้าง Task
+API",0,0,gemma4-31b-4bit,test10_261225_normal_010__NOTE_018,normal,black,mixed,สร้าง Task API,"สร้าง Task
+API",0,12,0,3,1,2381.1
+"ระบบ
+ลบงาน",0,0,gemma4-31b-4bit,test10_261225_normal_010__NOTE_019,normal,black,th,ระบบลบงาน,"ระบบ
+ลบงาน",0,9,0,3,1,2523.6
+"ระบบ
+แก้ไขงาน",0,0,gemma4-31b-4bit,test10_261225_normal_010__NOTE_020,normal,blue,th,ระบบแก้ไขงาน,"ระบบ
+แก้ไขงาน",0,12,0,3,1,2376.1
+เป็น Dark Mode,4,1,openthai2.0-27b-4bit,test10_261225_normal_010__NOTE_001,normal,black,mixed,เพิ่ม Dark Mode,เป็น Dark Mode,4,13,1,3,0,4501.7
+Export Csv,2,1,openthai2.0-27b-4bit,test10_261225_normal_010__NOTE_002,normal,blue,en,Export CSV,Export Csv,2,9,1,2,0,4232.8
+รับ แจ้งเตือน,2,1,openthai2.0-27b-4bit,test10_261225_normal_010__NOTE_003,normal,black,th,ระบบแจ้งเตือน,รับ แจ้งเตือน,2,13,1,3,0,4753.4
+สิริรินทันหา,9,4,openthai2.0-27b-4bit,test10_261225_normal_010__NOTE_004,normal,black,th,สร้างระบบค้นหา,สิริ์จรินทันหา,9,14,4,3,0,4878.4
+เพื่อถามถือ API,5,3,openthai2.0-27b-4bit,test10_261225_normal_010__NOTE_005,normal,black,mixed,เชื่อมต่อ API,เพื่อถามถือ API,5,12,3,2,0,4801.8
+เพิ่มตัวกรอง งาน,0,0,openthai2.0-27b-4bit,test10_261225_normal_010__NOTE_006,normal,red,th,เพิ่มตัวกรองงาน,เพิ่มตัวกรอง งาน,0,15,0,4,1,4829.8
+ตรวจสอบ Database,0,0,openthai2.0-27b-4bit,test10_261225_normal_010__NOTE_007,normal,black,mixed,ตรวจสอบ Database,ตรวจสอบ Database,0,15,0,2,1,3969.1
+"จดสัญญา
+Register",5,2,openthai2.0-27b-4bit,test10_261225_normal_010__NOTE_008,normal,red,mixed,ทดสอบ Register,"จดสัญญา
+Register",5,13,2,2,0,4775.6
+Review Auth API,0,0,openthai2.0-27b-4bit,test10_261225_normal_010__NOTE_009,normal,blue,en,Review Auth API,Review Auth API,0,13,0,3,1,4261.0
+ตั้งค่าโครงการ (Setup Project),16,4,openthai2.0-27b-4bit,test10_261225_normal_010__NOTE_010,normal,red,en,Setup Project,ตั้งค่าโครงการ (Setup Project),16,12,4,2,0,5371.2
+สร้างหนัง Login,2,1,openthai2.0-27b-4bit,test10_261225_normal_010__NOTE_011,normal,black,mixed,สร้างหน้า Login,สร้างหนัง Login,2,14,1,3,0,4574.7
+สางำหน้า Dashboard,3,2,openthai2.0-27b-4bit,test10_261225_normal_010__NOTE_012,normal,black,mixed,สร้างหน้า Dashboard,ส่งำหน้า Dashboard,4,18,2,3,0,4829.4
+พัฒนา Kanban,0,0,openthai2.0-27b-4bit,test10_261225_normal_010__NOTE_013,normal,black,mixed,พัฒนา Kanban,พัฒน์ Kanban,1,11,1,2,0,4792.5
+กำหนด requirement,1,1,openthai2.0-27b-4bit,test10_261225_normal_010__NOTE_014,normal,blue,mixed,กำหนด Requirement,กำหนด requirement,1,16,1,2,0,4017.6
+"การจัดสรร
+UI Design",7,2,openthai2.0-27b-4bit,test10_261225_normal_010__NOTE_015,normal,black,mixed,ตรวจสอบ UI Design,"การจัดสรร
+UI Design",7,15,2,3,0,4220.9
+อีกแบบ Wireframe,1,2,openthai2.0-27b-4bit,test10_261225_normal_010__NOTE_016,normal,blue,mixed,ออกแบบ Wireframe,อีกแบบ Wireframe,1,15,2,2,0,4384.4
+ส่งข้อ Git Repository,5,2,openthai2.0-27b-4bit,test10_261225_normal_010__NOTE_017,normal,black,mixed,สร้าง Git Repository,ส่งข้อ Git Repository,5,18,2,3,0,4582.4
+ส่ง Task API,3,1,openthai2.0-27b-4bit,test10_261225_normal_010__NOTE_018,normal,black,mixed,สร้าง Task API,ส่ง Task API,3,12,1,3,0,4501.1
+ซิบบา วับงาน,5,3,openthai2.0-27b-4bit,test10_261225_normal_010__NOTE_019,normal,black,th,ระบบลบงาน,ซิบบู วับง้าน,6,9,4,3,0,5023.9
+รับใช้,9,3,openthai2.0-27b-4bit,test10_261225_normal_010__NOTE_020,normal,blue,th,ระบบแก้ไขงาน,รับใช้,9,12,3,3,0,4403.2

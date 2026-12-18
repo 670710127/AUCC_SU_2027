@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{CER (\%) by ink colour.}
+\label{tab:e2_ocr_by_ink}
+\begin{tabular}{lrrr}
+\toprule
+Model & black (n=12) & blue (n=5) & red (n=3) \\
+\midrule
+EasyOCR (th+en) & 50.6 & 41.5 & 30.0 \\
+OpenThai2.2 OCR-Text (CPU) & 81.7 & 78.5 & 65.0 \\
+Typhoon OCR2 0.8B (bf16) & 26.2 & 15.4 & 12.5 \\
+Typhoon OCR2 2B (bf16) & 16.5 & \textbf{0.0} & 2.5 \\
+Typhoon OCR 7B (bf16) & 196.3 & 176.9 & 227.5 \\
+Gemma 4 E2B (bf16) & 37.2 & 203.1 & 25.0 \\
+Gemma 4 E4B (bf16) & 27.4 & 9.2 & 35.0 \\
+Gemma 4 31B (4bit) & \textbf{4.9} & 3.1 & \textbf{0.0} \\
+OpenThai 2.0 27B (4bit) & 29.3 & 20.0 & 52.5 \\
+\bottomrule
+\end{tabular}
+\end{table}

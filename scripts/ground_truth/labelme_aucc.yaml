@@ -1,0 +1,11 @@
+# ตั้งค่า LabelMe สำหรับตี Ground Truth ชุดทดสอบ AUCC (สเปก Track 1 v2)
+# ใช้:  labelme data\label_test --config scripts\ground_truth\labelme_aucc.yaml
+auto_save: true
+sort_labels: false
+labels: [stickynote, corners]
+# flag ของภาพ: เลือกสภาพถ่าย 1 อย่าง (+ blur ถ้าภาพเบลอ)
+flags: [normal, low_light, bright, uneven_shadow, tilted, combined, blur]
+# flag ของโน้ตแต่ละใบ: สีหมึก (ติ๊กมากกว่า 1 = mixed), สีกระดาษ และช่องบนบอร์ด (2 อย่างหลังไม่บังคับ สคริปต์หาให้)
+label_flags:
+  stickynote: [ink_blue, ink_red, ink_black, color_yellow, color_pink, color_green, color_blue, color_orange, color_purple,
+               col_backlog, col_todo, col_doing, col_review, col_done, col_ambiguous]

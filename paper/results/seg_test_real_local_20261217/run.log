@@ -1,0 +1,119 @@
+===== cell 2
+ผลจะอยู่ที่ /tmp/claude-1000/s/871553669659/scratchpad/eval_real/20261217_0002_test_real
+  Mask R-CNN: พบ /home/first/DATA/Day3/AUCC/final/seg/weights/best.pth
+GPU: NVIDIA GeForce GTX 1650 SUPER
+===== cell 3
+ชุดทดสอบ test_real: 23 ภาพ, 461 โน้ต  (/home/first/DATA/Day3/AUCC/data/test_real)
+           images  notes  notes_per_image
+condition                                
+bright          8    160             20.0
+low_light       8    160             20.0
+normal          7    141             20.1
+ทั้งหมด        23    461             20.0
+
+สีหมึก: {'black': 269, 'blue': 120, 'red': 72}
+ช่อง: {'Done': 232, 'Backlog': 105, 'Review': 52, 'Todo': 36, 'Doing': 36}
+มีขอบเขตช่อง (column_polygons) ใน GT: 23 / 23 ภาพ  (ไม่มี = ข้ามการจัดช่อง ให้รัน make_gt.py เวอร์ชันล่าสุด)
+===== cell 4
+adapters: Mask R-CNN, OpenCV
+===== cell 5
+ใช้ Mask R-CNN ที่เทรนแล้ว: /home/first/DATA/Day3/AUCC/final/seg/weights/best.pth (ไม่เทรนในช่องนี้)
+===== cell 6
+pipeline พร้อม  (จัดช่องจาก: OCR+เส้นแบ่ง )
+โหลด EasyOCR แล้ว (2 วินาที)
+===== cell 7
+evaluator พร้อม
+===== cell 8
+
+=== Mask R-CNN ===
+  23/23 ภาพสำเร็จ, 37 วินาที, peak RAM 1813 MB
+
+=== OpenCV ===
+  23/23 ภาพสำเร็จ, 18 วินาที, peak RAM 1816 MB
+
+บันทึก log: /tmp/claude-1000/s/871553669659/scratchpad/eval_real/20261217_0002_test_real
+===== cell 9
+/tmp/claude-1000/s/871553669659/scratchpad/scripts/eval_real.py:1681: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(RUN_DIR / "figures" / "E1_map_by_model.png"); plt.show()
+/tmp/claude-1000/s/871553669659/scratchpad/scripts/eval_real.py:1706: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  ax.set_title("E1: accuracy vs speed"); fig.tight_layout(); fig.savefig(RUN_DIR / "figures" / "E1_f1_vs_latency.png"); plt.show()
+/tmp/claude-1000/s/871553669659/scratchpad/scripts/eval_real.py:1712: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.tight_layout(); plt.savefig(RUN_DIR / "figures" / "E1_latency_breakdown.png"); plt.show()
+           output box mAP50 box mAP50-95 mask mAP50 mask mAP50-95     P     R F1 (micro) F1/img mean       F1 95% CI mask IoU (TP) Count MAE count exact % column acc (TP) column E2E recall ambiguous % latency mean ms latency median ms latency P95 ms failure %  peak RAM MB  peak VRAM MB
+Mask R-CNN   mask     1.000        0.874      1.000         0.892 0.954 1.000      0.977       0.977  [0.967, 0.986]         0.927     0.957        39.130           0.950             0.950       1.085         842.281           837.552        873.052     0.000     1813.070      1409.041
+OpenCV       mask     0.269        0.168      0.261         0.165 0.639 0.289      0.398       0.391  [0.318, 0.460]         0.799    11.000         0.000           0.955             0.275       0.000         680.177           674.806        728.766     0.000     1815.879      1209.256
+
+ตารางหลัก E1 (paper):
+                               family               training  box mAP@50  box mAP@50:95  mask mAP@50  mask mAP@50:95  mask IoU     P     R    F1  Count MAE  latency ms
+Mask R-CNN     Mask R-CNN (two-stage)  fine-tuned, same data       1.000          0.874        1.000           0.892     0.927 0.954 1.000 0.977      0.957     842.281
+OpenCV      Classical (HSV + contour)            no training       0.269          0.168        0.261           0.165     0.799 0.639 0.289 0.398     11.000     680.177
+
+         reference  n_images  mean diff F1  wilcoxon p
+model                                                 
+OpenCV  Mask R-CNN        23        0.5862      0.0000
+===== cell 10
+/tmp/claude-1000/s/871553669659/scratchpad/scripts/eval_real.py:1735: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  ax.set_title("E2: F1 by capture condition"); plt.tight_layout(); plt.savefig(RUN_DIR / "figures" / "E2_f1_by_condition.png"); plt.show()
+F1 แยกสภาพถ่าย
+condition   normal  low_light  bright
+model                                
+Mask R-CNN   0.979      0.982   0.970
+OpenCV       0.420      0.458   0.318
+* บางสภาพมีภาพน้อยกว่า 20 ภาพ (สเปกกำหนด 20/สภาพ) ตัวเลขยังแกว่ง
+
+recall แยกสีหมึก
+            black (n=269)  blue (n=120)  red (n=72)
+model                                              
+Mask R-CNN          1.000         1.000       1.000
+OpenCV              0.301         0.300       0.222
+===== cell 12
+            TP notes  corner err mean px  corner err median px  corner err P95 px  corner err % diag  angle MAE deg  approxPolyDP %  minAreaRect %  passed %  warning %  failed %
+Mask R-CNN    461.00                2.59                  2.55               3.87               1.91           1.27          100.00           0.00     96.27       3.31      0.41
+OpenCV        133.00               10.79                  5.74              35.31               7.79           2.61          100.00           0.00     67.79      32.21      0.00
+
+                                        coverage  background leakage  corner err px
+model      crop method                                                             
+Mask R-CNN warpPerspective (4 corners)     0.978               0.033          2.595
+           bbox crop                       0.999               0.201         10.994
+           warpAffine (minAreaRect)        0.999               0.160          8.412
+OpenCV     warpPerspective (4 corners)     0.892               0.103         10.791
+           bbox crop                       0.972               0.258         19.307
+           warpAffine (minAreaRect)        0.969               0.234         17.853
+
+เหตุผล quality ที่พบ: {'skewed_corners': 8, 'unusual_aspect': 4}
+===== cell 14
+/tmp/claude-1000/s/871553669659/scratchpad/scripts/eval_real.py:1808: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(RUN_DIR / "figures" / fname); plt.show()
+/tmp/claude-1000/s/871553669659/scratchpad/scripts/eval_real.py:1808: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  fig.tight_layout(); fig.savefig(RUN_DIR / "figures" / fname); plt.show()
+A) ขั้นหาช่องล้วน (mask GT):
+                          step 05 (GT masks)
+images                                23.000
+status ok %                           86.957
+status failed %                        0.000
+headers found (of 5)                   4.870
+divider fallback / image               0.000
+divider error (% width)                0.425
+time ms                              527.132
+notes                                461.000
+Column Accuracy                        0.931
+ambiguous %                            1.085
+unassigned %                           5.857
+acc Backlog                            0.848
+acc Todo                               1.000
+acc Doing                              1.000
+acc Review                             1.000
+acc Done                               0.931
+
+แยกสภาพถ่าย:
+           notes  Column Accuracy  ambiguous %  unassigned %
+bright     160.0            0.900        3.125         6.875
+low_light  160.0            0.938        0.000         6.250
+normal     141.0            0.957        0.000         4.255
+
+B) end-to-end:
+              source GT notes matched (TP) Column Accuracy (TP) Column Accuracy E2E ambiguous % unassigned % acc Backlog acc Todo acc Doing acc Review  acc Done divider error (% width)   column ms
+Mask R-CNN  detected      461          461             0.950108            0.950108    1.084599     3.470716    0.857143      1.0       1.0        1.0  0.965517                0.666504  528.489716
+OpenCV      detected      461          133             0.954887            0.275488         0.0     4.511278    0.818182      1.0       1.0        1.0       1.0                 0.51249  670.136069
+
+ภาพตรวจด้วยตา: /tmp/claude-1000/s/871553669659/scratchpad/eval_real/20261217_0002_test_real/figures/columns

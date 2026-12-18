@@ -1,0 +1,2 @@
+model,reference,n_images,mean diff F1,wilcoxon p
+YOLO11m-seg,GDINO+SAM2,23,0.0020715677328664063,0.4929185128686969

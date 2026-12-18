@@ -1,0 +1,12 @@
+\begin{table}
+\caption{E1: instance segmentation models from different families on the same test set (box-only models have no mask metrics)}
+\label{tab:E1_main}
+\begin{tabular}{lllrrrrrrrrrr}
+\toprule
+ & family & training & box mAP@50 & box mAP@50:95 & mask mAP@50 & mask mAP@50:95 & mask IoU & P & R & F1 & Count MAE & latency ms \\
+\midrule
+YOLO11m-seg & YOLO-seg (one-stage) & fine-tuned (ours) & 1.000 & 0.931 & 1.000 & 0.867 & 0.915 & 0.989 & 1.000 & 0.995 & 0.217 & 462.883 \\
+GDINO+SAM2 & SAM-based (open-vocab det + SAM 2) & zero-shot & 1.000 & 0.840 & 1.000 & 0.897 & 0.933 & 0.994 & 1.000 & 0.997 & 0.130 & 882.217 \\
+\bottomrule
+\end{tabular}
+\end{table}

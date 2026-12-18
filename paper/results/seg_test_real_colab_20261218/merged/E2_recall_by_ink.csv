@@ -1,0 +1,5 @@
+﻿run,model,black (n=269),blue (n=120),red (n=72)
+seg_test_real_local_20261217,Mask R-CNN,1.0,1.0,1.0
+seg_test_real_local_20261217,OpenCV,0.3011152416356877,0.3,0.2222222222222222
+20261218_1519_test_real,YOLO11m-seg,1.0,1.0,1.0
+20261218_1519_test_real,GDINO+SAM2,1.0,1.0,1.0

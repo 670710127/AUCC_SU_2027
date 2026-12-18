@@ -1,0 +1,19 @@
+{
+ "weights": "/data/Day3/AUCC/final/seg/weights/best.pth",
+ "weights_md5": "5ea783fe94f71ae09dda41ea8cab5b69",
+ "images": [
+  "liney-edited-1797610470768.png",
+  "liney-edited-1797610492386.png",
+  "liney-edited-1797610510927.png",
+  "liney-edited-1797610594331.png",
+  "liney-edited-1797610618125.png",
+  "liney-edited-1797610633852.png",
+  "liney-edited-1797610651071.png",
+  "liney-edited-1797610666959.png",
+  "liney-edited-1797610681347.png",
+  "liney-edited-1797610696250.png",
+  "liney-edited-1797610711484.png"
+ ],
+ "floor": 0.3,
+ "device": "cpu"
+}

@@ -1,0 +1,1623 @@
+{
+ "image_id": "LINE_ALBUM_กระดาน_261210_2_mixed0057",
+ "file": "LINE_ALBUM_กระดาน_261210_2_mixed0057.jpg",
+ "width": 1477,
+ "height": 1108,
+ "condition": "bright",
+ "blur": false,
+ "board": "",
+ "pen_brand": "Horse",
+ "allowed_ink_colors": [
+  "blue",
+  "red",
+  "black"
+ ],
+ "columns": [
+  "Backlog",
+  "Todo",
+  "Doing",
+  "Review",
+  "Done"
+ ],
+ "board_template": "LINE_ALBUM_กระดาน_261210_2.json",
+ "column_polygons": {
+  "Backlog": [
+   [
+    10.0,
+    405.0
+   ],
+   [
+    395.0,
+    405.0
+   ],
+   [
+    393.0,
+    1000.0
+   ],
+   [
+    10.0,
+    1000.0
+   ]
+  ],
+  "Todo": [
+   [
+    395.0,
+    405.0
+   ],
+   [
+    612.0,
+    405.0
+   ],
+   [
+    588.0,
+    1000.0
+   ],
+   [
+    393.0,
+    1000.0
+   ]
+  ],
+  "Doing": [
+   [
+    612.0,
+    405.0
+   ],
+   [
+    872.0,
+    405.0
+   ],
+   [
+    865.0,
+    1000.0
+   ],
+   [
+    588.0,
+    1000.0
+   ]
+  ],
+  "Review": [
+   [
+    872.0,
+    405.0
+   ],
+   [
+    1132.0,
+    405.0
+   ],
+   [
+    1138.0,
+    1000.0
+   ],
+   [
+    865.0,
+    1000.0
+   ]
+  ],
+  "Done": [
+   [
+    1132.0,
+    405.0
+   ],
+   [
+    1460.0,
+    405.0
+   ],
+   [
+    1460.0,
+    1000.0
+   ],
+   [
+    1138.0,
+    1000.0
+   ]
+  ]
+ },
+ "notes": [
+  {
+   "instance_id": "NOTE_001",
+   "bbox_xyxy": [
+    58.0,
+    421.0,
+    153.0,
+    517.0
+   ],
+   "corners": [
+    [
+     58.0,
+     425.0
+    ],
+    [
+     148.0,
+     421.0
+    ],
+    [
+     152.0,
+     513.0
+    ],
+    [
+     61.0,
+     516.0
+    ]
+   ],
+   "corners_source": "auto_approx",
+   "rotation_deg": -2.54,
+   "note_color": "green",
+   "ink_color_gt": "none",
+   "gt_column_id": 0,
+   "gt_column": "Backlog",
+   "gt_column_status": "assigned",
+   "gt_column_source": "meta",
+   "polygon": [
+    [
+     148.0,
+     421.0
+    ],
+    [
+     58.0,
+     425.0
+    ],
+    [
+     59.0,
+     513.0
+    ],
+    [
+     61.0,
+     516.0
+    ],
+    [
+     80.0,
+     517.0
+    ],
+    [
+     152.0,
+     513.0
+    ],
+    [
+     153.0,
+     490.0
+    ]
+   ],
+   "mask_type": "polygon"
+  },
+  {
+   "instance_id": "NOTE_002",
+   "bbox_xyxy": [
+    81.0,
+    536.0,
+    174.0,
+    621.0
+   ],
+   "corners": [
+    [
+     98.0,
+     536.0
+    ],
+    [
+     174.0,
+     544.0
+    ],
+    [
+     159.0,
+     621.0
+    ],
+    [
+     81.0,
+     611.0
+    ]
+   ],
+   "corners_source": "auto_approx",
+   "rotation_deg": 6.01,
+   "note_color": "orange",
+   "ink_color_gt": "red",
+   "gt_column_id": 0,
+   "gt_column": "Backlog",
+   "gt_column_status": "assigned",
+   "gt_column_source": "meta",
+   "polygon": [
+    [
+     98.0,
+     536.0
+    ],
+    [
+     88.0,
+     575.0
+    ],
+    [
+     81.0,
+     611.0
+    ],
+    [
+     97.0,
+     614.0
+    ],
+    [
+     144.0,
+     618.0
+    ],
+    [
+     159.0,
+     621.0
+    ],
+    [
+     165.0,
+     598.0
+    ],
+    [
+     174.0,
+     544.0
+    ]
+   ],
+   "mask_type": "polygon"
+  },
+  {
+   "instance_id": "NOTE_003",
+   "bbox_xyxy": [
+    250.0,
+    418.0,
+    346.0,
+    518.0
+   ],
+   "corners": [
+    [
+     251.0,
+     428.0
+    ],
+    [
+     340.0,
+     418.0
+    ],
+    [
+     346.0,
+     506.0
+    ],
+    [
+     258.0,
+     518.0
+    ]
+   ],
+   "corners_source": "auto_approx",
+   "rotation_deg": -6.41,
+   "note_color": "pink",
+   "ink_color_gt": "mixed",
+   "gt_column_id": 0,
+   "gt_column": "Backlog",
+   "gt_column_status": "assigned",
+   "gt_column_source": "meta",
+   "polygon": [
+    [
+     340.0,
+     418.0
+    ],
+    [
+     327.0,
+     418.0
+    ],
+    [
+     313.0,
+     421.0
+    ],
+    [
+     251.0,
+     428.0
+    ],
+    [
+     250.0,
+     440.0
+    ],
+    [
+     254.0,
+     486.0
+    ],
+    [
+     256.0,
+     493.0
+    ],
+    [
+     255.0,
+     497.0
+    ],
+    [
+     257.0,
+     504.0
+    ],
+    [
+     256.0,
+     509.0
+    ],
+    [
+     258.0,
+     518.0
+    ],
+    [
+     346.0,
+     506.0
+    ],
+    [
+     342.0,
+     436.0
+    ],
+    [
+     343.0,
+     426.0
+    ],
+    [
+     342.0,
+     420.0
+    ]
+   ],
+   "mask_type": "polygon"
+  },
+  {
+   "instance_id": "NOTE_004",
+   "bbox_xyxy": [
+    221.0,
+    538.0,
+    309.0,
+    623.0
+   ],
+   "corners": [
+    [
+     224.0,
+     538.0
+    ],
+    [
+     307.0,
+     539.0
+    ],
+    [
+     309.0,
+     623.0
+    ],
+    [
+     222.0,
+     623.0
+    ]
+   ],
+   "corners_source": "auto_approx",
+   "rotation_deg": 0.69,
+   "note_color": "orange",
+   "ink_color_gt": "black",
+   "gt_column_id": 0,
+   "gt_column": "Backlog",
+   "gt_column_status": "assigned",
+   "gt_column_source": "meta",
+   "polygon": [
+    [
+     224.0,
+     538.0
+    ],
+    [
+     221.0,
+     595.0
+    ],
+    [
+     222.0,
+     623.0
+    ],
+    [
+     309.0,
+     623.0
+    ],
+    [
+     307.0,
+     539.0
+    ]
+   ],
+   "mask_type": "polygon"
+  },
+  {
+   "instance_id": "NOTE_005",
+   "bbox_xyxy": [
+    224.0,
+    641.0,
+    306.0,
+    723.0
+   ],
+   "corners": [
+    [
+     224.0,
+     647.0
+    ],
+    [
+     300.0,
+     641.0
+    ],
+    [
+     306.0,
+     717.0
+    ],
+    [
+     229.0,
+     722.0
+    ]
+   ],
+   "corners_source": "auto_approx",
+   "rotation_deg": -4.51,
+   "note_color": "pink",
+   "ink_color_gt": "black",
+   "gt_column_id": 0,
+   "gt_column": "Backlog",
+   "gt_column_status": "assigned",
+   "gt_column_source": "meta",
+   "polygon": [
+    [
+     300.0,
+     641.0
+    ],
+    [
+     224.0,
+     647.0
+    ],
+    [
+     227.0,
+     673.0
+    ],
+    [
+     227.0,
+     699.0
+    ],
+    [
+     229.0,
+     722.0
+    ],
+    [
+     238.0,
+     723.0
+    ],
+    [
+     248.0,
+     721.0
+    ],
+    [
+     292.0,
+     719.0
+    ],
+    [
+     306.0,
+     717.0
+    ],
+    [
+     302.0,
+     650.0
+    ]
+   ],
+   "mask_type": "polygon"
+  },
+  {
+   "instance_id": "NOTE_006",
+   "bbox_xyxy": [
+    269.0,
+    743.0,
+    358.0,
+    829.0
+   ],
+   "corners": [
+    [
+     271.0,
+     743.0
+    ],
+    [
+     355.0,
+     743.0
+    ],
+    [
+     357.0,
+     827.0
+    ],
+    [
+     271.0,
+     829.0
+    ]
+   ],
+   "corners_source": "auto_approx",
+   "rotation_deg": 0.0,
+   "note_color": "yellow",
+   "ink_color_gt": "none",
+   "gt_column_id": 0,
+   "gt_column": "Backlog",
+   "gt_column_status": "assigned",
+   "gt_column_source": "meta",
+   "polygon": [
+    [
+     271.0,
+     743.0
+    ],
+    [
+     269.0,
+     755.0
+    ],
+    [
+     269.0,
+     803.0
+    ],
+    [
+     271.0,
+     829.0
+    ],
+    [
+     330.0,
+     829.0
+    ],
+    [
+     357.0,
+     827.0
+    ],
+    [
+     358.0,
+     806.0
+    ],
+    [
+     356.0,
+     800.0
+    ],
+    [
+     357.0,
+     768.0
+    ],
+    [
+     355.0,
+     743.0
+    ]
+   ],
+   "mask_type": "polygon"
+  },
+  {
+   "instance_id": "NOTE_007",
+   "bbox_xyxy": [
+    216.0,
+    850.0,
+    317.0,
+    950.0
+   ],
+   "corners": [
+    [
+     216.0,
+     856.0
+    ],
+    [
+     307.0,
+     850.0
+    ],
+    [
+     317.0,
+     941.0
+    ],
+    [
+     221.0,
+     949.0
+    ]
+   ],
+   "corners_source": "auto_approx",
+   "rotation_deg": -3.77,
+   "note_color": "green",
+   "ink_color_gt": "blue",
+   "gt_column_id": 0,
+   "gt_column": "Backlog",
+   "gt_column_status": "assigned",
+   "gt_column_source": "meta",
+   "polygon": [
+    [
+     307.0,
+     850.0
+    ],
+    [
+     260.0,
+     852.0
+    ],
+    [
+     216.0,
+     856.0
+    ],
+    [
+     219.0,
+     935.0
+    ],
+    [
+     221.0,
+     949.0
+    ],
+    [
+     232.0,
+     950.0
+    ],
+    [
+     253.0,
+     947.0
+    ],
+    [
+     311.0,
+     943.0
+    ],
+    [
+     317.0,
+     941.0
+    ],
+    [
+     316.0,
+     916.0
+    ],
+    [
+     311.0,
+     885.0
+    ],
+    [
+     309.0,
+     853.0
+    ]
+   ],
+   "mask_type": "polygon"
+  },
+  {
+   "instance_id": "NOTE_008",
+   "bbox_xyxy": [
+    424.0,
+    418.0,
+    512.0,
+    504.0
+   ],
+   "corners": [
+    [
+     429.0,
+     418.0
+    ],
+    [
+     512.0,
+     424.0
+    ],
+    [
+     505.0,
+     503.0
+    ],
+    [
+     425.0,
+     499.0
+    ]
+   ],
+   "corners_source": "auto_approx",
+   "rotation_deg": 4.13,
+   "note_color": "yellow",
+   "ink_color_gt": "none",
+   "gt_column_id": 1,
+   "gt_column": "Todo",
+   "gt_column_status": "assigned",
+   "gt_column_source": "meta",
+   "polygon": [
+    [
+     429.0,
+     418.0
+    ],
+    [
+     427.0,
+     428.0
+    ],
+    [
+     424.0,
+     493.0
+    ],
+    [
+     425.0,
+     499.0
+    ],
+    [
+     435.0,
+     501.0
+    ],
+    [
+     500.0,
+     504.0
+    ],
+    [
+     505.0,
+     503.0
+    ],
+    [
+     506.0,
+     482.0
+    ],
+    [
+     511.0,
+     451.0
+    ],
+    [
+     512.0,
+     424.0
+    ],
+    [
+     499.0,
+     422.0
+    ],
+    [
+     465.0,
+     421.0
+    ],
+    [
+     458.0,
+     419.0
+    ]
+   ],
+   "mask_type": "polygon"
+  },
+  {
+   "instance_id": "NOTE_009",
+   "bbox_xyxy": [
+    699.0,
+    423.0,
+    783.0,
+    505.0
+   ],
+   "corners": [
+    [
+     700.0,
+     426.0
+    ],
+    [
+     779.0,
+     423.0
+    ],
+    [
+     780.0,
+     502.0
+    ],
+    [
+     701.0,
+     504.0
+    ]
+   ],
+   "corners_source": "auto_approx",
+   "rotation_deg": -2.18,
+   "note_color": "purple",
+   "ink_color_gt": "blue",
+   "gt_column_id": 2,
+   "gt_column": "Doing",
+   "gt_column_status": "assigned",
+   "gt_column_source": "meta",
+   "polygon": [
+    [
+     700.0,
+     426.0
+    ],
+    [
+     699.0,
+     475.0
+    ],
+    [
+     701.0,
+     504.0
+    ],
+    [
+     704.0,
+     505.0
+    ],
+    [
+     736.0,
+     503.0
+    ],
+    [
+     774.0,
+     503.0
+    ],
+    [
+     780.0,
+     502.0
+    ],
+    [
+     783.0,
+     497.0
+    ],
+    [
+     781.0,
+     490.0
+    ],
+    [
+     779.0,
+     423.0
+    ],
+    [
+     706.0,
+     424.0
+    ]
+   ],
+   "mask_type": "polygon"
+  },
+  {
+   "instance_id": "NOTE_010",
+   "bbox_xyxy": [
+    944.0,
+    419.0,
+    1031.0,
+    507.0
+   ],
+   "corners": [
+    [
+     944.0,
+     424.0
+    ],
+    [
+     1027.0,
+     419.0
+    ],
+    [
+     1030.0,
+     501.0
+    ],
+    [
+     949.0,
+     506.0
+    ]
+   ],
+   "corners_source": "auto_approx",
+   "rotation_deg": -3.45,
+   "note_color": "purple",
+   "ink_color_gt": "blue",
+   "gt_column_id": 3,
+   "gt_column": "Review",
+   "gt_column_status": "assigned",
+   "gt_column_source": "meta",
+   "polygon": [
+    [
+     1027.0,
+     419.0
+    ],
+    [
+     944.0,
+     424.0
+    ],
+    [
+     944.0,
+     434.0
+    ],
+    [
+     946.0,
+     441.0
+    ],
+    [
+     947.0,
+     501.0
+    ],
+    [
+     949.0,
+     506.0
+    ],
+    [
+     958.0,
+     507.0
+    ],
+    [
+     969.0,
+     505.0
+    ],
+    [
+     1030.0,
+     501.0
+    ],
+    [
+     1031.0,
+     486.0
+    ],
+    [
+     1028.0,
+     457.0
+    ]
+   ],
+   "mask_type": "polygon"
+  },
+  {
+   "instance_id": "NOTE_011",
+   "bbox_xyxy": [
+    951.0,
+    525.0,
+    1048.0,
+    618.0
+   ],
+   "corners": [
+    [
+     953.0,
+     525.0
+    ],
+    [
+     1046.0,
+     525.0
+    ],
+    [
+     1048.0,
+     616.0
+    ],
+    [
+     953.0,
+     618.0
+    ]
+   ],
+   "corners_source": "auto_approx",
+   "rotation_deg": 0.0,
+   "note_color": "blue",
+   "ink_color_gt": "black",
+   "gt_column_id": 3,
+   "gt_column": "Review",
+   "gt_column_status": "assigned",
+   "gt_column_source": "meta",
+   "polygon": [
+    [
+     953.0,
+     525.0
+    ],
+    [
+     951.0,
+     611.0
+    ],
+    [
+     953.0,
+     618.0
+    ],
+    [
+     1038.0,
+     618.0
+    ],
+    [
+     1048.0,
+     616.0
+    ],
+    [
+     1046.0,
+     525.0
+    ]
+   ],
+   "mask_type": "polygon"
+  },
+  {
+   "instance_id": "NOTE_012",
+   "bbox_xyxy": [
+    996.0,
+    639.0,
+    1086.0,
+    730.0
+   ],
+   "corners": [
+    [
+     996.0,
+     642.0
+    ],
+    [
+     1082.0,
+     639.0
+    ],
+    [
+     1086.0,
+     726.0
+    ],
+    [
+     1000.0,
+     730.0
+    ]
+   ],
+   "corners_source": "auto_approx",
+   "rotation_deg": -2.0,
+   "note_color": "pink",
+   "ink_color_gt": "mixed",
+   "gt_column_id": 3,
+   "gt_column": "Review",
+   "gt_column_status": "assigned",
+   "gt_column_source": "meta",
+   "polygon": [
+    [
+     1082.0,
+     639.0
+    ],
+    [
+     1055.0,
+     641.0
+    ],
+    [
+     996.0,
+     642.0
+    ],
+    [
+     998.0,
+     704.0
+    ],
+    [
+     997.0,
+     713.0
+    ],
+    [
+     998.0,
+     727.0
+    ],
+    [
+     1000.0,
+     730.0
+    ],
+    [
+     1086.0,
+     726.0
+    ],
+    [
+     1086.0,
+     700.0
+    ]
+   ],
+   "mask_type": "polygon"
+  },
+  {
+   "instance_id": "NOTE_013",
+   "bbox_xyxy": [
+    925.0,
+    748.0,
+    1016.0,
+    839.0
+   ],
+   "corners": [
+    [
+     931.0,
+     748.0
+    ],
+    [
+     1016.0,
+     752.0
+    ],
+    [
+     1012.0,
+     839.0
+    ],
+    [
+     927.0,
+     834.0
+    ]
+   ],
+   "corners_source": "auto_approx",
+   "rotation_deg": 2.69,
+   "note_color": "orange",
+   "ink_color_gt": "red",
+   "gt_column_id": 3,
+   "gt_column": "Review",
+   "gt_column_status": "assigned",
+   "gt_column_source": "meta",
+   "polygon": [
+    [
+     931.0,
+     748.0
+    ],
+    [
+     929.0,
+     772.0
+    ],
+    [
+     930.0,
+     790.0
+    ],
+    [
+     925.0,
+     830.0
+    ],
+    [
+     927.0,
+     834.0
+    ],
+    [
+     1012.0,
+     839.0
+    ],
+    [
+     1014.0,
+     837.0
+    ],
+    [
+     1016.0,
+     814.0
+    ],
+    [
+     1016.0,
+     752.0
+    ]
+   ],
+   "mask_type": "polygon"
+  },
+  {
+   "instance_id": "NOTE_014",
+   "bbox_xyxy": [
+    979.0,
+    858.0,
+    1076.0,
+    955.0
+   ],
+   "corners": [
+    [
+     979.0,
+     863.0
+    ],
+    [
+     1071.0,
+     858.0
+    ],
+    [
+     1076.0,
+     950.0
+    ],
+    [
+     983.0,
+     954.0
+    ]
+   ],
+   "corners_source": "auto_approx",
+   "rotation_deg": -3.11,
+   "note_color": "orange",
+   "ink_color_gt": "black",
+   "gt_column_id": 3,
+   "gt_column": "Review",
+   "gt_column_status": "assigned",
+   "gt_column_source": "meta",
+   "polygon": [
+    [
+     1071.0,
+     858.0
+    ],
+    [
+     979.0,
+     863.0
+    ],
+    [
+     981.0,
+     882.0
+    ],
+    [
+     981.0,
+     925.0
+    ],
+    [
+     983.0,
+     954.0
+    ],
+    [
+     995.0,
+     955.0
+    ],
+    [
+     1076.0,
+     950.0
+    ],
+    [
+     1074.0,
+     886.0
+    ]
+   ],
+   "mask_type": "polygon"
+  },
+  {
+   "instance_id": "NOTE_015",
+   "bbox_xyxy": [
+    1149.0,
+    418.0,
+    1237.0,
+    505.0
+   ],
+   "corners": [
+    [
+     1149.0,
+     427.0
+    ],
+    [
+     1231.0,
+     418.0
+    ],
+    [
+     1237.0,
+     499.0
+    ],
+    [
+     1157.0,
+     505.0
+    ]
+   ],
+   "corners_source": "auto_approx",
+   "rotation_deg": -6.26,
+   "note_color": "blue",
+   "ink_color_gt": "none",
+   "gt_column_id": 4,
+   "gt_column": "Done",
+   "gt_column_status": "assigned",
+   "gt_column_source": "meta",
+   "polygon": [
+    [
+     1231.0,
+     418.0
+    ],
+    [
+     1219.0,
+     418.0
+    ],
+    [
+     1212.0,
+     420.0
+    ],
+    [
+     1161.0,
+     424.0
+    ],
+    [
+     1149.0,
+     427.0
+    ],
+    [
+     1150.0,
+     451.0
+    ],
+    [
+     1153.0,
+     463.0
+    ],
+    [
+     1157.0,
+     505.0
+    ],
+    [
+     1202.0,
+     503.0
+    ],
+    [
+     1237.0,
+     499.0
+    ],
+    [
+     1233.0,
+     420.0
+    ]
+   ],
+   "mask_type": "polygon"
+  },
+  {
+   "instance_id": "NOTE_016",
+   "bbox_xyxy": [
+    1335.0,
+    418.0,
+    1425.0,
+    508.0
+   ],
+   "corners": [
+    [
+     1338.0,
+     418.0
+    ],
+    [
+     1424.0,
+     423.0
+    ],
+    [
+     1423.0,
+     508.0
+    ],
+    [
+     1336.0,
+     501.0
+    ]
+   ],
+   "corners_source": "auto_approx",
+   "rotation_deg": 3.33,
+   "note_color": "green",
+   "ink_color_gt": "blue",
+   "gt_column_id": 4,
+   "gt_column": "Done",
+   "gt_column_status": "assigned",
+   "gt_column_source": "meta",
+   "polygon": [
+    [
+     1338.0,
+     418.0
+    ],
+    [
+     1337.0,
+     480.0
+    ],
+    [
+     1335.0,
+     493.0
+    ],
+    [
+     1336.0,
+     501.0
+    ],
+    [
+     1394.0,
+     506.0
+    ],
+    [
+     1402.0,
+     508.0
+    ],
+    [
+     1423.0,
+     508.0
+    ],
+    [
+     1425.0,
+     501.0
+    ],
+    [
+     1424.0,
+     423.0
+    ],
+    [
+     1404.0,
+     420.0
+    ],
+    [
+     1392.0,
+     421.0
+    ]
+   ],
+   "mask_type": "polygon"
+  },
+  {
+   "instance_id": "NOTE_017",
+   "bbox_xyxy": [
+    1315.0,
+    530.0,
+    1402.0,
+    615.0
+   ],
+   "corners": [
+    [
+     1320.0,
+     530.0
+    ],
+    [
+     1401.0,
+     533.0
+    ],
+    [
+     1399.0,
+     614.0
+    ],
+    [
+     1315.0,
+     608.0
+    ]
+   ],
+   "corners_source": "auto_approx",
+   "rotation_deg": 2.12,
+   "note_color": "purple",
+   "ink_color_gt": "blue",
+   "gt_column_id": 4,
+   "gt_column": "Done",
+   "gt_column_status": "assigned",
+   "gt_column_source": "meta",
+   "polygon": [
+    [
+     1320.0,
+     530.0
+    ],
+    [
+     1318.0,
+     539.0
+    ],
+    [
+     1318.0,
+     583.0
+    ],
+    [
+     1315.0,
+     608.0
+    ],
+    [
+     1317.0,
+     610.0
+    ],
+    [
+     1348.0,
+     611.0
+    ],
+    [
+     1395.0,
+     615.0
+    ],
+    [
+     1399.0,
+     614.0
+    ],
+    [
+     1401.0,
+     607.0
+    ],
+    [
+     1402.0,
+     584.0
+    ],
+    [
+     1401.0,
+     533.0
+    ],
+    [
+     1394.0,
+     531.0
+    ]
+   ],
+   "mask_type": "polygon"
+  },
+  {
+   "instance_id": "NOTE_018",
+   "bbox_xyxy": [
+    1328.0,
+    636.0,
+    1412.0,
+    719.0
+   ],
+   "corners": [
+    [
+     1336.0,
+     636.0
+    ],
+    [
+     1412.0,
+     642.0
+    ],
+    [
+     1405.0,
+     719.0
+    ],
+    [
+     1328.0,
+     713.0
+    ]
+   ],
+   "corners_source": "auto_approx",
+   "rotation_deg": 4.51,
+   "note_color": "green",
+   "ink_color_gt": "black",
+   "gt_column_id": 4,
+   "gt_column": "Done",
+   "gt_column_status": "assigned",
+   "gt_column_source": "meta",
+   "polygon": [
+    [
+     1336.0,
+     636.0
+    ],
+    [
+     1334.0,
+     641.0
+    ],
+    [
+     1332.0,
+     669.0
+    ],
+    [
+     1329.0,
+     685.0
+    ],
+    [
+     1328.0,
+     713.0
+    ],
+    [
+     1369.0,
+     716.0
+    ],
+    [
+     1378.0,
+     718.0
+    ],
+    [
+     1405.0,
+     719.0
+    ],
+    [
+     1407.0,
+     717.0
+    ],
+    [
+     1408.0,
+     712.0
+    ],
+    [
+     1408.0,
+     682.0
+    ],
+    [
+     1411.0,
+     663.0
+    ],
+    [
+     1412.0,
+     642.0
+    ],
+    [
+     1385.0,
+     639.0
+    ],
+    [
+     1371.0,
+     639.0
+    ],
+    [
+     1362.0,
+     637.0
+    ]
+   ],
+   "mask_type": "polygon"
+  },
+  {
+   "instance_id": "NOTE_019",
+   "bbox_xyxy": [
+    1352.0,
+    738.0,
+    1435.0,
+    821.0
+   ],
+   "corners": [
+    [
+     1357.0,
+     738.0
+    ],
+    [
+     1435.0,
+     742.0
+    ],
+    [
+     1431.0,
+     821.0
+    ],
+    [
+     1352.0,
+     815.0
+    ]
+   ],
+   "corners_source": "auto_approx",
+   "rotation_deg": 2.94,
+   "note_color": "pink",
+   "ink_color_gt": "black",
+   "gt_column_id": 4,
+   "gt_column": "Done",
+   "gt_column_status": "assigned",
+   "gt_column_source": "meta",
+   "polygon": [
+    [
+     1357.0,
+     738.0
+    ],
+    [
+     1352.0,
+     794.0
+    ],
+    [
+     1352.0,
+     815.0
+    ],
+    [
+     1362.0,
+     817.0
+    ],
+    [
+     1431.0,
+     821.0
+    ],
+    [
+     1433.0,
+     817.0
+    ],
+    [
+     1432.0,
+     813.0
+    ],
+    [
+     1434.0,
+     794.0
+    ],
+    [
+     1435.0,
+     742.0
+    ],
+    [
+     1401.0,
+     739.0
+    ],
+    [
+     1398.0,
+     740.0
+    ],
+    [
+     1379.0,
+     738.0
+    ]
+   ],
+   "mask_type": "polygon"
+  }
+ ]
+}

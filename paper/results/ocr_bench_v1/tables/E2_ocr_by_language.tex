@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{CER / WER (\%) by script of the ground-truth text (Thai n=5, English n=3, mixed n=12).}
+\label{tab:e2_ocr_by_language}
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & th CER & th WER & en CER & en WER & mixed CER & mixed WER \\
+\midrule
+EasyOCR (th+en) & 38.1 & 156.2 & 41.2 & 100.0 & 48.8 & 150.0 \\
+OpenThai2.2 OCR-Text (CPU) & 69.8 & 81.2 & 58.8 & 100.0 & 85.5 & 110.0 \\
+Typhoon OCR2 0.8B (bf16) & 38.1 & 68.8 & \textbf{0.0} & \textbf{0.0} & 19.8 & 46.7 \\
+Typhoon OCR2 2B (bf16) & 19.0 & 50.0 & \textbf{0.0} & \textbf{0.0} & 9.3 & 30.0 \\
+Typhoon OCR 7B (bf16) & 239.7 & 225.0 & 152.9 & 142.9 & 189.0 & 263.3 \\
+Gemma 4 E2B (bf16) & 42.9 & 125.0 & \textbf{0.0} & \textbf{0.0} & 102.3 & 56.7 \\
+Gemma 4 E4B (bf16) & 33.3 & 75.0 & \textbf{0.0} & \textbf{0.0} & 25.6 & 66.7 \\
+Gemma 4 31B (4bit) & \textbf{0.0} & \textbf{0.0} & \textbf{0.0} & \textbf{0.0} & \textbf{5.8} & \textbf{20.0} \\
+OpenThai 2.0 27B (4bit) & 41.3 & 75.0 & 52.9 & 71.4 & 22.1 & 60.0 \\
+\bottomrule
+\end{tabular}
+\end{table}

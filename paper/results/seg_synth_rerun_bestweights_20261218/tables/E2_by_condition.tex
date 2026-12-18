@@ -1,0 +1,41 @@
+\begin{table}
+\caption{E2: robustness by capture condition}
+\label{tab:E2_by_condition}
+\begin{tabular}{llrrrrrr}
+\toprule
+ &  & images & F1 & box mAP50-95 & mask mAP50-95 & Count MAE & column E2E recall \\
+condition & model &  &  &  &  &  &  \\
+\midrule
+\multirow[t]{4}{*}{normal} & Mask R-CNN & 10 & 1.000 & 0.986 & 0.997 & 0.000 & 1.000 \\
+ & YOLO11m-seg & 10 & 1.000 & 0.998 & 0.942 & 0.000 & 1.000 \\
+ & GDINO+SAM2 & 10 & 1.000 & 0.938 & 0.999 & 0.000 & 1.000 \\
+ & OpenCV & 10 & 0.792 & 0.715 & 0.743 & 3.200 & 0.831 \\
+\cline{1-8}
+\multirow[t]{4}{*}{low_light} & Mask R-CNN & 10 & 1.000 & 0.990 & 0.997 & 0.000 & 1.000 \\
+ & YOLO11m-seg & 10 & 1.000 & 1.000 & 0.946 & 0.000 & 1.000 \\
+ & GDINO+SAM2 & 10 & 0.834 & 0.905 & 1.000 & 4.700 & 0.712 \\
+ & OpenCV & 10 & 0.849 & 0.714 & 0.746 & 2.900 & 0.798 \\
+\cline{1-8}
+\multirow[t]{4}{*}{bright} & Mask R-CNN & 10 & 1.000 & 0.970 & 0.983 & 0.000 & 0.892 \\
+ & YOLO11m-seg & 10 & 0.984 & 0.954 & 0.922 & 0.300 & 0.867 \\
+ & GDINO+SAM2 & 10 & 0.965 & 0.928 & 0.951 & 1.100 & 0.848 \\
+ & OpenCV & 10 & 0.545 & 0.455 & 0.427 & 5.000 & 0.462 \\
+\cline{1-8}
+\multirow[t]{4}{*}{uneven_shadow} & Mask R-CNN & 10 & 1.000 & 0.988 & 0.999 & 0.000 & 1.000 \\
+ & YOLO11m-seg & 10 & 1.000 & 1.000 & 0.967 & 0.000 & 1.000 \\
+ & GDINO+SAM2 & 10 & 0.997 & 0.927 & 0.991 & 0.100 & 0.993 \\
+ & OpenCV & 10 & 0.844 & 0.830 & 0.861 & 2.100 & 0.903 \\
+\cline{1-8}
+\multirow[t]{4}{*}{tilted} & Mask R-CNN & 10 & 1.000 & 0.997 & 1.000 & 0.000 & 1.000 \\
+ & YOLO11m-seg & 10 & 1.000 & 0.999 & 0.934 & 0.000 & 1.000 \\
+ & GDINO+SAM2 & 10 & 1.000 & 0.980 & 1.000 & 0.000 & 1.000 \\
+ & OpenCV & 10 & 0.739 & 0.663 & 0.685 & 3.600 & 0.733 \\
+\cline{1-8}
+\multirow[t]{4}{*}{combined} & Mask R-CNN & 10 & 1.000 & 0.995 & 0.998 & 0.000 & 1.000 \\
+ & YOLO11m-seg & 10 & 0.997 & 0.998 & 0.926 & 0.100 & 0.994 \\
+ & GDINO+SAM2 & 10 & 0.984 & 0.950 & 0.992 & 0.500 & 0.968 \\
+ & OpenCV & 10 & 0.815 & 0.744 & 0.756 & 2.600 & 0.809 \\
+\cline{1-8}
+\bottomrule
+\end{tabular}
+\end{table}

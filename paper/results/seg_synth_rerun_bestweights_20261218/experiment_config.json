@@ -1,0 +1,155 @@
+{
+ "run_id": "20261218_1544_test_zip",
+ "timestamp": "2026-12-18T15:48:57",
+ "dataset": {
+  "name": "test_zip",
+  "source": "/content/drive/MyDrive/AUCC/test_zip.zip",
+  "n_images": 60,
+  "n_notes": 929,
+  "conditions": {
+   "bright": 10,
+   "combined": 10,
+   "low_light": 10,
+   "normal": 10,
+   "tilted": 10,
+   "uneven_shadow": 10
+  },
+  "board_template_version": [
+   "LINE_ALBUM_กระดาน_261210_1.json",
+   "LINE_ALBUM_กระดาน_261210_2.json",
+   "LINE_ALBUM_กระดาน_261210_3.json",
+   "LINE_ALBUM_กระดาน_261210_4.json",
+   "LINE_ALBUM_กระดาน_261210_5.json"
+  ]
+ },
+ "models": {
+  "Mask R-CNN": {
+   "adapter": "maskrcnn",
+   "output": "mask",
+   "version": "torchvision 0.29.1+cu130 maskrcnn_resnet50_fpn_v2 fine-tuned, best.pth",
+   "weights": "/content/drive/MyDrive/AUCC/weight/best.pth",
+   "conf_operational": 0.5
+  },
+  "YOLO11m-seg": {
+   "adapter": "yolo",
+   "output": "mask",
+   "version": "ultralytics 8.4.247, best.pt",
+   "weights": "/content/drive/MyDrive/AUCC/weight/best.pt",
+   "conf_operational": 0.25
+  },
+  "GDINO+SAM2": {
+   "adapter": "gdino_sam2",
+   "output": "mask",
+   "version": "IDEA-Research/grounding-dino-tiny (transformers 5.27.1) + sam2.1_b.pt",
+   "weights": null,
+   "conf_operational": 0.3
+  },
+  "OpenCV": {
+   "adapter": "opencv",
+   "output": "mask",
+   "version": "opencv 5.1.0",
+   "weights": null,
+   "conf_operational": 0.0
+  }
+ },
+ "input_size": 640,
+ "maskrcnn_input": [
+  640,
+  1024
+ ],
+ "batch": 1,
+ "precision": "fp32",
+ "yolo_device": "0",
+ "column_assignment": {
+  "source": "detected",
+  "method": "EasyOCR header fuzzy match + black-hat/HoughLinesP dividers, fallback midpoint",
+  "ocr_min_score": 0.55,
+  "header_row_tol": 0.08,
+  "line_max_tilt_deg": 15,
+  "line_min_len": 0.12,
+  "ambiguous_frac": 0.7,
+  "min_inside_frac": 0.3
+ },
+ "thresholds": {
+  "conf_map": 0.001,
+  "iou_match": 0.5,
+  "ambiguous_frac": 0.7,
+  "gdino_box": 0.15,
+  "gdino_text": 0.15,
+  "opencv_sat_min": 60,
+  "opencv_val_min": 60,
+  "opencv_area": [
+   0.001,
+   0.05
+  ]
+ },
+ "quality": {
+  "min_area": 0.0008,
+  "min_side": 32,
+  "max_aspect": 2.0,
+  "angle_range": [
+   60,
+   120
+  ],
+  "blur_min": 30.0,
+  "dup_iou": 0.8
+ },
+ "latency": {
+  "warmup": 3,
+  "repeats": 3,
+  "gemini_repeats": 1
+ },
+ "preprocessing_default": "none",
+ "e3_variants": [
+  "original",
+  "clahe",
+  "gamma"
+ ],
+ "clahe": [
+  2.0,
+  8
+ ],
+ "gamma_target": 0.5,
+ "prompts": {
+  "gdino": "a sticky note.",
+  "gemini": "Detect every sticky note (paper post-it note) in this image, including notes that are partially covered by other notes and notes with handwriting on them. Do not return the board, magnets, pens or other objects. Return a JSON list; each item is {\"box_2d\": [ymin, xmin, ymax, xmax], \"label\": \"sticky note\", \"confidence\": <0-1>} with box_2d normalized to 0-1000. Return [] if there are no sticky notes.",
+  "gemini_seg": "Give the segmentation masks for every sticky note (paper post-it note) in this image, including notes that are partially covered by other notes and notes with handwriting on them. Do not return the board, magnets, pens or other objects. Output a JSON list where each entry contains the 2D bounding box in \"box_2d\" as [ymin, xmin, ymax, xmax] normalized to 0-1000, the segmentation mask in \"mask\", a \"label\" (\"sticky note\") and \"confidence\" (0-1). Return [] if there are no sticky notes.",
+  "gemini_thinking": "minimal"
+ },
+ "seed": 0,
+ "maskrcnn_train": null,
+ "hardware": {
+  "cpu": "x86_64",
+  "cpu_count": 12,
+  "ram_gb": 53.0,
+  "gpu": "NVIDIA L4",
+  "python": "3.13.18"
+ },
+ "resources": {
+  "Mask R-CNN": {
+   "peak_rss_mb": 2064.7734375,
+   "peak_vram_mb": 1219.037109375
+  },
+  "YOLO11m-seg": {
+   "peak_rss_mb": 2214.140625,
+   "peak_vram_mb": 1336.5810546875
+  },
+  "GDINO+SAM2": {
+   "peak_rss_mb": 2904.8203125,
+   "peak_vram_mb": 2573.6552734375
+  },
+  "OpenCV": {
+   "peak_rss_mb": 2907.24609375,
+   "peak_vram_mb": 2402.0166015625
+  }
+ },
+ "gemini_tokens": {},
+ "gemini_seg_no_mask": {},
+ "pen_brand": "Horse",
+ "pen_type": "water-based marker",
+ "allowed_ink_colors": [
+  "blue",
+  "red",
+  "black"
+ ]
+}

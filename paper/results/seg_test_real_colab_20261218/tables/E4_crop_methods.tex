@@ -1,0 +1,19 @@
+\begin{table}
+\caption{E4: rectification methods (coverage of the GT note / background leakage)}
+\label{tab:E4_crop_methods}
+\begin{tabular}{llrrr}
+\toprule
+ &  & coverage & background leakage & corner err px \\
+model & crop method &  &  &  \\
+\midrule
+\multirow[t]{3}{*}{YOLO11m-seg} & warpPerspective (4 corners) & 0.974 & 0.036 & 3.319 \\
+ & bbox crop & 0.999 & 0.172 & 9.855 \\
+ & warpAffine (minAreaRect) & 0.998 & 0.148 & 8.310 \\
+\cline{1-5}
+\multirow[t]{3}{*}{GDINO+SAM2} & warpPerspective (4 corners) & 0.958 & 0.019 & 2.097 \\
+ & bbox crop & 1.000 & 0.219 & 11.543 \\
+ & warpAffine (minAreaRect) & 0.999 & 0.152 & 8.138 \\
+\cline{1-5}
+\bottomrule
+\end{tabular}
+\end{table}

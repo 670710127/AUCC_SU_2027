@@ -1,0 +1,12 @@
+\begin{table}
+\caption{E4: corner localisation and crop quality status}
+\label{tab:E4_corners_quality}
+\begin{tabular}{lrrrrrrrrrrr}
+\toprule
+ & TP notes & corner err mean px & corner err median px & corner err P95 px & corner err % diag & angle MAE deg & approxPolyDP % & minAreaRect % & passed % & warning % & failed % \\
+\midrule
+Mask R-CNN & 461.000 & 2.595 & 2.547 & 3.868 & 1.912 & 1.272 & 100.000 & 0.000 & 96.273 & 3.313 & 0.414 \\
+OpenCV & 133.000 & 10.791 & 5.744 & 35.314 & 7.786 & 2.612 & 100.000 & 0.000 & 67.788 & 32.212 & 0.000 \\
+\bottomrule
+\end{tabular}
+\end{table}

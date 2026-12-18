@@ -1,0 +1,18 @@
+# Core (segmentation, column assignment, evaluation)
+torch>=2.2
+torchvision>=0.17
+ultralytics>=8.3
+opencv-python
+numpy
+pillow
+shapely
+pycocotools
+pandas
+scipy
+tabulate
+pyyaml
+easyocr
+# OCR evaluation (CER/WER on Thai text)
+pythainlp
+# Optional: GroundingDINO + SAM 2 baseline
+transformers

@@ -1,0 +1,24 @@
+image_id,condition,column_det_status,n_headers,n_lines,n_fallback,divider_err_norm,ms,headers
+test10_261225_normal_010,normal,ok,5,9,0,0.0,523.6901710013626,Backlog:Bochlog|Todo:Todo|Doing:Oolng|Review:Review|Done:Done
+test11_261226_bright_011,bright,ok,5,9,0,0.006025727826675717,515.0611860008212,Backlog:bochlog |Todo:Todo|Doing:Dolng|Review:Revfew|Done:Done
+test11_261226_low_light_011,low_light,ok,5,12,0,0.005644888287068366,527.9964939982165,Backlog:baclog |Todo:Todo|Doing:Ooing|Review:Review|Done:Done
+test11_261226_normal_011,normal,ok,5,10,0,0.0,521.954818002996,Backlog:baclog|Todo:Todo|Doing:Dolng|Review:Review|Done:Done
+test1213_261228_bright_01213,bright,partial,4,13,0,0.005120176032498308,531.7389440024272,Backlog:bochlog |Todo:Todo|Review:Reviewv|Done:Done
+test1213_261228_low_light_01213,low_light,ok,5,10,0,0.0,519.7803560004104,Backlog:Bocklog|Todo:Todo|Doing:Dolng|Review:Review|Done:Done
+test14_261229_bright_014,bright,partial,4,12,0,0.03332769126607989,521.0713109991048,Backlog:bochlog|Todo:Todo|Review:Review|Done:Done
+test14_261229_low_light_014,low_light,ok,5,15,0,0.010071090047393365,524.1148290006095,Backlog:boculog |Todo:Todo|Doing:Dolg|Review:Review|Done:Done
+test14_261229_normal_014,normal,ok,5,9,0,0.02370514556533514,524.9081349975313,Backlog:bachlog|Todo:Todo|Doing:Oolng|Review:Review|Done:Done
+test1_261216_bright_001,bright,ok,5,10,0,0.0,531.5201109988266,Backlog:boculog |Todo:Todo|Doing:Oolng|Review:Review|Done:Done
+test2_261217_bright_002,bright,ok,5,15,0,0.0,534.8359039999195,Backlog:boclog|Todo:Todo|Doing:Dolng|Review:Review|Done:Done
+test2_261217_low_light_002,low_light,ok,5,9,0,0.0,532.3216659962782,Backlog:boclog|Todo:Todo|Doing:Dolng|Review:Review|Done:Done
+test3_261218_bright_003,bright,ok,5,13,0,0.012542315504400816,542.9269189990009,Backlog:Backlog|Todo:Tobo|Doing:Doing|Review:Reviewv|Done:Done
+test4_261219_normal_004,normal,ok,5,14,0,0.0009478672985781932,550.7087779988069,Backlog:bachlog|Todo:Todo|Doing:Dolng|Review:Review|Done:Done
+test5_261220_bright_005,bright,ok,5,10,0,0.0,521.9254569965415,Backlog:Docklog|Todo:Todo|Doing:Dolng|Review:Review|Done:Done
+test5_261220_low_light_005,low_light,partial,4,12,0,0.0,523.8755149985082,Backlog:boclog|Todo:Todo|Review:Review|Done:Done
+test5_261220_normal_005,normal,ok,5,10,0,0.0,520.5393610012834,Backlog:bachlog|Todo:Todo|Doing:Doing|Review:Review|Done:Done
+test6_261221_normal_006,normal,ok,5,10,0,0.0,534.6099599992158,Backlog:bachlog|Todo:Todo|Doing:Doing|Review:Review|Done:Done
+test7_261222_bright_007,bright,ok,5,8,0,0.0,523.2295230016462,Backlog:bochlog |Todo:Todo|Doing:Dolng|Review:Review|Done:Done
+test7_261222_low_light_007,low_light,ok,5,10,0,0.0,521.499449001567,Backlog:baclog|Todo:Todo|Doing:Dblng|Review:Review|Done:Done
+test8_261223_low_light_008,low_light,ok,5,12,0,0.0,526.5095249997103,Backlog:baclog|Todo:Todo|Doing:Dolng|Review:Reviewv|Done:Done
+test8_261223_normal_008,normal,ok,5,10,0,0.0,529.6740549965762,Backlog:bacllog|Todo:Todo|Doing:Dolng|Review:Review|Done:Done
+test9_261224_low_light_009,low_light,ok,5,13,0,0.0003723764387271573,519.546042996808,Backlog:baculog |Todo:Todo|Doing:Dolng|Review:Revew|Done:Done

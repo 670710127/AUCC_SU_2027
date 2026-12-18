@@ -1,0 +1,17 @@
+,step 05 (GT masks)
+images,60.0
+status ok %,81.66666666666667
+status failed %,1.6666666666666667
+headers found (of 5),4.883333333333334
+divider fallback / image,0.35
+divider error (% width),0.42078098126925956
+time ms,568.6035068332634
+notes,929.0
+Column Accuracy,0.9773950484391819
+ambiguous %,1.6146393972012916
+unassigned %,1.829924650161464
+acc Backlog,0.9798994974874372
+acc Todo,0.9820359281437125
+acc Doing,0.9767441860465116
+acc Review,0.9835164835164835
+acc Done,0.9842105263157894

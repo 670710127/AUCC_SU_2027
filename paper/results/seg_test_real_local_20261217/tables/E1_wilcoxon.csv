@@ -1,0 +1,2 @@
+model,reference,n_images,mean diff F1,wilcoxon p
+OpenCV,Mask R-CNN,23,0.5862310762863333,2.6929243565254072e-05

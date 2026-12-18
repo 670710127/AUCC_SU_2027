@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Handwriting OCR on GT-cropped sticky notes (20 notes, 20 with text, NVIDIA L4). CER/WER: lower is better.}
+\label{tab:e2_ocr}
+\begin{tabular}{llllrlrrrrrr}
+\toprule
+Type & Model & Params & Precision & CER (\%) & 95\% CI & WER (\%) & Exact (\%) & Blank-OK (\%) & ms/note & Peak VRAM (GB) & Empty out (\%) \\
+\midrule
+OCR & EasyOCR (th+en) & - & fp32 & 45.4 & 36.5-55.6 & 145.3 & 0.0 & -- & \textbf{40} & 0.4 & 0.0 \\
+OCR & OpenThai2.2 OCR-Text & 2M & CPU & 78.4 & 65.7-89.5 & 100.0 & 0.0 & -- & 100 & \textbf{0.0} & 48.6 \\
+VLM-OCR & Typhoon OCR2 0.8B & 0.8B & bf16 & 21.6 & 12.3-31.7 & 47.2 & 35.0 & -- & 545 & 2.1 & 0.0 \\
+VLM-OCR & Typhoon OCR2 2B & 2.2B & bf16 & 10.4 & 3.8-18.1 & 32.1 & 60.0 & -- & 826 & 4.9 & 0.0 \\
+VLM-OCR & Typhoon OCR 7B & 8.3B & bf16 & 196.3 & 168.4-224.5 & 235.8 & 0.0 & -- & 2784 & 17.4 & 0.0 \\
+VLM & Gemma 4 E2B & 2B eff. & bf16 & 75.5 & 22.1-171.0 & 69.8 & 20.0 & -- & 937 & 10.4 & 0.0 \\
+VLM & Gemma 4 E4B & 4B eff. & bf16 & 24.2 & 13.8-35.7 & 60.4 & 40.0 & -- & 767 & 16.1 & 0.0 \\
+VLM & Gemma 4 31B & 31B & 4bit & \textbf{3.7} & 0.0-9.5 & \textbf{11.3} & \textbf{85.0} & -- & 2397 & 19.2 & 0.0 \\
+VLM & OpenThai 2.0 27B & 27B & 4bit & 30.5 & 18.6-44.8 & 66.0 & 15.0 & -- & 4584 & -- & 0.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
