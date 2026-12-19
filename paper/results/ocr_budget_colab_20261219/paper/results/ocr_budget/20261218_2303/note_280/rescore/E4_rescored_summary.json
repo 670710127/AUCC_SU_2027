@@ -1,0 +1,15 @@
+{
+ "pipeline": {
+  "matched": 461,
+  "mean_cer": 0.0281
+ },
+ "vlm_board": {
+  "matched": 455,
+  "mean_cer": 0.0184
+ },
+ "n_pred": {
+  "pipeline": 464,
+  "vlm_board": 461
+ },
+ "gt_text": "/data/Day3/AUCC/data/test_real/gt_text.csv"
+}

@@ -1,0 +1,37 @@
+{
+ "column_assign": "/data/Day3/AUCC/final/seg/column_assign.py",
+ "note_region": "GT polygon / predicted 4 corners",
+ "summary": [
+  {
+   "source": "OpenCV",
+   "all": 0.7524,
+   "n": 929,
+   "ms_mean": 4871.4,
+   "bright": 0.472,
+   "combined": 0.8038,
+   "low_light": 0.8,
+   "normal": 0.8333,
+   "tilted": 0.7338,
+   "uneven_shadow": 0.8912,
+   "Backlog": 0.6181,
+   "Todo": 0.7605,
+   "Doing": 0.7791,
+   "Review": 0.7912,
+   "Done": 0.8211,
+   "errors": {
+    "Backlog->missed": 74,
+    "Todo->missed": 40,
+    "Doing->missed": 36,
+    "Review->missed": 38,
+    "Done->missed": 33,
+    "Backlog->unassigned": 2,
+    "Doing->unassigned": 1,
+    "Done->unassigned": 1,
+    "None->Todo": 2,
+    "None->Done": 1,
+    "Doing->ambiguous": 1,
+    "None->Review": 1
+   }
+  }
+ ]
+}

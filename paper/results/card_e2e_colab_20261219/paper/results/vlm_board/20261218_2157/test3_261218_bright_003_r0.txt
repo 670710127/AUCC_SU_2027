@@ -1,0 +1,24 @@
+```json
+[
+  {"column": "Backlog", "text": "พัฒนาระบบ Login"},
+  {"column": "Backlog", "text": "ตรวจสอบ หน้า Home"},
+  {"column": "Backlog", "text": "ระบบเลือก ร้านอาหาร"},
+  {"column": "Backlog", "text": "ระบบสะสมแต้ม"},
+  {"column": "Backlog", "text": "คำนวณ ค่าจัดส่ง"},
+  {"column": "Backlog", "text": "ระบบติดตาม ออเดอร์"},
+  {"column": "Backlog", "text": "เพิ่มคูปอง ส่วนลด"},
+  {"column": "Backlog", "text": "สร้างร้านอาหาร"},
+  {"column": "Backlog", "text": "แลกแต้ม การสั่ง"},
+  {"column": "Backlog", "text": "ระบบตะกร้า สินค้า"},
+  {"column": "Backlog", "text": "พัฒนา Order API"},
+  {"column": "Backlog", "text": "สร้างหน้า Check out"},
+  {"column": "Todo", "text": "สร้างหน้าเมนู อาหาร"},
+  {"column": "Todo", "text": "เพิ่มรูปเมนู อาหาร"},
+  {"column": "Doing", "text": "เชื่อมต่อ Database"},
+  {"column": "Doing", "text": "เพิ่มข้อมูล ร้านอาหาร"},
+  {"column": "Review", "text": "สร้าง Database Schema"},
+  {"column": "Review", "text": "ออกแบบ UX/UI"},
+  {"column": "Done", "text": "สำรวจ ความต้องการ"},
+  {"column": "Done", "text": "Setup Backend"}
+]
+```

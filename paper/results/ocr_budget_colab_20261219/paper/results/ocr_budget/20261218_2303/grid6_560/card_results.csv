@@ -1,0 +1,558 @@
+﻿image_id,condition,instance_id,gt_column,gt_text,matched,pred_id,iou,pred_column,col_ok,pred_text,cer
+test10_261225_normal_010,normal,NOTE_001,Todo,เพิ่ม Dark Mode,True,NOTE_001,0.9251,Todo,True,เพิ่ม Dark Mode,0.0
+test10_261225_normal_010,normal,NOTE_002,Todo,Export CSV,True,NOTE_002,0.9314,Todo,True,Export CSV,0.0
+test10_261225_normal_010,normal,NOTE_003,Doing,ระบบแจ้งเตือน,True,NOTE_003,0.9071,Doing,True,ระบบแจ้งเตือน,0.0
+test10_261225_normal_010,normal,NOTE_004,Review,สร้างระบบค้นหา,True,NOTE_004,0.9419,Review,True,สร้างระบบค้นหา,0.0
+test10_261225_normal_010,normal,NOTE_005,Review,เชื่อมต่อ API,True,NOTE_006,0.9201,Review,True,เชื่อมต่อ API,0.0
+test10_261225_normal_010,normal,NOTE_006,Review,เพิ่มตัวกรองงาน,True,NOTE_005,0.9407,Review,True,เพิ่มตัวกรองงาน,0.0
+test10_261225_normal_010,normal,NOTE_007,Done,ตรวจสอบ Database,True,NOTE_008,0.9369,Done,True,ตรวจสอบ Database,0.0
+test10_261225_normal_010,normal,NOTE_008,Done,ทดสอบ Register,True,NOTE_009,0.9455,Done,True,ทดสอบ Register,0.0
+test10_261225_normal_010,normal,NOTE_009,Done,Review Auth API,True,NOTE_011,0.9215,Done,True,Review Auth API,0.0
+test10_261225_normal_010,normal,NOTE_010,Done,Setup Project,True,NOTE_013,0.9421,Done,True,Setup Project,0.0
+test10_261225_normal_010,normal,NOTE_011,Done,สร้างหน้า Login,True,NOTE_015,0.9339,Done,True,สร้างหน้า Login,0.0
+test10_261225_normal_010,normal,NOTE_012,Done,สร้างหน้า Dashboard,True,NOTE_017,0.9259,Done,True,สร้างหน้า Dashboard,0.0
+test10_261225_normal_010,normal,NOTE_013,Done,พัฒนา Kanban,True,NOTE_019,0.9259,Done,True,"พัฒนา
+Kanban",0.0
+test10_261225_normal_010,normal,NOTE_014,Done,กำหนด Requirement,True,NOTE_007,0.9169,Done,True,กำหนด Requirement,0.0
+test10_261225_normal_010,normal,NOTE_015,Done,ตรวจสอบ UI Design,True,NOTE_010,0.9519,Done,True,ตรวจสอบ UI Design,0.0
+test10_261225_normal_010,normal,NOTE_016,Done,ออกแบบ Wireframe,True,NOTE_012,0.934,Done,True,ออกแบบ Wireframe,0.0
+test10_261225_normal_010,normal,NOTE_017,Done,สร้าง Git Repository,True,NOTE_014,0.9202,Done,True,สร้าง Git Repository,0.0
+test10_261225_normal_010,normal,NOTE_018,Done,สร้าง Task API,True,NOTE_016,0.926,Done,True,สร้าง Task API,0.0
+test10_261225_normal_010,normal,NOTE_019,Done,ระบบลบงาน,True,NOTE_018,0.9068,Done,True,ระบบ ลบงาน,0.0
+test10_261225_normal_010,normal,NOTE_020,Done,ระบบแก้ไขงาน,True,NOTE_020,0.9149,Done,True,"ระบบ
+แก้ไขงาน",0.0
+test11_261226_bright_011,bright,NOTE_001,Doing,เพิ่ม Dark Mode,True,NOTE_001,0.9166,Doing,True,เพิ่ม Dark Mode,0.0
+test11_261226_bright_011,bright,NOTE_002,Doing,Export CSV,True,NOTE_002,0.9153,Doing,True,Export CSV,0.0
+test11_261226_bright_011,bright,NOTE_003,Review,สร้างระบบค้นหา,True,NOTE_003,0.9524,Review,True,สร้างระบบค้นหา,0.0
+test11_261226_bright_011,bright,NOTE_004,Review,เพิ่มตัวกรองงาน,True,NOTE_004,0.9239,Review,True,เพิ่มตัวกรองงาน,0.0
+test11_261226_bright_011,bright,NOTE_005,Review,ระบบแจ้งเตือน,True,NOTE_005,0.9206,Review,True,ระบบแจ้งเตือน,0.0
+test11_261226_bright_011,bright,NOTE_006,Done,ตรวจสอบ Database,True,NOTE_006,0.929,Done,True,ตรวจสอบ Database,0.0
+test11_261226_bright_011,bright,NOTE_007,Done,ทดสอบ Register,True,NOTE_008,0.9548,Done,True,ทดสอบ Register,0.0
+test11_261226_bright_011,bright,NOTE_008,Done,Review Auth API,True,NOTE_010,0.9178,Done,True,Review Auth API,0.0
+test11_261226_bright_011,bright,NOTE_009,Done,Setup Project,True,NOTE_012,0.9344,Done,True,Setup Project,0.0
+test11_261226_bright_011,bright,NOTE_010,Done,สร้างหน้า Login,True,NOTE_015,0.9111,Done,True,สร้างหน้า Login,0.0
+test11_261226_bright_011,bright,NOTE_011,Done,สร้างหน้า Dashboard,True,NOTE_017,0.9164,Done,True,สร้างหน้า Dashboard,0.0
+test11_261226_bright_011,bright,NOTE_012,Done,พัฒนา Kanban,True,NOTE_019,0.94,Done,True,"พัฒนา
+Kanban",0.0
+test11_261226_bright_011,bright,NOTE_013,Done,กำหนด Requirement,True,NOTE_007,0.9308,Done,True,กำหนด Requirement,0.0
+test11_261226_bright_011,bright,NOTE_014,Done,ตรวจสอบ UI Design,True,NOTE_009,0.9296,Done,True,ตรวจสอบ UI Design,0.0
+test11_261226_bright_011,bright,NOTE_015,Done,ออกแบบ Wireframe,True,NOTE_011,0.9297,Done,True,ออกแบบ Wireframe,0.0
+test11_261226_bright_011,bright,NOTE_016,Done,สร้าง Git Repository,True,NOTE_013,0.9336,Done,True,สร้าง Git Repository,0.0
+test11_261226_bright_011,bright,NOTE_017,Done,เชื่อมต่อ API,True,NOTE_014,0.9238,Done,True,เชื่อมต่อ API,0.0
+test11_261226_bright_011,bright,NOTE_018,Done,สร้าง Task API,True,NOTE_016,0.9244,Done,True,สร้าง Task API,0.0
+test11_261226_bright_011,bright,NOTE_019,Done,ระบบลบงาน,True,NOTE_018,0.9526,Done,True,ระบบ ลบงาน,0.0
+test11_261226_bright_011,bright,NOTE_020,Done,ระบบแก้ไขงาน,True,NOTE_020,0.919,Done,True,"ระบบ
+แก้ไขงาน",0.0
+test11_261226_low_light_011,low_light,NOTE_001,Doing,เพิ่ม Dark Mode,True,NOTE_001,0.9062,Doing,True,เพิ่ม Dark Mode,0.0
+test11_261226_low_light_011,low_light,NOTE_002,Doing,Export CSV,True,NOTE_002,0.9204,Doing,True,Export CSV,0.0
+test11_261226_low_light_011,low_light,NOTE_003,Review,สร้างระบบค้นหา,True,NOTE_003,0.9435,Review,True,สร้างระบบค้นหา,0.0
+test11_261226_low_light_011,low_light,NOTE_004,Review,เพิ่มตัวกรองงาน,True,NOTE_004,0.9371,Review,True,เพิ่มตัวกรองงาน,0.0
+test11_261226_low_light_011,low_light,NOTE_005,Review,ระบบแจ้งเตือน,True,NOTE_005,0.9377,Review,True,ระบบแจ้งเตือน,0.0
+test11_261226_low_light_011,low_light,NOTE_006,Done,ตรวจสอบ Database,True,NOTE_006,0.9273,Done,True,ตรวจสอบ Database,0.0
+test11_261226_low_light_011,low_light,NOTE_007,Done,ทดสอบ Register,True,NOTE_008,0.9004,Done,True,"ทดสอบ
+Register",0.0
+test11_261226_low_light_011,low_light,NOTE_008,Done,Review Auth API,True,NOTE_010,0.939,Done,True,"Review
+Auth API",0.0
+test11_261226_low_light_011,low_light,NOTE_009,Done,Setup Project,True,NOTE_012,0.9383,Done,True,"Setup
+Project",0.0
+test11_261226_low_light_011,low_light,NOTE_010,Done,สร้างหน้า Login,True,NOTE_015,0.9018,Done,True,สร้างหน้า Login,0.0
+test11_261226_low_light_011,low_light,NOTE_011,Done,สร้างหน้า Dashboard,True,NOTE_017,0.8961,Done,True,สร้างหน้า Dashboard,0.0
+test11_261226_low_light_011,low_light,NOTE_012,Done,พัฒนา Kanban,True,NOTE_019,0.9479,Done,True,"พัฒนา
+Kanban",0.0
+test11_261226_low_light_011,low_light,NOTE_013,Done,กำหนด Requirement,True,NOTE_007,0.9045,Done,True,"กำหนด
+Requirement",0.0
+test11_261226_low_light_011,low_light,NOTE_014,Done,ตรวจสอบ UI Design,True,NOTE_009,0.9242,Done,True,"ตรวจสอบ
+UI Design",0.0
+test11_261226_low_light_011,low_light,NOTE_015,Done,ออกแบบ Wireframe,True,NOTE_011,0.9313,Done,True,"ออกแบบ
+Wireframe",0.0
+test11_261226_low_light_011,low_light,NOTE_016,Done,สร้าง Git Repository,True,NOTE_013,0.9169,Done,True,สร้าง Git Repository,0.0
+test11_261226_low_light_011,low_light,NOTE_017,Done,เชื่อมต่อ API,True,NOTE_014,0.9402,Done,True,เชื่อมต่อ API,0.0
+test11_261226_low_light_011,low_light,NOTE_018,Done,สร้าง Task API,True,NOTE_016,0.917,Done,True,สร้าง Task API,0.0
+test11_261226_low_light_011,low_light,NOTE_019,Done,ระบบลบงาน,True,NOTE_018,0.9306,Done,True,ระบบ ลบงาน,0.0
+test11_261226_low_light_011,low_light,NOTE_020,Done,ระบบแก้ไขงาน,True,NOTE_020,0.9374,Done,True,"ระบบ
+แก้ไขงาน",0.0
+test11_261226_normal_011,normal,NOTE_001,Doing,เพิ่ม Dark Mode,True,NOTE_001,0.9264,Doing,True,เพิ่ม Dark Mode,0.0
+test11_261226_normal_011,normal,NOTE_002,Doing,Export CSV,True,NOTE_002,0.9064,Doing,True,Export CSV,0.0
+test11_261226_normal_011,normal,NOTE_003,Review,สร้างระบบค้นหา,True,NOTE_003,0.9254,Review,True,สร้างระบบค้นหา,0.0
+test11_261226_normal_011,normal,NOTE_004,Review,เพิ่มตัวกรองงาน,True,NOTE_004,0.9396,Review,True,เพิ่มตัวกรองงาน,0.0
+test11_261226_normal_011,normal,NOTE_005,Review,ระบบแจ้งเตือน,True,NOTE_005,0.9182,Review,True,ระบบแจ้งเตือน,0.0
+test11_261226_normal_011,normal,NOTE_006,Done,Setup Project,True,NOTE_012,0.9437,Done,True,Setup Project,0.0
+test11_261226_normal_011,normal,NOTE_007,Done,ตรวจสอบ Database,True,NOTE_006,0.9297,Done,True,ตรวจสอบ Database,0.0
+test11_261226_normal_011,normal,NOTE_008,Done,ทดสอบ Register,True,NOTE_008,0.9466,Done,True,ทดสอบ Register,0.0
+test11_261226_normal_011,normal,NOTE_009,Done,Review Auth API,True,NOTE_010,0.9145,Done,True,Review Auth API,0.0
+test11_261226_normal_011,normal,NOTE_010,Done,สร้าง Git Repository,True,NOTE_013,0.9086,Done,True,สร้าง Git Repository,0.0
+test11_261226_normal_011,normal,NOTE_011,Done,สร้างหน้า Login,True,NOTE_015,0.9319,Done,True,สร้างหน้า Login,0.0
+test11_261226_normal_011,normal,NOTE_012,Done,สร้างหน้า Dashboard,True,NOTE_017,0.9124,Done,True,สร้างหน้า Dashboard,0.0
+test11_261226_normal_011,normal,NOTE_013,Done,ระบบลบงาน,True,NOTE_018,0.9444,Done,True,ระบบ ลบงาน,0.0
+test11_261226_normal_011,normal,NOTE_014,Done,พัฒนา Kanban,True,NOTE_019,0.9361,Done,True,"พัฒนา
+Kanban",0.0
+test11_261226_normal_011,normal,NOTE_015,Done,ระบบแก้ไขงาน,True,NOTE_020,0.9417,Done,True,"ระบบ
+แก้ไขงาน",0.0
+test11_261226_normal_011,normal,NOTE_016,Done,กำหนด Requirement,True,NOTE_007,0.9311,Done,True,กำหนด Requirement,0.0
+test11_261226_normal_011,normal,NOTE_017,Done,ตรวจสอบ UI Design,True,NOTE_009,0.9144,Done,True,ตรวจสอบ UI Design,0.0
+test11_261226_normal_011,normal,NOTE_018,Done,ออกแบบ Wireframe,True,NOTE_011,0.9242,Done,True,ออกแบบ Wireframe,0.0
+test11_261226_normal_011,normal,NOTE_019,Done,เชื่อมต่อ API,True,NOTE_014,0.9429,Done,True,เชื่อมต่อ API,0.0
+test11_261226_normal_011,normal,NOTE_020,Done,สร้าง Task API,True,NOTE_016,0.8991,Done,True,สร้าง Task API,0.0
+test1213_261228_bright_01213,bright,NOTE_001,Review,เพิ่ม Dark Mode,True,NOTE_001,0.9268,Review,True,เพิ่ม Dark Mode,0.0
+test1213_261228_bright_01213,bright,NOTE_002,Review,Export CSV,True,NOTE_002,0.9087,Review,True,Export CSV,0.0
+test1213_261228_bright_01213,bright,NOTE_003,Done,ตรวจสอบ Database,True,NOTE_003,0.9412,Done,True,ตรวจสอบ Database,0.0
+test1213_261228_bright_01213,bright,NOTE_004,Done,ทดสอบ Register,True,NOTE_005,0.9157,Done,True,ทดสอบ Register,0.0
+test1213_261228_bright_01213,bright,NOTE_005,Done,Review Auth API,True,NOTE_007,0.9038,Done,True,Review Auth API,0.0
+test1213_261228_bright_01213,bright,NOTE_006,Done,Setup Project,True,NOTE_009,0.9294,Done,True,Setup Project,0.0
+test1213_261228_bright_01213,bright,NOTE_007,Done,สร้าง Git Repository,True,NOTE_010,0.9044,Done,True,สร้าง Git Repository,0.0
+test1213_261228_bright_01213,bright,NOTE_008,Done,สร้างหน้า Login,True,NOTE_012,0.9113,Done,True,สร้างหน้า Login,0.0
+test1213_261228_bright_01213,bright,NOTE_009,Done,สร้างหน้า Dashboard,True,NOTE_015,0.9153,Done,True,สร้างหน้า Dashboard,0.0
+test1213_261228_bright_01213,bright,NOTE_010,Done,พัฒนา Kanban,True,NOTE_018,0.9226,Done,True,พัฒนา Kanban,0.0
+test1213_261228_bright_01213,bright,NOTE_011,Done,กำหนด Requirement,True,NOTE_004,0.9174,Done,True,กำหนด Requirement,0.0
+test1213_261228_bright_01213,bright,NOTE_012,Done,ตรวจสอบ UI Design,True,NOTE_006,0.9242,Done,True,ตรวจสอบ UI Design,0.0
+test1213_261228_bright_01213,bright,NOTE_013,Done,ออกแบบ Wireframe,True,NOTE_008,0.9239,Done,True,ออกแบบ Wireframe,0.0
+test1213_261228_bright_01213,bright,NOTE_014,Done,เชื่อมต่อ API,True,NOTE_011,0.9318,Done,True,เชื่อมต่อ API,0.0
+test1213_261228_bright_01213,bright,NOTE_015,Done,สร้าง Task API,True,NOTE_013,0.9304,Done,True,สร้าง Task API,0.0
+test1213_261228_bright_01213,bright,NOTE_016,Done,ระบบลบงาน,True,NOTE_016,0.9234,Done,True,ระบบลบงาน,0.0
+test1213_261228_bright_01213,bright,NOTE_017,Done,เพิ่มตัวกรองงาน,True,NOTE_017,0.9301,Done,True,เพิ่มตัวกรองงาน,0.0
+test1213_261228_bright_01213,bright,NOTE_018,Done,ระบบแก้ไขงาน,True,NOTE_019,0.9423,Done,True,"ระบบ
+แก้ไขงาน",0.0
+test1213_261228_bright_01213,bright,NOTE_019,Done,สร้างระบบค้นหา,True,NOTE_020,0.9348,Done,True,"สร้างระบบ
+ค้นหา",0.0
+test1213_261228_bright_01213,bright,NOTE_020,Done,ระบบ แจ้งเตือน,True,NOTE_014,0.8567,Done,True,ระบบแจ้งเตือน,0.0
+test1213_261228_low_light_01213,low_light,NOTE_001,Review,เพิ่ม Dark Mode,True,NOTE_001,0.9072,Review,True,เพิ่ม Dark Mode,0.0
+test1213_261228_low_light_01213,low_light,NOTE_002,Review,Export CSV,True,NOTE_002,0.9062,Review,True,Export CSV,0.0
+test1213_261228_low_light_01213,low_light,NOTE_003,Done,Setup Project,True,NOTE_009,0.9351,Done,True,Setup Project,0.0
+test1213_261228_low_light_01213,low_light,NOTE_004,Done,ตรวจสอบ Database,True,NOTE_003,0.9431,Done,True,ตรวจสอบ Database,0.0
+test1213_261228_low_light_01213,low_light,NOTE_005,Done,ทดสอบ Register,True,NOTE_005,0.9232,Done,True,ทดสอบ Register,0.0
+test1213_261228_low_light_01213,low_light,NOTE_006,Done,Review Auth API,True,NOTE_007,0.9069,Done,True,Review Auth API,0.0
+test1213_261228_low_light_01213,low_light,NOTE_007,Done,สร้าง Git Repository,True,NOTE_010,0.9397,Done,True,สร้าง Git Repository,0.0
+test1213_261228_low_light_01213,low_light,NOTE_008,Done,สร้างหน้า Login,True,NOTE_012,0.9293,Done,True,สร้างหน้า Login,0.0
+test1213_261228_low_light_01213,low_light,NOTE_009,Done,สร้างหน้า Dashboard,True,NOTE_015,0.899,Done,True,สร้างหน้า Dashboard,0.0
+test1213_261228_low_light_01213,low_light,NOTE_010,Done,ระบบลบงาน,True,NOTE_016,0.9385,Done,True,ระบบลบงาน,0.0
+test1213_261228_low_light_01213,low_light,NOTE_011,Done,พัฒนา Kanban,True,NOTE_018,0.9369,Done,True,พัฒนา Kanban,0.0
+test1213_261228_low_light_01213,low_light,NOTE_012,Done,ระบบแก้ไขงาน,True,NOTE_019,0.9254,Done,True,"ระบบ
+แก้ไขงาน",0.0
+test1213_261228_low_light_01213,low_light,NOTE_013,Done,กำหนด Requirement,True,NOTE_004,0.9229,Done,True,กำหนด Requirement,0.0
+test1213_261228_low_light_01213,low_light,NOTE_014,Done,ตรวจสอบ UI Design,True,NOTE_006,0.9261,Done,True,ตรวจสอบ UI Design,0.0
+test1213_261228_low_light_01213,low_light,NOTE_015,Done,ออกแบบ Wireframe,True,NOTE_008,0.9292,Done,True,ออกแบบ Wireframe,0.0
+test1213_261228_low_light_01213,low_light,NOTE_016,Done,เชื่อมต่อ API,True,NOTE_011,0.9329,Done,True,เชื่อมต่อ API,0.0
+test1213_261228_low_light_01213,low_light,NOTE_017,Done,สร้าง Task API,True,NOTE_013,0.9134,Done,True,สร้าง Task API,0.0
+test1213_261228_low_light_01213,low_light,NOTE_018,Done,ระบบ แจ้งเตือน,True,NOTE_014,0.8547,Done,True,ระบบแจ้งเตือน,0.0
+test1213_261228_low_light_01213,low_light,NOTE_019,Done,เพิ่มตัวกรองงาน,True,NOTE_017,0.9454,Done,True,เพิ่มตัวกรองงาน,0.0
+test1213_261228_low_light_01213,low_light,NOTE_020,Done,สร้างระบบค้นหา,True,NOTE_020,0.9516,Done,True,"สร้างระบบ
+ค้นหา",0.0
+test14_261229_bright_014,bright,NOTE_001,Done,ตรวจสอบ Database,True,NOTE_001,0.9365,Done,True,ตรวจสอบ Database,0.0
+test14_261229_bright_014,bright,NOTE_002,Done,ทดสอบ Register,True,NOTE_004,0.9372,Done,True,ทดสอบ Register,0.0
+test14_261229_bright_014,bright,NOTE_003,Done,Review Auth API,True,NOTE_007,0.909,Done,True,Review Auth API,0.0
+test14_261229_bright_014,bright,NOTE_004,Done,Setup Project,True,NOTE_009,0.9374,Done,True,Setup Project,0.0
+test14_261229_bright_014,bright,NOTE_005,Done,สร้าง Git Repository,True,NOTE_010,0.9299,Done,True,สร้าง Git Repository,0.0
+test14_261229_bright_014,bright,NOTE_006,Done,สร้างหน้า Login,True,NOTE_012,0.8892,Done,True,สร้างหน้า Login,0.0
+test14_261229_bright_014,bright,NOTE_007,Done,สร้างหน้า Dashboard,True,NOTE_015,0.9195,Done,True,สร้างหน้า Dashboard,0.0
+test14_261229_bright_014,bright,NOTE_008,Done,พัฒนา Kanban,True,NOTE_018,0.9209,Done,True,พัฒนา Kanban,0.0
+test14_261229_bright_014,bright,NOTE_009,Done,กำหนด Requirement,True,NOTE_002,0.8987,Done,True,กำหนด Requirement,0.0
+test14_261229_bright_014,bright,NOTE_010,Done,ตรวจสอบ UI Design,True,NOTE_005,0.927,Done,True,ตรวจสอบ UI Design,0.0
+test14_261229_bright_014,bright,NOTE_011,Done,Export CSV,True,NOTE_006,0.9323,Done,True,Export CSV,0.0
+test14_261229_bright_014,bright,NOTE_012,Done,ออกแบบ Wireframe,True,NOTE_008,0.9427,Done,True,ออกแบบ Wireframe,0.0
+test14_261229_bright_014,bright,NOTE_013,Done,เชื่อมต่อ API,True,NOTE_011,0.9262,Done,True,เชื่อมต่อ API,0.0
+test14_261229_bright_014,bright,NOTE_014,Done,สร้าง Task API,True,NOTE_013,0.9462,Done,True,สร้าง Task API,0.0
+test14_261229_bright_014,bright,NOTE_015,Done,ระบบแจ้งเตือน,True,NOTE_014,0.8758,Done,True,ระบบแจ้งเตือน,0.0
+test14_261229_bright_014,bright,NOTE_016,Done,ระบบลบงาน,True,NOTE_016,0.9071,Done,True,ระบบลบงาน,0.0
+test14_261229_bright_014,bright,NOTE_017,Done,เพิ่มตัวกรองงาน,True,NOTE_017,0.9357,Done,True,เพิ่มตัวกรองงาน,0.0
+test14_261229_bright_014,bright,NOTE_018,Done,ระบบแก้ไขงาน,True,NOTE_019,0.9474,Done,True,"ระบบ
+แก้ไขงาน",0.0
+test14_261229_bright_014,bright,NOTE_019,Done,สร้างระบบค้นหา,True,NOTE_020,0.9246,Done,True,"สร้างระบบ
+ค้นหา",0.0
+test14_261229_bright_014,bright,NOTE_020,Done,เพิ่ม Dark Mode,True,NOTE_003,0.9244,Done,True,เพิ่ม Dark Mode,0.0
+test14_261229_low_light_014,low_light,NOTE_001,Done,ตรวจสอบ Database,True,NOTE_001,0.9248,Done,True,ตรวจสอบ Database,0.0
+test14_261229_low_light_014,low_light,NOTE_002,Done,ทดสอบ Register,True,NOTE_004,0.9204,Done,True,ทดสอบ Register,0.0
+test14_261229_low_light_014,low_light,NOTE_003,Done,Review Auth API,True,NOTE_007,0.9374,Done,True,Review Auth API,0.0
+test14_261229_low_light_014,low_light,NOTE_004,Done,Setup Project,True,NOTE_009,0.9255,Done,True,Setup Project,0.0
+test14_261229_low_light_014,low_light,NOTE_005,Done,สร้าง Git Repository,True,NOTE_010,0.9205,Done,True,สร้าง Git Repository,0.0
+test14_261229_low_light_014,low_light,NOTE_006,Done,สร้างหน้า Login,True,NOTE_012,0.9185,Done,True,สร้างหน้า Login,0.0
+test14_261229_low_light_014,low_light,NOTE_007,Done,สร้างหน้า Dashboard,True,NOTE_015,0.906,Done,True,สร้างหน้า Dashboard,0.0
+test14_261229_low_light_014,low_light,NOTE_008,Done,พัฒนา Kanban,True,NOTE_018,0.9354,Done,True,พัฒนา Kanban,0.0
+test14_261229_low_light_014,low_light,NOTE_009,Done,ระบบแก้ไขงาน,True,NOTE_019,0.9305,Done,True,"ระบบ
+แก้ไขงาน",0.0
+test14_261229_low_light_014,low_light,NOTE_010,Done,กำหนด Requirement,True,NOTE_002,0.9197,Done,True,กำหนด Requirement,0.0
+test14_261229_low_light_014,low_light,NOTE_011,Done,ตรวจสอบ UI Design,True,NOTE_005,0.9296,Done,True,ตรวจสอบ UI Design,0.0
+test14_261229_low_light_014,low_light,NOTE_012,Done,Export CSV,True,NOTE_006,0.9227,Done,True,Export CSV,0.0
+test14_261229_low_light_014,low_light,NOTE_013,Done,ออกแบบ Wireframe,True,NOTE_008,0.9427,Done,True,ออกแบบ Wireframe,0.0
+test14_261229_low_light_014,low_light,NOTE_014,Done,เชื่อมต่อ API,True,NOTE_011,0.9264,Done,True,เชื่อมต่อ API,0.0
+test14_261229_low_light_014,low_light,NOTE_015,Done,สร้าง Task API,True,NOTE_013,0.9131,Done,True,สร้าง Task API,0.0
+test14_261229_low_light_014,low_light,NOTE_016,Done,ระบบแจ้งเตือน,True,NOTE_014,0.8807,Done,True,ระบบแจ้งเตือน,0.0
+test14_261229_low_light_014,low_light,NOTE_017,Done,ระบบลบงาน,True,NOTE_016,0.9202,Done,True,ระบบลบงาน,0.0
+test14_261229_low_light_014,low_light,NOTE_018,Done,เพิ่มตัวกรองงาน,True,NOTE_017,0.925,Done,True,เพิ่มตัวกรองงาน,0.0
+test14_261229_low_light_014,low_light,NOTE_019,Done,สร้างระบบค้นหา,True,NOTE_020,0.9345,Done,True,"สร้างระบบ
+คนงาน",0.2143
+test14_261229_low_light_014,low_light,NOTE_020,Done,เพิ่ม Dark Mode,True,NOTE_003,0.9215,Done,True,เพิ่ม Dark Mode,0.0
+test14_261229_normal_014,normal,NOTE_001,Done,Setup Project,True,NOTE_009,0.9363,Done,True,Setup Project,0.0
+test14_261229_normal_014,normal,NOTE_002,Done,ตรวจสอบ Database,True,NOTE_001,0.9239,Done,True,ตรวจสอบ Database,0.0
+test14_261229_normal_014,normal,NOTE_003,Done,ทดสอบ Register,True,NOTE_005,0.9337,Done,True,ทดสอบ Register,0.0
+test14_261229_normal_014,normal,NOTE_004,Done,Review Auth API,True,NOTE_007,0.9256,Done,True,Review Auth API,0.0
+test14_261229_normal_014,normal,NOTE_005,Done,สร้าง Git Repository,True,NOTE_010,0.9144,Done,True,สร้าง Git Repository,0.0
+test14_261229_normal_014,normal,NOTE_006,Done,สร้างหน้า Login,True,NOTE_012,0.9341,Done,True,สร้างหน้า Login,0.0
+test14_261229_normal_014,normal,NOTE_007,Done,สร้างหน้า Dashboard,True,NOTE_015,0.9197,Done,True,สร้างหน้า Dashboard,0.0
+test14_261229_normal_014,normal,NOTE_008,Done,ระบบลบงาน,True,NOTE_016,0.9238,Done,True,ระบบลบงาน,0.0
+test14_261229_normal_014,normal,NOTE_009,Done,พัฒนา Kanban,True,NOTE_018,0.931,Done,True,พัฒนา Kanban,0.0
+test14_261229_normal_014,normal,NOTE_010,Done,ระบบแก้ไขงาน,True,NOTE_019,0.9466,Done,True,"ระบบ
+แก้ไขงาน",0.0
+test14_261229_normal_014,normal,NOTE_011,Done,กำหนด Requirement,True,NOTE_002,0.9333,Done,True,กำหนด Requirement,0.0
+test14_261229_normal_014,normal,NOTE_012,Done,ตรวจสอบ UI Design,True,NOTE_004,0.9437,Done,True,ตรวจสอบ UI Design,0.0
+test14_261229_normal_014,normal,NOTE_013,Done,Export CSV,True,NOTE_006,0.9333,Done,True,Export CSV,0.0
+test14_261229_normal_014,normal,NOTE_014,Done,ออกแบบ Wireframe,True,NOTE_008,0.9469,Done,True,ออกแบบ Wireframe,0.0
+test14_261229_normal_014,normal,NOTE_015,Done,เชื่อมต่อ API,True,NOTE_011,0.9276,Done,True,เชื่อมต่อ API,0.0
+test14_261229_normal_014,normal,NOTE_016,Done,สร้าง Task API,True,NOTE_013,0.9453,Done,True,สร้าง Task API,0.0
+test14_261229_normal_014,normal,NOTE_017,Done,ระบบแจ้งเตือน,True,NOTE_014,0.8897,Done,True,ระบบแจ้งเตือน,0.0
+test14_261229_normal_014,normal,NOTE_018,Done,เพิ่มตัวกรองงาน,True,NOTE_017,0.9154,Done,True,เพิ่มตัวกรองงาน,0.0
+test14_261229_normal_014,normal,NOTE_019,Done,สร้างระบบค้นหา,True,NOTE_020,0.9453,Done,True,"สร้างระบบ
+ค้นหา",0.0
+test14_261229_normal_014,normal,NOTE_020,Done,เพิ่ม Dark Mode,True,NOTE_003,0.9113,Done,True,เพิ่ม Dark Mode,0.0
+test1_261216_bright_001,bright,NOTE_001,Backlog,เพิ่ม Dark Mode,True,NOTE_001,0.9227,Backlog,True,เพิ่ม Dark Mode,0.0
+test1_261216_bright_001,bright,NOTE_002,Backlog,ระบบแจ้งเตือน,True,NOTE_002,0.9543,Backlog,True,ระบบแจ้งเตือน,0.0
+test1_261216_bright_001,bright,NOTE_003,Backlog,เพิ่มตัวกรองงาน,True,NOTE_005,0.944,Backlog,True,เพิ่มตัวกรอง วัน,0.1333
+test1_261216_bright_001,bright,NOTE_004,Backlog,ทดสอบ Register,True,NOTE_006,0.9321,Backlog,True,ทดสอบ Register,0.0
+test1_261216_bright_001,bright,NOTE_005,Backlog,Export CSV,True,NOTE_004,0.9326,Backlog,True,Export CSV,0.0
+test1_261216_bright_001,bright,NOTE_006,Backlog,ระบบลบงาน,True,NOTE_007,0.9225,Backlog,True,"ระบบ
+ลบงาน",0.0
+test1_261216_bright_001,bright,NOTE_007,Todo,สร้างหน้า Login,True,NOTE_008,0.9252,Todo,True,"สร้างหน้า
+Login",0.0
+test1_261216_bright_001,bright,NOTE_008,Todo,สร้างระบบค้นหา,True,NOTE_010,0.96,Todo,True,"สร้างระบบ
+ค้นหา",0.0
+test1_261216_bright_001,bright,NOTE_009,Todo,เชื่อมต่อ API,True,NOTE_012,0.9404,Todo,True,เชื่อมต่อ API,0.0
+test1_261216_bright_001,bright,NOTE_010,Todo,พัฒนา Kanban,True,NOTE_014,0.9299,Todo,True,พัฒนา Kanban,0.0
+test1_261216_bright_001,bright,NOTE_011,Todo,Setup Project,True,NOTE_016,0.9456,Todo,True,Setup Project,0.0
+test1_261216_bright_001,bright,NOTE_012,Todo,ตรวจสอบ Database,True,NOTE_018,0.9403,Todo,True,ตรวจสอบ Database,0.0
+test1_261216_bright_001,bright,NOTE_013,Todo,สร้างหน้า Dashboard,True,NOTE_009,0.957,Todo,True,"สร้างหน้า
+Dashboard",0.0
+test1_261216_bright_001,bright,NOTE_014,Todo,Review Auth API,True,NOTE_011,0.8971,Todo,True,"Review
+Auth API",0.0
+test1_261216_bright_001,bright,NOTE_015,Todo,ตรวจสอบ UI Design,True,NOTE_013,0.9345,Todo,True,ตรวจสอบ UI Design,0.0
+test1_261216_bright_001,bright,NOTE_016,Todo,ระบบแก้ไขงาน,True,NOTE_015,0.8987,Todo,True,ระบบแก้ไขงาน,0.0
+test1_261216_bright_001,bright,NOTE_017,Todo,ออกแบบ Wireframe,True,NOTE_017,0.9424,Todo,True,ออกแบบ Wireframe,0.0
+test1_261216_bright_001,bright,NOTE_018,Doing,กำหนด Requirement,True,NOTE_019,0.9123,Doing,True,กำหนด Requirement,0.0
+test1_261216_bright_001,bright,NOTE_019,Doing,สร้าง Git Repository,True,NOTE_020,0.9128,Doing,True,สร้าง Git Repository,0.0
+test1_261216_bright_001,bright,NOTE_020,Doing,สร้าง Task API,True,NOTE_021,0.935,Doing,True,สร้าง Task API,0.0
+test2_261217_bright_002,bright,NOTE_001,Backlog,เชื่อมต่อ API,True,NOTE_001,0.9488,Backlog,True,เชื่อมต่อ API,0.0
+test2_261217_bright_002,bright,NOTE_002,Backlog,พัฒนา Kanban,True,NOTE_006,0.9343,Backlog,True,พัฒนา Kanban,0.0
+test2_261217_bright_002,bright,NOTE_003,Backlog,ระบบแก้ไขงาน,True,NOTE_009,0.9509,Backlog,True,ระบบแก้ไขงาน,0.0
+test2_261217_bright_002,bright,NOTE_004,Backlog,Review Auth API,True,NOTE_014,0.952,Backlog,True,Review Auth API,0.0
+test2_261217_bright_002,bright,NOTE_005,Backlog,เพิ่ม Dark Mode,True,NOTE_002,0.936,Backlog,True,เพิ่ม Dark Mode,0.0
+test2_261217_bright_002,bright,NOTE_006,Backlog,ระบบแจ้งเตือน,True,NOTE_004,0.8893,Backlog,True,ระบบแจ้งเตือน,0.0
+test2_261217_bright_002,bright,NOTE_007,Backlog,สร้าง Task API,True,NOTE_005,0.9237,Backlog,True,สร้าง Task API,0.0
+test2_261217_bright_002,bright,NOTE_008,Backlog,Export CSV,True,NOTE_007,0.9149,Backlog,True,Export CSV,0.0
+test2_261217_bright_002,bright,NOTE_009,Backlog,เพิ่มตัวกรองงาน,True,NOTE_010,0.8983,Backlog,True,เพิ่มตัวกรองงาน,0.0
+test2_261217_bright_002,bright,NOTE_010,Backlog,ทดสอบ Register,True,NOTE_013,0.9295,Backlog,True,ทดสอบ Register,0.0
+test2_261217_bright_002,bright,NOTE_011,Backlog,สร้างหน้า Login,True,NOTE_003,0.9186,Backlog,True,สร้างหน้า Login,0.0
+test2_261217_bright_002,bright,NOTE_012,Backlog,สร้างหน้า Dashboard,True,NOTE_008,0.9511,Backlog,True,สร้างหน้า Dashboard,0.0
+test2_261217_bright_002,bright,NOTE_013,Backlog,สร้างระบบค้นหา,True,NOTE_011,0.9281,Backlog,True,สร้างระบบค้นหา,0.0
+test2_261217_bright_002,bright,NOTE_014,Backlog,ระบบลบงาน,True,NOTE_012,0.9496,Backlog,True,ระบบลบงาน,0.0
+test2_261217_bright_002,bright,NOTE_015,Todo,ตรวจสอบ Database,True,NOTE_015,0.8972,Todo,True,ตรวจสอบ Database,0.0
+test2_261217_bright_002,bright,NOTE_016,Todo,ตรวจสอบ UI Design,True,NOTE_016,0.9421,Todo,True,ตรวจสอบ UI Design,0.0
+test2_261217_bright_002,bright,NOTE_017,Doing,Setup Project,True,NOTE_017,0.9291,Doing,True,Setup Project,0.0
+test2_261217_bright_002,bright,NOTE_018,Doing,ออกแบบ Wireframe,True,NOTE_018,0.921,Doing,True,ออกแบบ Wireframe,0.0
+test2_261217_bright_002,bright,NOTE_019,Review,กำหนด Requirement,True,NOTE_019,0.9363,Review,True,"กำหนด
+Requirement",0.0
+test2_261217_bright_002,bright,NOTE_020,Review,สร้าง Git Repository,True,NOTE_020,0.9536,Review,True,"สร้าง
+Git Repository",0.0
+test2_261217_low_light_002,low_light,NOTE_001,Backlog,เชื่อมต่อ API,True,NOTE_001,0.9516,Backlog,True,เชื่อมต่อ API,0.0
+test2_261217_low_light_002,low_light,NOTE_002,Backlog,พัฒนา Kanban,True,NOTE_006,0.9335,Backlog,True,พัฒนา Kanban,0.0
+test2_261217_low_light_002,low_light,NOTE_003,Backlog,ระบบแก้ไขงาน,True,NOTE_009,0.9223,Backlog,True,ระบบแก้ไขงาน,0.0
+test2_261217_low_light_002,low_light,NOTE_004,Backlog,เพิ่ม Dark Mode,True,NOTE_002,0.912,Backlog,True,เพิ่ม Dark Mode,0.0
+test2_261217_low_light_002,low_light,NOTE_005,Backlog,ระบบแจ้งเตือน,True,NOTE_004,0.8961,Backlog,True,ระบบแจ้งเตือน,0.0
+test2_261217_low_light_002,low_light,NOTE_006,Backlog,Export CSV,True,NOTE_007,0.9447,Backlog,True,Export CSV,0.0
+test2_261217_low_light_002,low_light,NOTE_007,Backlog,เพิ่มตัวกรองงาน,True,NOTE_010,0.9388,Backlog,True,เพิ่มตัวกรองงาน,0.0
+test2_261217_low_light_002,low_light,NOTE_008,Backlog,ทดสอบ Register,True,NOTE_013,0.8948,Backlog,True,"ทดสอบ
+Register",0.0
+test2_261217_low_light_002,low_light,NOTE_009,Backlog,Review Auth API,True,NOTE_014,0.9435,Backlog,True,"Review
+Auth API",0.0
+test2_261217_low_light_002,low_light,NOTE_010,Backlog,สร้างหน้า Login,True,NOTE_003,0.9226,Backlog,True,สร้างหน้า Login,0.0
+test2_261217_low_light_002,low_light,NOTE_011,Backlog,สร้าง Task API,True,NOTE_005,0.9331,Backlog,True,สร้าง Task API,0.0
+test2_261217_low_light_002,low_light,NOTE_012,Backlog,สร้างหน้า Dashboard,True,NOTE_008,0.9497,Backlog,True,สร้างหน้า Dashboard,0.0
+test2_261217_low_light_002,low_light,NOTE_013,Backlog,สร้างระบบค้นหา,True,NOTE_011,0.9503,Backlog,True,สร้างระบบค้นหา,0.0
+test2_261217_low_light_002,low_light,NOTE_014,Backlog,ระบบลบงาน,True,NOTE_012,0.9227,Backlog,True,ระบบลบงาน,0.0
+test2_261217_low_light_002,low_light,NOTE_015,Todo,ตรวจสอบ Database,True,NOTE_015,0.9562,Todo,True,"ตรวจสอบ
+Database",0.0
+test2_261217_low_light_002,low_light,NOTE_016,Todo,ตรวจสอบ UI Design,True,NOTE_016,0.9313,Todo,True,"ตรวจสอบ
+UI Design",0.0
+test2_261217_low_light_002,low_light,NOTE_017,Doing,Setup Project,True,NOTE_017,0.9312,Doing,True,"Setup
+Project",0.0
+test2_261217_low_light_002,low_light,NOTE_018,Doing,ออกแบบ Wireframe,True,NOTE_019,0.9064,Doing,True,"วาดไวด์เฟรม
+Wireframe",0.7333
+test2_261217_low_light_002,low_light,NOTE_019,Review,กำหนด Requirement,True,NOTE_020,0.9484,Review,True,"กำหนด
+Requirement",0.0
+test2_261217_low_light_002,low_light,NOTE_020,Review,สร้าง Git Repository,True,NOTE_021,0.9416,Review,True,"สร้าง
+Git Repository",0.0
+test3_261218_bright_003,bright,NOTE_001,Backlog,ทดสอบระบบ Login,True,NOTE_001,0.9468,Backlog,True,ทดสอบ ระบบ Login,0.0
+test3_261218_bright_003,bright,NOTE_002,Backlog,ระบบสะสมแต้ม,True,NOTE_004,0.9142,Backlog,True,ระบบ สะสมแต้ม,0.0
+test3_261218_bright_003,bright,NOTE_003,Backlog,คำนวณค่าจัดส่ง,True,NOTE_005,0.9042,Backlog,True,คำนวณ ค่าจัดส่ง,0.0
+test3_261218_bright_003,bright,NOTE_004,Backlog,รีวิวร้านอาหาร,True,NOTE_007,0.9319,Backlog,True,ครัวร้านอาหาร,0.2857
+test3_261218_bright_003,bright,NOTE_005,Backlog,เพิ่มคู่ปองส่วนลด,True,NOTE_008,0.9544,Backlog,True,เพิ่มคูปองส่วนลด,0.0588
+test3_261218_bright_003,bright,NOTE_006,Backlog,ระบบตระกร้าสินค้า,True,NOTE_010,0.9243,Backlog,True,ระบบตะกร้าสินค้า,0.0588
+test3_261218_bright_003,bright,NOTE_007,Backlog,ตรวจสอบหน้า Home,True,NOTE_002,0.9366,Backlog,True,ตรวจสอบ หน้า Home,0.0
+test3_261218_bright_003,bright,NOTE_008,Backlog,ระบบเลือกจำนวนอาหาร,True,NOTE_003,0.949,Backlog,True,ระบบเลือก จำนวนอาห,0.1053
+test3_261218_bright_003,bright,NOTE_009,Backlog,ระบบติดตามออเดอร์,True,NOTE_006,0.914,Backlog,True,ระบบติดตาม ออเดอร์,0.0
+test3_261218_bright_003,bright,NOTE_010,Backlog,แสดงประวัติการสั่ง,True,NOTE_009,0.9399,Backlog,True,แสดงประวัติการสั่ง,0.0
+test3_261218_bright_003,bright,NOTE_011,Backlog,พัฒนา Order API,True,NOTE_011,0.9309,Backlog,True,พัฒนา Order API,0.0
+test3_261218_bright_003,bright,NOTE_012,Backlog,สร้างหน้า Checkout,True,NOTE_012,0.922,Backlog,True,สร้างหน้า Checkout,0.0
+test3_261218_bright_003,bright,NOTE_013,Todo,สร้างหน้าเมนูอาหาร,True,NOTE_013,0.935,Todo,True,สร้างหน้าเมนูอาหาร,0.0
+test3_261218_bright_003,bright,NOTE_014,Todo,เพิ่มรูปเมนูอาหาร,True,NOTE_014,0.9389,Todo,True,เพิ่มรูปเมนูอาหาร,0.0
+test3_261218_bright_003,bright,NOTE_015,Doing,เชื่อมต่อ Database,True,NOTE_015,0.9168,Doing,True,เชื่อมต่อ Database,0.0
+test3_261218_bright_003,bright,NOTE_016,Doing,เพิ่มข้อมูลร้านอาหาร,True,NOTE_016,0.9348,Doing,True,เพิ่มข้อมูลร้านอาหาร,0.0
+test3_261218_bright_003,bright,NOTE_017,Review,สร้าง Database Schema,True,NOTE_017,0.9234,Review,True,สร้าง Database Schema,0.0
+test3_261218_bright_003,bright,NOTE_018,Review,ออกแบบ UX/UI,True,NOTE_018,0.9385,Review,True,ออกแบบ UX/UI,0.0
+test3_261218_bright_003,bright,NOTE_019,Done,สำรวจความต้องการ,True,NOTE_019,0.9311,Done,True,สำรวจความต้องการ,0.0
+test3_261218_bright_003,bright,NOTE_020,Done,Setup Backend,True,NOTE_020,0.9376,Done,True,Setup Backend,0.0
+test4_261219_normal_004,normal,NOTE_001,Backlog,เชื่อมต่อ API,True,NOTE_001,0.9212,Backlog,True,เชื่อมต่อ API,0.0
+test4_261219_normal_004,normal,NOTE_002,Backlog,พัฒนา Kanban,True,NOTE_004,0.9264,Backlog,True,พัฒนา Kanban,0.0
+test4_261219_normal_004,normal,NOTE_003,Backlog,ระบบแก้ไขงาน,True,NOTE_007,0.9346,Backlog,True,ระบบแก้ไขงาน,0.0
+test4_261219_normal_004,normal,NOTE_004,Backlog,เพิ่ม Dark Mode,True,NOTE_002,0.9227,Backlog,True,เพิ่ม Dark Mode,0.0
+test4_261219_normal_004,normal,NOTE_005,Backlog,ระบบแจ้งเตือน,True,NOTE_003,0.9333,Backlog,True,ระบบแจ้งเตือน,0.0
+test4_261219_normal_004,normal,NOTE_006,Backlog,Export CSV,True,NOTE_006,0.9204,Backlog,True,Export CSV,0.0
+test4_261219_normal_004,normal,NOTE_007,Backlog,เพิ่มตัวกรองงาน,True,NOTE_008,0.9345,Backlog,True,เพิ่มตัวกรองงาน,0.0
+test4_261219_normal_004,normal,NOTE_008,Backlog,สร้างหน้า Dashboard,True,NOTE_005,0.9337,Backlog,True,สร้างหน้า Dashboard,0.0
+test4_261219_normal_004,normal,NOTE_009,Backlog,สร้างระบบค้นหา,True,NOTE_009,0.9165,Backlog,True,สร้างระบบค้นหา,0.0
+test4_261219_normal_004,normal,NOTE_010,Backlog,ระบบลบงาน,True,NOTE_010,0.9197,Backlog,True,ระบบลบงาน,0.0
+test4_261219_normal_004,normal,NOTE_011,Todo,สร้างหน้า Login,True,NOTE_011,0.9476,Todo,True,สร้างหน้า Login,0.0
+test4_261219_normal_004,normal,NOTE_012,Todo,สร้าง Task API,True,NOTE_012,0.9227,Todo,True,สร้าง Task API,0.0
+test4_261219_normal_004,normal,NOTE_013,Doing,ทดสอบ Register,True,NOTE_013,0.928,Doing,True,ทดสอบ Register,0.0
+test4_261219_normal_004,normal,NOTE_014,Doing,Review Auth API,True,NOTE_014,0.8995,Doing,True,Review Auth API,0.0
+test4_261219_normal_004,normal,NOTE_015,Review,ตรวจสอบ Database,True,NOTE_015,0.9496,Review,True,ตรวจสอบ Database,0.0
+test4_261219_normal_004,normal,NOTE_016,Review,ตรวจสอบ UI Design,True,NOTE_016,0.944,Review,True,ตรวจสอบ UI Design,0.0
+test4_261219_normal_004,normal,NOTE_017,Done,กำหนด Requirement,True,NOTE_017,0.9446,Done,True,กำหนด Requirement,0.0
+test4_261219_normal_004,normal,NOTE_018,Done,สร้าง Git Repository,True,NOTE_018,0.9264,Done,True,สร้าง Git Repository,0.0
+test4_261219_normal_004,normal,NOTE_019,Done,ออกแบบ Wireframe,True,NOTE_019,0.9214,Done,True,"ออกแบบ
+Wireframe",0.0
+test4_261219_normal_004,normal,NOTE_020,Done,Setup Project,True,NOTE_021,0.9304,Done,True,"Setup
+Project",0.0
+test5_261220_bright_005,bright,NOTE_001,Backlog,เชื่อมต่อ API,True,NOTE_002,0.9336,Backlog,True,เชื่อมต่อ API,0.0
+test5_261220_bright_005,bright,NOTE_002,Backlog,ระบบแก้ไขงาน,True,NOTE_005,0.9316,Backlog,True,ระบบแก้ไขงาน,0.0
+test5_261220_bright_005,bright,NOTE_003,Backlog,เพิ่ม Dark Mode,True,NOTE_001,0.9146,Backlog,True,เพิ่ม Dark Mode,0.0
+test5_261220_bright_005,bright,NOTE_004,Backlog,ระบบแจ้งเตือน,True,NOTE_003,0.917,Backlog,True,ระบบแจ้งเตือน,0.0
+test5_261220_bright_005,bright,NOTE_005,Backlog,Export CSV,True,NOTE_004,0.9161,Backlog,True,Export CSV,0.0
+test5_261220_bright_005,bright,NOTE_006,Backlog,เพิ่มตัวกรองงาน,True,NOTE_006,0.9547,Backlog,True,เพิ่มตัวกรองงาน,0.0
+test5_261220_bright_005,bright,NOTE_007,Backlog,สร้างระบบค้นหา,True,NOTE_007,0.9215,Backlog,True,"สร้างระบบ
+ค้นหา",0.0
+test5_261220_bright_005,bright,NOTE_008,Backlog,ระบบลบงาน,True,NOTE_008,0.9018,Backlog,True,"ระบบ
+ลบงาน",0.0
+test5_261220_bright_005,bright,NOTE_009,Todo,สร้างหน้า Dashboard,True,NOTE_009,0.9327,Todo,True,"สร้างหน้า
+Dashboard",0.0
+test5_261220_bright_005,bright,NOTE_010,Todo,พัฒนา Kanban,True,NOTE_010,0.9292,Todo,True,"พัฒนา
+Kanban",0.0
+test5_261220_bright_005,bright,NOTE_011,Doing,สร้างหน้า Login,True,NOTE_011,0.9508,Doing,True,"สร้างหน้า
+Login",0.0
+test5_261220_bright_005,bright,NOTE_012,Doing,สร้าง Task API,True,NOTE_012,0.9156,Doing,True,"สร้าง Task
+API",0.0
+test5_261220_bright_005,bright,NOTE_013,Review,ทดสอบ Register,True,NOTE_013,0.8894,Review,True,ทดสอบ Register,0.0
+test5_261220_bright_005,bright,NOTE_014,Review,Review Auth API,True,NOTE_014,0.9214,Review,True,Review Auth API,0.0
+test5_261220_bright_005,bright,NOTE_015,Done,ตรวจสอบ UI Design,True,NOTE_019,0.9213,Done,True,"ตรวจสอบ
+UI Design",0.0
+test5_261220_bright_005,bright,NOTE_016,Done,กำหนด Requirement,True,NOTE_015,0.9293,Done,True,กำหนด Requirement,0.0
+test5_261220_bright_005,bright,NOTE_017,Done,สร้าง Git Repository,True,NOTE_016,0.9153,Done,True,สร้าง Git Repository,0.0
+test5_261220_bright_005,bright,NOTE_018,Done,ออกแบบ Wireframe,True,NOTE_017,0.9043,Done,True,ออกแบบ Wireframe,0.0
+test5_261220_bright_005,bright,NOTE_019,Done,Setup Project,True,NOTE_018,0.9177,Done,True,Setup Project,0.0
+test5_261220_bright_005,bright,NOTE_020,Done,ตรวจสอบ Database,True,NOTE_020,0.9189,Done,True,"ตรวจสอบ
+Database",0.0
+test5_261220_low_light_005,low_light,NOTE_001,Backlog,เชื่อมต่อ API,True,NOTE_001,0.9243,Backlog,True,เชื่อมต่อ API,0.0
+test5_261220_low_light_005,low_light,NOTE_002,Backlog,ระบบแก้ไขงาน,True,NOTE_005,0.9397,Backlog,True,ระบบแก้ไขงาน,0.0
+test5_261220_low_light_005,low_light,NOTE_003,Backlog,เพิ่ม Dark Mode,True,NOTE_002,0.9185,Backlog,True,เพิ่ม Dark Mode,0.0
+test5_261220_low_light_005,low_light,NOTE_004,Backlog,ระบบแจ้งเตือน,True,NOTE_003,0.9094,Backlog,True,ระบบแจ้งเตือน,0.0
+test5_261220_low_light_005,low_light,NOTE_005,Backlog,Export CSV,True,NOTE_004,0.9235,Backlog,True,Export CSV,0.0
+test5_261220_low_light_005,low_light,NOTE_006,Backlog,เพิ่มตัวกรองงาน,True,NOTE_006,0.941,Backlog,True,เพิ่มตัวกรองงาน,0.0
+test5_261220_low_light_005,low_light,NOTE_007,Backlog,สร้างระบบค้นหา,True,NOTE_007,0.8994,Backlog,True,"สร้างระบบ
+ค้นหา",0.0
+test5_261220_low_light_005,low_light,NOTE_008,Backlog,ระบบลบงาน,True,NOTE_008,0.9207,Backlog,True,"ระบบ
+ลบงาน",0.0
+test5_261220_low_light_005,low_light,NOTE_009,Todo,สร้างหน้า Dashboard,True,NOTE_009,0.9155,Todo,True,"สร้างหน้า
+Dashboard",0.0
+test5_261220_low_light_005,low_light,NOTE_010,Todo,พัฒนา Kanban,True,NOTE_010,0.924,Todo,True,"พัฒนา
+Kanban",0.0
+test5_261220_low_light_005,low_light,NOTE_011,Doing,สร้างหน้า Login,True,NOTE_011,0.922,Doing,True,"สร้างหน้า
+Login",0.0
+test5_261220_low_light_005,low_light,NOTE_012,Doing,สร้าง Task API,True,NOTE_012,0.9238,Doing,True,"สร้าง Task
+API",0.0
+test5_261220_low_light_005,low_light,NOTE_013,Review,ทดสอบ Register,True,NOTE_013,0.9112,Review,True,"ทดสอบ
+Register",0.0
+test5_261220_low_light_005,low_light,NOTE_014,Review,Review Auth API,True,NOTE_014,0.9235,Review,True,"Review
+Auth API",0.0
+test5_261220_low_light_005,low_light,NOTE_015,Done,ตรวจสอบ UI Design,True,NOTE_019,0.9355,Done,True,"ตรวจสอบ
+UI Design",0.0
+test5_261220_low_light_005,low_light,NOTE_016,Done,กำหนด Requirement,True,NOTE_015,0.9089,Done,True,"กำหนด
+Requirement",0.0
+test5_261220_low_light_005,low_light,NOTE_017,Done,สร้าง Git Repository,True,NOTE_016,0.9263,Done,True,"สร้าง
+Git Repository",0.0
+test5_261220_low_light_005,low_light,NOTE_018,Done,ออกแบบ Wireframe,True,NOTE_017,0.8843,Done,True,"ออกแบบ
+Wireframe",0.0
+test5_261220_low_light_005,low_light,NOTE_019,Done,Setup Project,True,NOTE_018,0.9237,Done,True,"Setup
+Project",0.0
+test5_261220_low_light_005,low_light,NOTE_020,Done,ตรวจสอบ Database,True,NOTE_020,0.936,Done,True,"ตรวจสอบ
+Database",0.0
+test5_261220_normal_005,normal,NOTE_001,Backlog,เชื่อมต่อ API,True,NOTE_001,0.9293,Backlog,True,เชื่อมต่อ API,0.0
+test5_261220_normal_005,normal,NOTE_002,Backlog,ระบบแก้ไขงาน,True,NOTE_005,0.9297,Backlog,True,ระบบแก้ไขงาน,0.0
+test5_261220_normal_005,normal,NOTE_003,Backlog,เพิ่ม Dark Mode,True,NOTE_002,0.9264,Backlog,True,เพิ่ม Dark Mode,0.0
+test5_261220_normal_005,normal,NOTE_004,Backlog,ระบบแจ้งเตือน,True,NOTE_003,0.937,Backlog,True,ระบบแจ้งเตือน,0.0
+test5_261220_normal_005,normal,NOTE_005,Backlog,Export CSV,True,NOTE_004,0.9383,Backlog,True,Export CSV,0.0
+test5_261220_normal_005,normal,NOTE_006,Backlog,เพิ่มตัวกรองงาน,True,NOTE_006,0.9232,Backlog,True,เพิ่มตัวกรองงาน,0.0
+test5_261220_normal_005,normal,NOTE_007,Backlog,สร้างระบบค้นหา,True,NOTE_007,0.9291,Backlog,True,สร้างระบบค้นหา,0.0
+test5_261220_normal_005,normal,NOTE_008,Backlog,ระบบลบงาน,True,NOTE_008,0.907,Backlog,True,ระบบลบงาน,0.0
+test5_261220_normal_005,normal,NOTE_009,Todo,สร้างหน้า Dashboard,True,NOTE_009,0.9293,Todo,True,สร้างหน้า Dashboard,0.0
+test5_261220_normal_005,normal,NOTE_010,Todo,พัฒนา Kanban,True,NOTE_010,0.9429,Todo,True,พัฒนา Kanban,0.0
+test5_261220_normal_005,normal,NOTE_011,Doing,สร้างหน้า Login,True,NOTE_011,0.9258,Doing,True,สร้างหน้า Login,0.0
+test5_261220_normal_005,normal,NOTE_012,Doing,สร้าง Task API,True,NOTE_012,0.9368,Doing,True,สร้าง Task API,0.0
+test5_261220_normal_005,normal,NOTE_013,Review,ทดสอบ Register,True,NOTE_013,0.9132,Review,True,"ทดสอบ
+Register",0.0
+test5_261220_normal_005,normal,NOTE_014,Review,Review Auth API,True,NOTE_014,0.9304,Review,True,"Review
+Auth API",0.0
+test5_261220_normal_005,normal,NOTE_015,Done,ตรวจสอบ UI Design,True,NOTE_019,0.918,Done,True,"ตรวจสอบ
+UI Design",0.0
+test5_261220_normal_005,normal,NOTE_016,Done,กำหนด Requirement,True,NOTE_015,0.9358,Done,True,"กำหนด
+Requirement",0.0
+test5_261220_normal_005,normal,NOTE_017,Done,สร้าง Git Repository,True,NOTE_016,0.9147,Done,True,"สร้าง
+Git Repository",0.0
+test5_261220_normal_005,normal,NOTE_018,Done,ออกแบบ Wireframe,True,NOTE_017,0.9175,Done,True,"ออกแบบ
+Wireframe",0.0
+test5_261220_normal_005,normal,NOTE_019,Done,Setup Project,True,NOTE_018,0.9291,Done,True,"Setup
+Project",0.0
+test5_261220_normal_005,normal,NOTE_020,Done,ตรวจสอบ Database,True,NOTE_020,0.9329,Done,True,"ตรวจสอบ
+Database",0.0
+test6_261221_normal_006,normal,NOTE_001,Backlog,เชื่อมต่อ API,True,NOTE_001,0.9197,Backlog,True,เชื่อมต่อ API,0.0
+test6_261221_normal_006,normal,NOTE_002,Backlog,Export CSV,True,NOTE_004,0.9282,Backlog,True,Export CSV,0.0
+test6_261221_normal_006,normal,NOTE_003,Backlog,ออกแบบ dataset->dataset,True,NOTE_007,0.9303,Backlog,True,"ลบงานเดิมออก
+Train model
+dataset -> dataset",0.8636
+test6_261221_normal_006,normal,NOTE_004,Backlog,เพิ่ม Dark Mode,True,NOTE_002,0.9219,Backlog,True,เพิ่ม Dark Mode,0.0
+test6_261221_normal_006,normal,NOTE_005,Backlog,ระบบแจ้งเตือน,True,NOTE_003,0.9302,Backlog,True,ระบบแจ้งเตือน,0.0
+test6_261221_normal_006,normal,NOTE_006,Backlog,เพิ่มตัวกรองงาน,True,NOTE_005,0.9348,Backlog,True,เพิ่มตัวกรองงาน,0.0
+test6_261221_normal_006,normal,NOTE_007,Backlog,สร้างระบบค้นหา,True,NOTE_006,0.9329,Backlog,True,สร้างระบบค้นหา,0.0
+test6_261221_normal_006,normal,NOTE_008,Todo,ระบบแก้ไขงาน,True,NOTE_008,0.9439,Todo,True,"ระบบ
+แก้ไขงาน",0.0
+test6_261221_normal_006,normal,NOTE_009,Todo,ระบบลบงาน,True,NOTE_009,0.9094,Todo,True,"ระบบ
+ลบงาน",0.0
+test6_261221_normal_006,normal,NOTE_010,Doing,สร้างหน้า Dashboard,True,NOTE_010,0.9003,Doing,True,"สร้างหน้า
+Dashboard",0.0
+test6_261221_normal_006,normal,NOTE_011,Doing,พัฒนา Kanban,True,NOTE_011,0.9216,Doing,True,"พัฒนา
+Kanban",0.0
+test6_261221_normal_006,normal,NOTE_012,Review,ทดสอบ Register,True,NOTE_012,0.9158,Review,True,"ทดสอบ
+Register",0.0
+test6_261221_normal_006,normal,NOTE_013,Review,สร้าง Task API,True,NOTE_013,0.9356,Review,True,สร้าง Task API,0.0
+test6_261221_normal_006,normal,NOTE_014,Review,สร้างหน้า Login,True,NOTE_014,0.9059,Review,True,สร้างหน้า Login,0.0
+test6_261221_normal_006,normal,NOTE_015,Review,Review Auth API,True,NOTE_015,0.9238,Review,True,Review Auth API,0.0
+test6_261221_normal_006,normal,NOTE_016,Done,กำหนด Requirement,True,NOTE_016,0.9291,Done,True,กำหนด Requirement,0.0
+test6_261221_normal_006,normal,NOTE_017,Done,สร้าง Git Repository,True,NOTE_018,0.9313,Done,True,สร้าง Git Repository,0.0
+test6_261221_normal_006,normal,NOTE_018,Done,ออกแบบ Wireframe,True,NOTE_020,0.9404,Done,True,ออกแบบ Wireframe,0.0
+test6_261221_normal_006,normal,NOTE_019,Done,Setup Project,True,NOTE_017,0.9264,Done,True,Setup Project,0.0
+test6_261221_normal_006,normal,NOTE_020,Done,ตรวจสอบ Database,True,NOTE_019,0.9378,Done,True,ตรวจสอบ Database,0.0
+test6_261221_normal_006,normal,NOTE_021,Done,ตรวจสอบ UI Design,True,NOTE_021,0.9351,Done,True,ตรวจสอบ UI Design,0.0
+test7_261222_bright_007,bright,NOTE_001,Backlog,Export CSV,True,NOTE_003,0.942,Backlog,True,Export CSV,0.0
+test7_261222_bright_007,bright,NOTE_002,Backlog,เพิ่มDark Mode,True,NOTE_001,0.9459,Backlog,True,เพิ่ม Dark Mode,0.0
+test7_261222_bright_007,bright,NOTE_003,Backlog,ระบบแจ้งเตือน,True,NOTE_002,0.9475,Backlog,True,ระบบแจ้งเตือน,0.0
+test7_261222_bright_007,bright,NOTE_004,Backlog,เพิ่มตัวกรองงาน,True,NOTE_005,0.9396,Backlog,True,เพิ่มตัวกรองงาน,0.0
+test7_261222_bright_007,bright,NOTE_005,Backlog,สร้างระบบค้นหา,True,NOTE_004,0.9367,Backlog,True,สร้างระบบค้นหา,0.0
+test7_261222_bright_007,bright,NOTE_006,Todo,เชื่อมต่อ API,True,NOTE_006,0.9244,Todo,True,เชื่อมต่อ API,0.0
+test7_261222_bright_007,bright,NOTE_007,Doing,ระบบแก้ไขงาน,True,NOTE_007,0.9402,Doing,True,ระบบแก้ไขงาน,0.0
+test7_261222_bright_007,bright,NOTE_008,Doing,ระบบลบงาน,True,NOTE_008,0.8977,Doing,True,ระบบลบงาน,0.0
+test7_261222_bright_007,bright,NOTE_009,Doing,พัฒนา Kanban,True,NOTE_009,0.9612,Doing,True,พัฒนา Kanban,0.0
+test7_261222_bright_007,bright,NOTE_010,Review,สร้างหน้า Login,True,NOTE_010,0.8779,Review,True,สร้างหน้า Login,0.0
+test7_261222_bright_007,bright,NOTE_011,Review,สร้าง Task API,True,NOTE_011,0.9177,Review,True,สร้าง Task API,0.0
+test7_261222_bright_007,bright,NOTE_012,Review,สร้างหน้า Dashboard,True,NOTE_012,0.9521,Review,True,สร้างหน้า Dashboard,0.0
+test7_261222_bright_007,bright,NOTE_013,Done,ตรวจสอบ Database,True,NOTE_013,0.9294,Done,True,ตรวจสอบ Database,0.0
+test7_261222_bright_007,bright,NOTE_014,Done,ทดสอบ Register,True,NOTE_015,0.9426,Done,True,ทดสอบ Register,0.0
+test7_261222_bright_007,bright,NOTE_015,Done,Review Auth API,True,NOTE_017,0.8994,Done,True,Review Auth API,0.0
+test7_261222_bright_007,bright,NOTE_016,Done,Setup Project,True,NOTE_019,0.9522,Done,True,Setup Project,0.0
+test7_261222_bright_007,bright,NOTE_017,Done,กำหนด Requirement,True,NOTE_014,0.913,Done,True,กำหนด Requirement,0.0
+test7_261222_bright_007,bright,NOTE_018,Done,ตรวจสอบ UI Design,True,NOTE_016,0.928,Done,True,ตรวจสอบ UI Design,0.0
+test7_261222_bright_007,bright,NOTE_019,Done,ออกแบบ Wireframe,True,NOTE_018,0.9327,Done,True,ออกแบบ Wireframe,0.0
+test7_261222_bright_007,bright,NOTE_020,Done,สร้าง Git Repository,True,NOTE_020,0.9331,Done,True,สร้าง Git Repository,0.0
+test7_261222_low_light_007,low_light,NOTE_001,Backlog,เพิ่มDark Mode,True,NOTE_001,0.9202,Backlog,True,เพิ่ม Dark Mode,0.0
+test7_261222_low_light_007,low_light,NOTE_002,Backlog,ระบบแจ้งเตือน,True,NOTE_002,0.9359,Backlog,True,ระบบแจ้งเตือน,0.0
+test7_261222_low_light_007,low_light,NOTE_003,Backlog,Export CSV,True,NOTE_003,0.9464,Backlog,True,Export CSV,0.0
+test7_261222_low_light_007,low_light,NOTE_004,Backlog,เพิ่มตัวกรองงาน,True,NOTE_005,0.9289,Backlog,True,เพิ่มตัวกรองงาน,0.0
+test7_261222_low_light_007,low_light,NOTE_005,Backlog,สร้างระบบค้นหา,True,NOTE_004,0.933,Backlog,True,สร้างระบบค้นหา,0.0
+test7_261222_low_light_007,low_light,NOTE_006,Todo,เชื่อมต่อ API,True,NOTE_006,0.9344,Todo,True,เชื่อมต่อ API,0.0
+test7_261222_low_light_007,low_light,NOTE_007,Doing,ระบบแก้ไขงาน,True,NOTE_007,0.9256,Doing,True,ระบบแก้ไขงาน,0.0
+test7_261222_low_light_007,low_light,NOTE_008,Doing,ระบบลบงาน,True,NOTE_008,0.9229,Doing,True,ระบบลบงาน,0.0
+test7_261222_low_light_007,low_light,NOTE_009,Doing,พัฒนา Kanban,True,NOTE_009,0.9289,Doing,True,พัฒนา Kanban,0.0
+test7_261222_low_light_007,low_light,NOTE_010,Review,สร้างหน้า Dashboard,True,NOTE_012,0.9335,Review,True,สร้างหน้า Dashboard,0.0
+test7_261222_low_light_007,low_light,NOTE_011,Review,สร้างหน้า Login,True,NOTE_010,0.907,Review,True,สร้างหน้า Login,0.0
+test7_261222_low_light_007,low_light,NOTE_012,Review,สร้าง Task API,True,NOTE_011,0.9317,Review,True,สร้าง Task API,0.0
+test7_261222_low_light_007,low_light,NOTE_013,Done,ตรวจสอบ Database,True,NOTE_013,0.9299,Done,True,ตรวจสอบ Database,0.0
+test7_261222_low_light_007,low_light,NOTE_014,Done,ทดสอบ Register,True,NOTE_015,0.9293,Done,True,ทดสอบ Register,0.0
+test7_261222_low_light_007,low_light,NOTE_015,Done,Review Auth API,True,NOTE_017,0.9496,Done,True,Review Auth API,0.0
+test7_261222_low_light_007,low_light,NOTE_016,Done,Setup Project,True,NOTE_019,0.9433,Done,True,Setup Project,0.0
+test7_261222_low_light_007,low_light,NOTE_017,Done,กำหนด Requirement,True,NOTE_014,0.9546,Done,True,กำหนด Requirement,0.0
+test7_261222_low_light_007,low_light,NOTE_018,Done,ตรวจสอบ UI Design,True,NOTE_016,0.9373,Done,True,ตรวจสอบ UI Design,0.0
+test7_261222_low_light_007,low_light,NOTE_019,Done,ออกแบบ Wireframe,True,NOTE_018,0.9302,Done,True,ออกแบบ Wireframe,0.0
+test7_261222_low_light_007,low_light,NOTE_020,Done,สร้าง Git Repository,True,NOTE_020,0.9381,Done,True,สร้าง Git Repository,0.0
+test8_261223_low_light_008,low_light,NOTE_001,Backlog,Export CSV,True,NOTE_003,0.9504,Backlog,True,Export CSV,0.0
+test8_261223_low_light_008,low_light,NOTE_002,Backlog,เพิ่ม Dark Mode,True,NOTE_001,0.9433,Backlog,True,เพิ่ม Dark Mode,0.0
+test8_261223_low_light_008,low_light,NOTE_003,Backlog,ระบบแจ้งเตือน,True,NOTE_002,0.9306,Backlog,True,ระบบแจ้งเตือน,0.0
+test8_261223_low_light_008,low_light,NOTE_004,Todo,เพิ่มตัวกรองงาน,True,NOTE_004,0.9381,Todo,True,เพิ่มตัวกรองงาน,0.0
+test8_261223_low_light_008,low_light,NOTE_005,Todo,สร้างระบบค้นหา,True,NOTE_005,0.9327,Todo,True,สร้างระบบค้นหา,0.0
+test8_261223_low_light_008,low_light,NOTE_006,Doing,เชื่อมต่อ API,True,NOTE_006,0.9669,Doing,True,เชื่อมต่อ API,0.0
+test8_261223_low_light_008,low_light,NOTE_007,Review,สร้างหน้า Dashboard,True,NOTE_007,0.9173,Review,True,สร้างหน้า Dashboard,0.0
+test8_261223_low_light_008,low_light,NOTE_008,Review,ระบบแก้ไขงาน,True,NOTE_009,0.9444,Review,True,ระบบแก้ไขงาน,0.0
+test8_261223_low_light_008,low_light,NOTE_009,Review,พัฒนา Kanban,True,NOTE_008,0.9441,Review,True,เพิ่มหน้า Kanban,0.5455
+test8_261223_low_light_008,low_light,NOTE_010,Review,ระบบลบงาน,True,NOTE_010,0.9107,Review,True,ระบบลบงาน,0.0
+test8_261223_low_light_008,low_light,NOTE_011,Done,ตรวจสอบDatabase,True,NOTE_011,0.9322,Done,True,ตรวจสอบ Database,0.0
+test8_261223_low_light_008,low_light,NOTE_012,Done,ทดสอบ Register,True,NOTE_014,0.9537,Done,True,"ทดสอบ
+Register",0.0
+test8_261223_low_light_008,low_light,NOTE_013,Done,Review Auth API,True,NOTE_015,0.9168,Done,True,"Review
+Auth API",0.0
+test8_261223_low_light_008,low_light,NOTE_014,Done,Setup Project,True,NOTE_017,0.9412,Done,True,"Setup
+Project",0.0
+test8_261223_low_light_008,low_light,NOTE_015,Done,สร้างหน้า Login,True,NOTE_019,0.9364,Done,True,สร้างหน้า Login,0.0
+test8_261223_low_light_008,low_light,NOTE_016,Done,กำหนด Requirement,True,NOTE_012,0.9124,Done,True,กำหนด Requirement,0.0
+test8_261223_low_light_008,low_light,NOTE_017,Done,ตรวจสอบ UI Design,True,NOTE_013,0.9288,Done,True,"ตรวจสอบ
+UI Design",0.0
+test8_261223_low_light_008,low_light,NOTE_018,Done,ออกแบบ Wireframe,True,NOTE_016,0.9342,Done,True,"ออกแบบ
+Wireframe",0.0
+test8_261223_low_light_008,low_light,NOTE_019,Done,สร้าง Git Repository,True,NOTE_018,0.9156,Done,True,"สร้าง
+Git Repository",0.0
+test8_261223_low_light_008,low_light,NOTE_020,Done,สร้าง Task API,True,NOTE_020,0.9423,Done,True,สร้าง Task API,0.0
+test8_261223_normal_008,normal,NOTE_001,Backlog,เพิ่ม Dark Mode,True,NOTE_001,0.9304,Backlog,True,เพิ่ม Dark Mode,0.0
+test8_261223_normal_008,normal,NOTE_002,Backlog,ระบบแจ้งเตือน,True,NOTE_002,0.9236,Backlog,True,ระบบแจ้งเตือน,0.0
+test8_261223_normal_008,normal,NOTE_003,Backlog,Export CSV,True,NOTE_003,0.9339,Backlog,True,Export CSV,0.0
+test8_261223_normal_008,normal,NOTE_004,Todo,เพิ่มตัวกรองงาน,True,NOTE_004,0.9489,Todo,True,เพิ่มตัวกรองงาน,0.0
+test8_261223_normal_008,normal,NOTE_005,Todo,สร้างระบบค้นหา,True,NOTE_005,0.9223,Todo,True,สร้างระบบค้นหา,0.0
+test8_261223_normal_008,normal,NOTE_006,Doing,เชื่อมต่อ API,True,NOTE_006,0.955,Doing,True,เชื่อมต่อ API,0.0
+test8_261223_normal_008,normal,NOTE_007,Review,สร้างหน้า Dashboard,True,NOTE_007,0.9428,Review,True,สร้างหน้า Dashboard,0.0
+test8_261223_normal_008,normal,NOTE_008,Review,ระบบแก้ไขงาน,True,NOTE_009,0.9585,Review,True,ระบบแก้ไขงาน,0.0
+test8_261223_normal_008,normal,NOTE_009,Review,พัฒนา Kanban,True,NOTE_008,0.9506,Review,True,พัฒนา Kanban,0.0
+test8_261223_normal_008,normal,NOTE_010,Review,ระบบลบงาน,True,NOTE_010,0.9112,Review,True,ระบบลบงาน,0.0
+test8_261223_normal_008,normal,NOTE_011,Done,ตรวจสอบDatabase,True,NOTE_011,0.9357,Done,True,ตรวจสอบ Database,0.0
+test8_261223_normal_008,normal,NOTE_012,Done,ทดสอบ Register,True,NOTE_013,0.932,Done,True,"ทดสอบ
+Register",0.0
+test8_261223_normal_008,normal,NOTE_013,Done,Review Auth API,True,NOTE_015,0.9404,Done,True,"Review
+Auth API",0.0
+test8_261223_normal_008,normal,NOTE_014,Done,Setup Project,True,NOTE_017,0.9263,Done,True,"Setup
+Project",0.0
+test8_261223_normal_008,normal,NOTE_015,Done,สร้างหน้า Login,True,NOTE_019,0.9173,Done,True,สร้างหน้า Login,0.0
+test8_261223_normal_008,normal,NOTE_016,Done,กำหนด Requirement,True,NOTE_012,0.9136,Done,True,กำหนด Requirement,0.0
+test8_261223_normal_008,normal,NOTE_017,Done,ตรวจสอบ UI Design,True,NOTE_014,0.962,Done,True,"ตรวจสอบ
+UI Design",0.0
+test8_261223_normal_008,normal,NOTE_018,Done,ออกแบบ Wireframe,True,NOTE_016,0.9387,Done,True,"ออกแบบ
+Wireframe",0.0
+test8_261223_normal_008,normal,NOTE_019,Done,สร้าง Git Repository,True,NOTE_018,0.935,Done,True,"สร้าง
+Git Repository",0.0
+test8_261223_normal_008,normal,NOTE_020,Done,สร้าง Task API,True,NOTE_020,0.9486,Done,True,สร้าง Task API,0.0
+test9_261224_low_light_009,low_light,NOTE_001,Backlog,Export CSV,True,NOTE_002,0.9166,Backlog,True,Export CSV,0.0
+test9_261224_low_light_009,low_light,NOTE_002,Backlog,เพิ่ม Dark Mode,True,NOTE_001,0.9382,Backlog,True,เพิ่ม Dark Mode,0.0
+test9_261224_low_light_009,low_light,NOTE_003,Todo,ระบบแจ้งเตือน,True,NOTE_003,0.9182,Todo,True,ระบบแจ้งเตือน,0.0
+test9_261224_low_light_009,low_light,NOTE_004,Doing,เพิ่มตัวกรองงาน,True,NOTE_004,0.9244,Doing,True,เพิ่มตัวกรองงาน,0.0
+test9_261224_low_light_009,low_light,NOTE_005,Doing,สร้างระบบค้นหา,True,NOTE_005,0.9293,Doing,True,สร้างระบบค้นหา,0.0
+test9_261224_low_light_009,low_light,NOTE_006,Review,ระบบแก้ไขงาน,True,NOTE_007,0.9158,Review,True,ระบบแก้ไขงาน,0.0
+test9_261224_low_light_009,low_light,NOTE_007,Review,เชื่อมต่อ API,True,NOTE_009,0.9109,Review,True,เชื่อมต่อ API,0.0
+test9_261224_low_light_009,low_light,NOTE_008,Review,พัฒนา Kanban,True,NOTE_006,0.9307,Review,True,พัฒนา Kanban,0.0
+test9_261224_low_light_009,low_light,NOTE_009,Review,ระบบลบงาน,True,NOTE_008,0.8941,Review,True,ระบบลบงาน,0.0
+test9_261224_low_light_009,low_light,NOTE_010,Done,ตรวจสอบ Database,True,NOTE_010,0.9335,Done,True,ตรวจสอบ Database,0.0
+test9_261224_low_light_009,low_light,NOTE_011,Done,ทดสอบ Register,True,NOTE_012,0.939,Done,True,ทดสอบ Register,0.0
+test9_261224_low_light_009,low_light,NOTE_012,Done,Review Auth API,True,NOTE_014,0.9221,Done,True,"Review
+Auth API",0.0
+test9_261224_low_light_009,low_light,NOTE_013,Done,Setup Project,True,NOTE_016,0.9458,Done,True,"Setup
+Project",0.0
+test9_261224_low_light_009,low_light,NOTE_014,Done,สร้างหน้า Login,True,NOTE_018,0.9264,Done,True,"สร้างหน้า
+Login",0.0
+test9_261224_low_light_009,low_light,NOTE_015,Done,สร้างหน้า Dashboard,True,NOTE_020,0.93,Done,True,สร้างหน้า Dashboard,0.0
+test9_261224_low_light_009,low_light,NOTE_016,Done,กำหนด Requirement,True,NOTE_011,0.9266,Done,True,กำหนด Requirement,0.0
+test9_261224_low_light_009,low_light,NOTE_017,Done,ตรวจสอบ UI Design,True,NOTE_013,0.9347,Done,True,"ตรวจสอน
+UI Design",0.0667
+test9_261224_low_light_009,low_light,NOTE_018,Done,ออกแบบ Wireframe,True,NOTE_015,0.9393,Done,True,"ออกแบบบน
+Wireframe",0.1333
+test9_261224_low_light_009,low_light,NOTE_019,Done,สร้าง Git Repository,True,NOTE_017,0.9112,Done,True,"สร้าง
+Git Repository",0.0
+test9_261224_low_light_009,low_light,NOTE_020,Done,สร้าง Task API,True,NOTE_019,0.9566,Done,True,สร้าง Task API,0.0

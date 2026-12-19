@@ -1,0 +1,66 @@
+{
+ "column_assign": "/data/Day3/AUCC/final/seg/column_assign.py",
+ "note_region": "GT polygon / predicted 4 corners",
+ "summary": [
+  {
+   "source": "GT mask",
+   "all": 1.0,
+   "n": 461,
+   "ms_mean": 4787.7,
+   "normal": 1.0,
+   "low_light": 1.0,
+   "bright": 1.0,
+   "Backlog": 1.0,
+   "Todo": 1.0,
+   "Doing": 1.0,
+   "Review": 1.0,
+   "Done": 1.0,
+   "errors": {}
+  },
+  {
+   "source": "GDINO+SAM2",
+   "all": 1.0,
+   "n": 461,
+   "ms_mean": 4780.0,
+   "normal": 1.0,
+   "low_light": 1.0,
+   "bright": 1.0,
+   "Backlog": 1.0,
+   "Todo": 1.0,
+   "Doing": 1.0,
+   "Review": 1.0,
+   "Done": 1.0,
+   "errors": {}
+  },
+  {
+   "source": "Mask R-CNN",
+   "all": 1.0,
+   "n": 461,
+   "ms_mean": 4776.0,
+   "normal": 1.0,
+   "low_light": 1.0,
+   "bright": 1.0,
+   "Backlog": 1.0,
+   "Todo": 1.0,
+   "Doing": 1.0,
+   "Review": 1.0,
+   "Done": 1.0,
+   "errors": {}
+  },
+  {
+   "source": "YOLO11m-seg",
+   "all": 1.0,
+   "n": 461,
+   "ms_mean": 4785.2,
+   "normal": 1.0,
+   "low_light": 1.0,
+   "bright": 1.0,
+   "Backlog": 1.0,
+   "Todo": 1.0,
+   "Doing": 1.0,
+   "Review": 1.0,
+   "Done": 1.0,
+   "errors": {}
+  }
+ ]
+}

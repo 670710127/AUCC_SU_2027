@@ -1,0 +1,24 @@
+```json
+[
+  {"id": 1, "text": "เพิ่ม Dark Mode"},
+  {"id": 2, "text": "Export CSV"},
+  {"id": 3, "text": "สร้างระบบค้นหา"},
+  {"id": 4, "text": "เพิ่มตัวกรองงาน"},
+  {"id": 5, "text": "ระบบแจ้งเตือน"},
+  {"id": 6, "text": "ตรวจสอบ Database"},
+  {"id": 7, "text": "กำหนด Requirement"},
+  {"id": 8, "text": "ทดสอบ Register"},
+  {"id": 9, "text": "ตรวจสอบ UI Design"},
+  {"id": 10, "text": "Review Auth API"},
+  {"id": 11, "text": "ออกแบบ Wireframe"},
+  {"id": 12, "text": "Setup Project"},
+  {"id": 13, "text": "สร้าง Git Repository"},
+  {"id": 14, "text": "เชื่อมต่อ API"},
+  {"id": 15, "text": "สร้างหน้า Login"},
+  {"id": 16, "text": "สร้าง Task API"},
+  {"id": 17, "text": "สร้างหน้า Dashboard"},
+  {"id": 18, "text": "ระบบลบงาน"},
+  {"id": 19, "text": "พัฒนา Kanban"},
+  {"id": 20, "text": "ระบบแก้ไขงาน"}
+]
+```

@@ -1,0 +1,10 @@
+```json
+[
+  {"id": 7, "text": "ลบงานเดิมออก\nTrain model\ndataset -> dataset"},
+  {"id": 8, "text": "ระบบ\nแก้ไขงาน"},
+  {"id": 9, "text": "ระบบ\nลบงาน"},
+  {"id": 10, "text": "สร้างหน้า\nDashboard"},
+  {"id": 11, "text": "พัฒนา\nKanban"},
+  {"id": 12, "text": "ทดสอบ\nRegister"}
+]
+```

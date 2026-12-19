@@ -1,0 +1,24 @@
+```json
+[
+  {"column": "Backlog", "text": "เชื่อมต่อ API"},
+  {"column": "Backlog", "text": "เพิ่ม Dark Mode"},
+  {"column": "Backlog", "text": "ระบบแจ้งเตือน"},
+  {"column": "Backlog", "text": "Export CSV"},
+  {"column": "Backlog", "text": "ระบบแก้ไขงาน"},
+  {"column": "Backlog", "text": "เพิ่มตัวกรองวันที่"},
+  {"column": "Backlog", "text": "สร้างระบบค้นหา"},
+  {"column": "Backlog", "text": "ระบบลบงาน"},
+  {"column": "Todo", "text": "สร้างหน้า Dashboard"},
+  {"column": "Todo", "text": "พัฒนา Kanban"},
+  {"column": "Doing", "text": "สร้างหน้า Login"},
+  {"column": "Doing", "text": "สร้าง Task API"},
+  {"column": "Review", "text": "ทดสอบ Register"},
+  {"column": "Review", "text": "Review Auth API"},
+  {"column": "Done", "text": "กำหนด Requirement"},
+  {"column": "Done", "text": "สร้าง Git Repository"},
+  {"column": "Done", "text": "ออกแบบ Wireframe"},
+  {"column": "Done", "text": "Setup Project"},
+  {"column": "Done", "text": "ตรวจสอบ UI Design"},
+  {"column": "Done", "text": "ตรวจสอบ Database"}
+]
+```

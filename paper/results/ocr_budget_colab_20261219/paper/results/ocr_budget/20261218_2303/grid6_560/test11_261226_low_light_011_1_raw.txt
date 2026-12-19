@@ -1,0 +1,10 @@
+```json
+[
+  {"id": 7, "text": "กำหนด\nRequirement"},
+  {"id": 8, "text": "ทดสอบ\nRegister"},
+  {"id": 9, "text": "ตรวจสอบ\nUI Design"},
+  {"id": 10, "text": "Review\nAuth API"},
+  {"id": 11, "text": "ออกแบบ\nWireframe"},
+  {"id": 12, "text": "Setup\nProject"}
+]
+```

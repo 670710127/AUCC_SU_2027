@@ -1,0 +1,1845 @@
+﻿source,image_id,condition,instance_id,gt_column,pred_column,ok
+GT mask,test10_261225_normal_010,normal,NOTE_001,Todo,Todo,True
+GT mask,test10_261225_normal_010,normal,NOTE_002,Todo,Todo,True
+GT mask,test10_261225_normal_010,normal,NOTE_003,Doing,Doing,True
+GT mask,test10_261225_normal_010,normal,NOTE_004,Review,Review,True
+GT mask,test10_261225_normal_010,normal,NOTE_005,Review,Review,True
+GT mask,test10_261225_normal_010,normal,NOTE_006,Review,Review,True
+GT mask,test10_261225_normal_010,normal,NOTE_007,Done,Done,True
+GT mask,test10_261225_normal_010,normal,NOTE_008,Done,Done,True
+GT mask,test10_261225_normal_010,normal,NOTE_009,Done,Done,True
+GT mask,test10_261225_normal_010,normal,NOTE_010,Done,Done,True
+GT mask,test10_261225_normal_010,normal,NOTE_011,Done,Done,True
+GT mask,test10_261225_normal_010,normal,NOTE_012,Done,Done,True
+GT mask,test10_261225_normal_010,normal,NOTE_013,Done,Done,True
+GT mask,test10_261225_normal_010,normal,NOTE_014,Done,Done,True
+GT mask,test10_261225_normal_010,normal,NOTE_015,Done,Done,True
+GT mask,test10_261225_normal_010,normal,NOTE_016,Done,Done,True
+GT mask,test10_261225_normal_010,normal,NOTE_017,Done,Done,True
+GT mask,test10_261225_normal_010,normal,NOTE_018,Done,Done,True
+GT mask,test10_261225_normal_010,normal,NOTE_019,Done,Done,True
+GT mask,test10_261225_normal_010,normal,NOTE_020,Done,Done,True
+GDINO+SAM2,test10_261225_normal_010,normal,NOTE_001,Todo,Todo,True
+GDINO+SAM2,test10_261225_normal_010,normal,NOTE_002,Todo,Todo,True
+GDINO+SAM2,test10_261225_normal_010,normal,NOTE_003,Doing,Doing,True
+GDINO+SAM2,test10_261225_normal_010,normal,NOTE_004,Review,Review,True
+GDINO+SAM2,test10_261225_normal_010,normal,NOTE_005,Review,Review,True
+GDINO+SAM2,test10_261225_normal_010,normal,NOTE_006,Review,Review,True
+GDINO+SAM2,test10_261225_normal_010,normal,NOTE_007,Done,Done,True
+GDINO+SAM2,test10_261225_normal_010,normal,NOTE_008,Done,Done,True
+GDINO+SAM2,test10_261225_normal_010,normal,NOTE_009,Done,Done,True
+GDINO+SAM2,test10_261225_normal_010,normal,NOTE_010,Done,Done,True
+GDINO+SAM2,test10_261225_normal_010,normal,NOTE_011,Done,Done,True
+GDINO+SAM2,test10_261225_normal_010,normal,NOTE_012,Done,Done,True
+GDINO+SAM2,test10_261225_normal_010,normal,NOTE_013,Done,Done,True
+GDINO+SAM2,test10_261225_normal_010,normal,NOTE_014,Done,Done,True
+GDINO+SAM2,test10_261225_normal_010,normal,NOTE_015,Done,Done,True
+GDINO+SAM2,test10_261225_normal_010,normal,NOTE_016,Done,Done,True
+GDINO+SAM2,test10_261225_normal_010,normal,NOTE_017,Done,Done,True
+GDINO+SAM2,test10_261225_normal_010,normal,NOTE_018,Done,Done,True
+GDINO+SAM2,test10_261225_normal_010,normal,NOTE_019,Done,Done,True
+GDINO+SAM2,test10_261225_normal_010,normal,NOTE_020,Done,Done,True
+Mask R-CNN,test10_261225_normal_010,normal,NOTE_001,Todo,Todo,True
+Mask R-CNN,test10_261225_normal_010,normal,NOTE_002,Todo,Todo,True
+Mask R-CNN,test10_261225_normal_010,normal,NOTE_003,Doing,Doing,True
+Mask R-CNN,test10_261225_normal_010,normal,NOTE_004,Review,Review,True
+Mask R-CNN,test10_261225_normal_010,normal,NOTE_005,Review,Review,True
+Mask R-CNN,test10_261225_normal_010,normal,NOTE_006,Review,Review,True
+Mask R-CNN,test10_261225_normal_010,normal,NOTE_007,Done,Done,True
+Mask R-CNN,test10_261225_normal_010,normal,NOTE_008,Done,Done,True
+Mask R-CNN,test10_261225_normal_010,normal,NOTE_009,Done,Done,True
+Mask R-CNN,test10_261225_normal_010,normal,NOTE_010,Done,Done,True
+Mask R-CNN,test10_261225_normal_010,normal,NOTE_011,Done,Done,True
+Mask R-CNN,test10_261225_normal_010,normal,NOTE_012,Done,Done,True
+Mask R-CNN,test10_261225_normal_010,normal,NOTE_013,Done,Done,True
+Mask R-CNN,test10_261225_normal_010,normal,NOTE_014,Done,Done,True
+Mask R-CNN,test10_261225_normal_010,normal,NOTE_015,Done,Done,True
+Mask R-CNN,test10_261225_normal_010,normal,NOTE_016,Done,Done,True
+Mask R-CNN,test10_261225_normal_010,normal,NOTE_017,Done,Done,True
+Mask R-CNN,test10_261225_normal_010,normal,NOTE_018,Done,Done,True
+Mask R-CNN,test10_261225_normal_010,normal,NOTE_019,Done,Done,True
+Mask R-CNN,test10_261225_normal_010,normal,NOTE_020,Done,Done,True
+YOLO11m-seg,test10_261225_normal_010,normal,NOTE_001,Todo,Todo,True
+YOLO11m-seg,test10_261225_normal_010,normal,NOTE_002,Todo,Todo,True
+YOLO11m-seg,test10_261225_normal_010,normal,NOTE_003,Doing,Doing,True
+YOLO11m-seg,test10_261225_normal_010,normal,NOTE_004,Review,Review,True
+YOLO11m-seg,test10_261225_normal_010,normal,NOTE_005,Review,Review,True
+YOLO11m-seg,test10_261225_normal_010,normal,NOTE_006,Review,Review,True
+YOLO11m-seg,test10_261225_normal_010,normal,NOTE_007,Done,Done,True
+YOLO11m-seg,test10_261225_normal_010,normal,NOTE_008,Done,Done,True
+YOLO11m-seg,test10_261225_normal_010,normal,NOTE_009,Done,Done,True
+YOLO11m-seg,test10_261225_normal_010,normal,NOTE_010,Done,Done,True
+YOLO11m-seg,test10_261225_normal_010,normal,NOTE_011,Done,Done,True
+YOLO11m-seg,test10_261225_normal_010,normal,NOTE_012,Done,Done,True
+YOLO11m-seg,test10_261225_normal_010,normal,NOTE_013,Done,Done,True
+YOLO11m-seg,test10_261225_normal_010,normal,NOTE_014,Done,Done,True
+YOLO11m-seg,test10_261225_normal_010,normal,NOTE_015,Done,Done,True
+YOLO11m-seg,test10_261225_normal_010,normal,NOTE_016,Done,Done,True
+YOLO11m-seg,test10_261225_normal_010,normal,NOTE_017,Done,Done,True
+YOLO11m-seg,test10_261225_normal_010,normal,NOTE_018,Done,Done,True
+YOLO11m-seg,test10_261225_normal_010,normal,NOTE_019,Done,Done,True
+YOLO11m-seg,test10_261225_normal_010,normal,NOTE_020,Done,Done,True
+GT mask,test11_261226_bright_011,bright,NOTE_001,Doing,Doing,True
+GT mask,test11_261226_bright_011,bright,NOTE_002,Doing,Doing,True
+GT mask,test11_261226_bright_011,bright,NOTE_003,Review,Review,True
+GT mask,test11_261226_bright_011,bright,NOTE_004,Review,Review,True
+GT mask,test11_261226_bright_011,bright,NOTE_005,Review,Review,True
+GT mask,test11_261226_bright_011,bright,NOTE_006,Done,Done,True
+GT mask,test11_261226_bright_011,bright,NOTE_007,Done,Done,True
+GT mask,test11_261226_bright_011,bright,NOTE_008,Done,Done,True
+GT mask,test11_261226_bright_011,bright,NOTE_009,Done,Done,True
+GT mask,test11_261226_bright_011,bright,NOTE_010,Done,Done,True
+GT mask,test11_261226_bright_011,bright,NOTE_011,Done,Done,True
+GT mask,test11_261226_bright_011,bright,NOTE_012,Done,Done,True
+GT mask,test11_261226_bright_011,bright,NOTE_013,Done,Done,True
+GT mask,test11_261226_bright_011,bright,NOTE_014,Done,Done,True
+GT mask,test11_261226_bright_011,bright,NOTE_015,Done,Done,True
+GT mask,test11_261226_bright_011,bright,NOTE_016,Done,Done,True
+GT mask,test11_261226_bright_011,bright,NOTE_017,Done,Done,True
+GT mask,test11_261226_bright_011,bright,NOTE_018,Done,Done,True
+GT mask,test11_261226_bright_011,bright,NOTE_019,Done,Done,True
+GT mask,test11_261226_bright_011,bright,NOTE_020,Done,Done,True
+GDINO+SAM2,test11_261226_bright_011,bright,NOTE_001,Doing,Doing,True
+GDINO+SAM2,test11_261226_bright_011,bright,NOTE_002,Doing,Doing,True
+GDINO+SAM2,test11_261226_bright_011,bright,NOTE_003,Review,Review,True
+GDINO+SAM2,test11_261226_bright_011,bright,NOTE_004,Review,Review,True
+GDINO+SAM2,test11_261226_bright_011,bright,NOTE_005,Review,Review,True
+GDINO+SAM2,test11_261226_bright_011,bright,NOTE_006,Done,Done,True
+GDINO+SAM2,test11_261226_bright_011,bright,NOTE_007,Done,Done,True
+GDINO+SAM2,test11_261226_bright_011,bright,NOTE_008,Done,Done,True
+GDINO+SAM2,test11_261226_bright_011,bright,NOTE_009,Done,Done,True
+GDINO+SAM2,test11_261226_bright_011,bright,NOTE_010,Done,Done,True
+GDINO+SAM2,test11_261226_bright_011,bright,NOTE_011,Done,Done,True
+GDINO+SAM2,test11_261226_bright_011,bright,NOTE_012,Done,Done,True
+GDINO+SAM2,test11_261226_bright_011,bright,NOTE_013,Done,Done,True
+GDINO+SAM2,test11_261226_bright_011,bright,NOTE_014,Done,Done,True
+GDINO+SAM2,test11_261226_bright_011,bright,NOTE_015,Done,Done,True
+GDINO+SAM2,test11_261226_bright_011,bright,NOTE_016,Done,Done,True
+GDINO+SAM2,test11_261226_bright_011,bright,NOTE_017,Done,Done,True
+GDINO+SAM2,test11_261226_bright_011,bright,NOTE_018,Done,Done,True
+GDINO+SAM2,test11_261226_bright_011,bright,NOTE_019,Done,Done,True
+GDINO+SAM2,test11_261226_bright_011,bright,NOTE_020,Done,Done,True
+Mask R-CNN,test11_261226_bright_011,bright,NOTE_001,Doing,Doing,True
+Mask R-CNN,test11_261226_bright_011,bright,NOTE_002,Doing,Doing,True
+Mask R-CNN,test11_261226_bright_011,bright,NOTE_003,Review,Review,True
+Mask R-CNN,test11_261226_bright_011,bright,NOTE_004,Review,Review,True
+Mask R-CNN,test11_261226_bright_011,bright,NOTE_005,Review,Review,True
+Mask R-CNN,test11_261226_bright_011,bright,NOTE_006,Done,Done,True
+Mask R-CNN,test11_261226_bright_011,bright,NOTE_007,Done,Done,True
+Mask R-CNN,test11_261226_bright_011,bright,NOTE_008,Done,Done,True
+Mask R-CNN,test11_261226_bright_011,bright,NOTE_009,Done,Done,True
+Mask R-CNN,test11_261226_bright_011,bright,NOTE_010,Done,Done,True
+Mask R-CNN,test11_261226_bright_011,bright,NOTE_011,Done,Done,True
+Mask R-CNN,test11_261226_bright_011,bright,NOTE_012,Done,Done,True
+Mask R-CNN,test11_261226_bright_011,bright,NOTE_013,Done,Done,True
+Mask R-CNN,test11_261226_bright_011,bright,NOTE_014,Done,Done,True
+Mask R-CNN,test11_261226_bright_011,bright,NOTE_015,Done,Done,True
+Mask R-CNN,test11_261226_bright_011,bright,NOTE_016,Done,Done,True
+Mask R-CNN,test11_261226_bright_011,bright,NOTE_017,Done,Done,True
+Mask R-CNN,test11_261226_bright_011,bright,NOTE_018,Done,Done,True
+Mask R-CNN,test11_261226_bright_011,bright,NOTE_019,Done,Done,True
+Mask R-CNN,test11_261226_bright_011,bright,NOTE_020,Done,Done,True
+YOLO11m-seg,test11_261226_bright_011,bright,NOTE_001,Doing,Doing,True
+YOLO11m-seg,test11_261226_bright_011,bright,NOTE_002,Doing,Doing,True
+YOLO11m-seg,test11_261226_bright_011,bright,NOTE_003,Review,Review,True
+YOLO11m-seg,test11_261226_bright_011,bright,NOTE_004,Review,Review,True
+YOLO11m-seg,test11_261226_bright_011,bright,NOTE_005,Review,Review,True
+YOLO11m-seg,test11_261226_bright_011,bright,NOTE_006,Done,Done,True
+YOLO11m-seg,test11_261226_bright_011,bright,NOTE_007,Done,Done,True
+YOLO11m-seg,test11_261226_bright_011,bright,NOTE_008,Done,Done,True
+YOLO11m-seg,test11_261226_bright_011,bright,NOTE_009,Done,Done,True
+YOLO11m-seg,test11_261226_bright_011,bright,NOTE_010,Done,Done,True
+YOLO11m-seg,test11_261226_bright_011,bright,NOTE_011,Done,Done,True
+YOLO11m-seg,test11_261226_bright_011,bright,NOTE_012,Done,Done,True
+YOLO11m-seg,test11_261226_bright_011,bright,NOTE_013,Done,Done,True
+YOLO11m-seg,test11_261226_bright_011,bright,NOTE_014,Done,Done,True
+YOLO11m-seg,test11_261226_bright_011,bright,NOTE_015,Done,Done,True
+YOLO11m-seg,test11_261226_bright_011,bright,NOTE_016,Done,Done,True
+YOLO11m-seg,test11_261226_bright_011,bright,NOTE_017,Done,Done,True
+YOLO11m-seg,test11_261226_bright_011,bright,NOTE_018,Done,Done,True
+YOLO11m-seg,test11_261226_bright_011,bright,NOTE_019,Done,Done,True
+YOLO11m-seg,test11_261226_bright_011,bright,NOTE_020,Done,Done,True
+GT mask,test11_261226_low_light_011,low_light,NOTE_001,Doing,Doing,True
+GT mask,test11_261226_low_light_011,low_light,NOTE_002,Doing,Doing,True
+GT mask,test11_261226_low_light_011,low_light,NOTE_003,Review,Review,True
+GT mask,test11_261226_low_light_011,low_light,NOTE_004,Review,Review,True
+GT mask,test11_261226_low_light_011,low_light,NOTE_005,Review,Review,True
+GT mask,test11_261226_low_light_011,low_light,NOTE_006,Done,Done,True
+GT mask,test11_261226_low_light_011,low_light,NOTE_007,Done,Done,True
+GT mask,test11_261226_low_light_011,low_light,NOTE_008,Done,Done,True
+GT mask,test11_261226_low_light_011,low_light,NOTE_009,Done,Done,True
+GT mask,test11_261226_low_light_011,low_light,NOTE_010,Done,Done,True
+GT mask,test11_261226_low_light_011,low_light,NOTE_011,Done,Done,True
+GT mask,test11_261226_low_light_011,low_light,NOTE_012,Done,Done,True
+GT mask,test11_261226_low_light_011,low_light,NOTE_013,Done,Done,True
+GT mask,test11_261226_low_light_011,low_light,NOTE_014,Done,Done,True
+GT mask,test11_261226_low_light_011,low_light,NOTE_015,Done,Done,True
+GT mask,test11_261226_low_light_011,low_light,NOTE_016,Done,Done,True
+GT mask,test11_261226_low_light_011,low_light,NOTE_017,Done,Done,True
+GT mask,test11_261226_low_light_011,low_light,NOTE_018,Done,Done,True
+GT mask,test11_261226_low_light_011,low_light,NOTE_019,Done,Done,True
+GT mask,test11_261226_low_light_011,low_light,NOTE_020,Done,Done,True
+GDINO+SAM2,test11_261226_low_light_011,low_light,NOTE_001,Doing,Doing,True
+GDINO+SAM2,test11_261226_low_light_011,low_light,NOTE_002,Doing,Doing,True
+GDINO+SAM2,test11_261226_low_light_011,low_light,NOTE_003,Review,Review,True
+GDINO+SAM2,test11_261226_low_light_011,low_light,NOTE_004,Review,Review,True
+GDINO+SAM2,test11_261226_low_light_011,low_light,NOTE_005,Review,Review,True
+GDINO+SAM2,test11_261226_low_light_011,low_light,NOTE_006,Done,Done,True
+GDINO+SAM2,test11_261226_low_light_011,low_light,NOTE_007,Done,Done,True
+GDINO+SAM2,test11_261226_low_light_011,low_light,NOTE_008,Done,Done,True
+GDINO+SAM2,test11_261226_low_light_011,low_light,NOTE_009,Done,Done,True
+GDINO+SAM2,test11_261226_low_light_011,low_light,NOTE_010,Done,Done,True
+GDINO+SAM2,test11_261226_low_light_011,low_light,NOTE_011,Done,Done,True
+GDINO+SAM2,test11_261226_low_light_011,low_light,NOTE_012,Done,Done,True
+GDINO+SAM2,test11_261226_low_light_011,low_light,NOTE_013,Done,Done,True
+GDINO+SAM2,test11_261226_low_light_011,low_light,NOTE_014,Done,Done,True
+GDINO+SAM2,test11_261226_low_light_011,low_light,NOTE_015,Done,Done,True
+GDINO+SAM2,test11_261226_low_light_011,low_light,NOTE_016,Done,Done,True
+GDINO+SAM2,test11_261226_low_light_011,low_light,NOTE_017,Done,Done,True
+GDINO+SAM2,test11_261226_low_light_011,low_light,NOTE_018,Done,Done,True
+GDINO+SAM2,test11_261226_low_light_011,low_light,NOTE_019,Done,Done,True
+GDINO+SAM2,test11_261226_low_light_011,low_light,NOTE_020,Done,Done,True
+Mask R-CNN,test11_261226_low_light_011,low_light,NOTE_001,Doing,Doing,True
+Mask R-CNN,test11_261226_low_light_011,low_light,NOTE_002,Doing,Doing,True
+Mask R-CNN,test11_261226_low_light_011,low_light,NOTE_003,Review,Review,True
+Mask R-CNN,test11_261226_low_light_011,low_light,NOTE_004,Review,Review,True
+Mask R-CNN,test11_261226_low_light_011,low_light,NOTE_005,Review,Review,True
+Mask R-CNN,test11_261226_low_light_011,low_light,NOTE_006,Done,Done,True
+Mask R-CNN,test11_261226_low_light_011,low_light,NOTE_007,Done,Done,True
+Mask R-CNN,test11_261226_low_light_011,low_light,NOTE_008,Done,Done,True
+Mask R-CNN,test11_261226_low_light_011,low_light,NOTE_009,Done,Done,True
+Mask R-CNN,test11_261226_low_light_011,low_light,NOTE_010,Done,Done,True
+Mask R-CNN,test11_261226_low_light_011,low_light,NOTE_011,Done,Done,True
+Mask R-CNN,test11_261226_low_light_011,low_light,NOTE_012,Done,Done,True
+Mask R-CNN,test11_261226_low_light_011,low_light,NOTE_013,Done,Done,True
+Mask R-CNN,test11_261226_low_light_011,low_light,NOTE_014,Done,Done,True
+Mask R-CNN,test11_261226_low_light_011,low_light,NOTE_015,Done,Done,True
+Mask R-CNN,test11_261226_low_light_011,low_light,NOTE_016,Done,Done,True
+Mask R-CNN,test11_261226_low_light_011,low_light,NOTE_017,Done,Done,True
+Mask R-CNN,test11_261226_low_light_011,low_light,NOTE_018,Done,Done,True
+Mask R-CNN,test11_261226_low_light_011,low_light,NOTE_019,Done,Done,True
+Mask R-CNN,test11_261226_low_light_011,low_light,NOTE_020,Done,Done,True
+YOLO11m-seg,test11_261226_low_light_011,low_light,NOTE_001,Doing,Doing,True
+YOLO11m-seg,test11_261226_low_light_011,low_light,NOTE_002,Doing,Doing,True
+YOLO11m-seg,test11_261226_low_light_011,low_light,NOTE_003,Review,Review,True
+YOLO11m-seg,test11_261226_low_light_011,low_light,NOTE_004,Review,Review,True
+YOLO11m-seg,test11_261226_low_light_011,low_light,NOTE_005,Review,Review,True
+YOLO11m-seg,test11_261226_low_light_011,low_light,NOTE_006,Done,Done,True
+YOLO11m-seg,test11_261226_low_light_011,low_light,NOTE_007,Done,Done,True
+YOLO11m-seg,test11_261226_low_light_011,low_light,NOTE_008,Done,Done,True
+YOLO11m-seg,test11_261226_low_light_011,low_light,NOTE_009,Done,Done,True
+YOLO11m-seg,test11_261226_low_light_011,low_light,NOTE_010,Done,Done,True
+YOLO11m-seg,test11_261226_low_light_011,low_light,NOTE_011,Done,Done,True
+YOLO11m-seg,test11_261226_low_light_011,low_light,NOTE_012,Done,Done,True
+YOLO11m-seg,test11_261226_low_light_011,low_light,NOTE_013,Done,Done,True
+YOLO11m-seg,test11_261226_low_light_011,low_light,NOTE_014,Done,Done,True
+YOLO11m-seg,test11_261226_low_light_011,low_light,NOTE_015,Done,Done,True
+YOLO11m-seg,test11_261226_low_light_011,low_light,NOTE_016,Done,Done,True
+YOLO11m-seg,test11_261226_low_light_011,low_light,NOTE_017,Done,Done,True
+YOLO11m-seg,test11_261226_low_light_011,low_light,NOTE_018,Done,Done,True
+YOLO11m-seg,test11_261226_low_light_011,low_light,NOTE_019,Done,Done,True
+YOLO11m-seg,test11_261226_low_light_011,low_light,NOTE_020,Done,Done,True
+GT mask,test11_261226_normal_011,normal,NOTE_001,Doing,Doing,True
+GT mask,test11_261226_normal_011,normal,NOTE_002,Doing,Doing,True
+GT mask,test11_261226_normal_011,normal,NOTE_003,Review,Review,True
+GT mask,test11_261226_normal_011,normal,NOTE_004,Review,Review,True
+GT mask,test11_261226_normal_011,normal,NOTE_005,Review,Review,True
+GT mask,test11_261226_normal_011,normal,NOTE_006,Done,Done,True
+GT mask,test11_261226_normal_011,normal,NOTE_007,Done,Done,True
+GT mask,test11_261226_normal_011,normal,NOTE_008,Done,Done,True
+GT mask,test11_261226_normal_011,normal,NOTE_009,Done,Done,True
+GT mask,test11_261226_normal_011,normal,NOTE_010,Done,Done,True
+GT mask,test11_261226_normal_011,normal,NOTE_011,Done,Done,True
+GT mask,test11_261226_normal_011,normal,NOTE_012,Done,Done,True
+GT mask,test11_261226_normal_011,normal,NOTE_013,Done,Done,True
+GT mask,test11_261226_normal_011,normal,NOTE_014,Done,Done,True
+GT mask,test11_261226_normal_011,normal,NOTE_015,Done,Done,True
+GT mask,test11_261226_normal_011,normal,NOTE_016,Done,Done,True
+GT mask,test11_261226_normal_011,normal,NOTE_017,Done,Done,True
+GT mask,test11_261226_normal_011,normal,NOTE_018,Done,Done,True
+GT mask,test11_261226_normal_011,normal,NOTE_019,Done,Done,True
+GT mask,test11_261226_normal_011,normal,NOTE_020,Done,Done,True
+GDINO+SAM2,test11_261226_normal_011,normal,NOTE_001,Doing,Doing,True
+GDINO+SAM2,test11_261226_normal_011,normal,NOTE_002,Doing,Doing,True
+GDINO+SAM2,test11_261226_normal_011,normal,NOTE_003,Review,Review,True
+GDINO+SAM2,test11_261226_normal_011,normal,NOTE_004,Review,Review,True
+GDINO+SAM2,test11_261226_normal_011,normal,NOTE_005,Review,Review,True
+GDINO+SAM2,test11_261226_normal_011,normal,NOTE_006,Done,Done,True
+GDINO+SAM2,test11_261226_normal_011,normal,NOTE_007,Done,Done,True
+GDINO+SAM2,test11_261226_normal_011,normal,NOTE_008,Done,Done,True
+GDINO+SAM2,test11_261226_normal_011,normal,NOTE_009,Done,Done,True
+GDINO+SAM2,test11_261226_normal_011,normal,NOTE_010,Done,Done,True
+GDINO+SAM2,test11_261226_normal_011,normal,NOTE_011,Done,Done,True
+GDINO+SAM2,test11_261226_normal_011,normal,NOTE_012,Done,Done,True
+GDINO+SAM2,test11_261226_normal_011,normal,NOTE_013,Done,Done,True
+GDINO+SAM2,test11_261226_normal_011,normal,NOTE_014,Done,Done,True
+GDINO+SAM2,test11_261226_normal_011,normal,NOTE_015,Done,Done,True
+GDINO+SAM2,test11_261226_normal_011,normal,NOTE_016,Done,Done,True
+GDINO+SAM2,test11_261226_normal_011,normal,NOTE_017,Done,Done,True
+GDINO+SAM2,test11_261226_normal_011,normal,NOTE_018,Done,Done,True
+GDINO+SAM2,test11_261226_normal_011,normal,NOTE_019,Done,Done,True
+GDINO+SAM2,test11_261226_normal_011,normal,NOTE_020,Done,Done,True
+Mask R-CNN,test11_261226_normal_011,normal,NOTE_001,Doing,Doing,True
+Mask R-CNN,test11_261226_normal_011,normal,NOTE_002,Doing,Doing,True
+Mask R-CNN,test11_261226_normal_011,normal,NOTE_003,Review,Review,True
+Mask R-CNN,test11_261226_normal_011,normal,NOTE_004,Review,Review,True
+Mask R-CNN,test11_261226_normal_011,normal,NOTE_005,Review,Review,True
+Mask R-CNN,test11_261226_normal_011,normal,NOTE_006,Done,Done,True
+Mask R-CNN,test11_261226_normal_011,normal,NOTE_007,Done,Done,True
+Mask R-CNN,test11_261226_normal_011,normal,NOTE_008,Done,Done,True
+Mask R-CNN,test11_261226_normal_011,normal,NOTE_009,Done,Done,True
+Mask R-CNN,test11_261226_normal_011,normal,NOTE_010,Done,Done,True
+Mask R-CNN,test11_261226_normal_011,normal,NOTE_011,Done,Done,True
+Mask R-CNN,test11_261226_normal_011,normal,NOTE_012,Done,Done,True
+Mask R-CNN,test11_261226_normal_011,normal,NOTE_013,Done,Done,True
+Mask R-CNN,test11_261226_normal_011,normal,NOTE_014,Done,Done,True
+Mask R-CNN,test11_261226_normal_011,normal,NOTE_015,Done,Done,True
+Mask R-CNN,test11_261226_normal_011,normal,NOTE_016,Done,Done,True
+Mask R-CNN,test11_261226_normal_011,normal,NOTE_017,Done,Done,True
+Mask R-CNN,test11_261226_normal_011,normal,NOTE_018,Done,Done,True
+Mask R-CNN,test11_261226_normal_011,normal,NOTE_019,Done,Done,True
+Mask R-CNN,test11_261226_normal_011,normal,NOTE_020,Done,Done,True
+YOLO11m-seg,test11_261226_normal_011,normal,NOTE_001,Doing,Doing,True
+YOLO11m-seg,test11_261226_normal_011,normal,NOTE_002,Doing,Doing,True
+YOLO11m-seg,test11_261226_normal_011,normal,NOTE_003,Review,Review,True
+YOLO11m-seg,test11_261226_normal_011,normal,NOTE_004,Review,Review,True
+YOLO11m-seg,test11_261226_normal_011,normal,NOTE_005,Review,Review,True
+YOLO11m-seg,test11_261226_normal_011,normal,NOTE_006,Done,Done,True
+YOLO11m-seg,test11_261226_normal_011,normal,NOTE_007,Done,Done,True
+YOLO11m-seg,test11_261226_normal_011,normal,NOTE_008,Done,Done,True
+YOLO11m-seg,test11_261226_normal_011,normal,NOTE_009,Done,Done,True
+YOLO11m-seg,test11_261226_normal_011,normal,NOTE_010,Done,Done,True
+YOLO11m-seg,test11_261226_normal_011,normal,NOTE_011,Done,Done,True
+YOLO11m-seg,test11_261226_normal_011,normal,NOTE_012,Done,Done,True
+YOLO11m-seg,test11_261226_normal_011,normal,NOTE_013,Done,Done,True
+YOLO11m-seg,test11_261226_normal_011,normal,NOTE_014,Done,Done,True
+YOLO11m-seg,test11_261226_normal_011,normal,NOTE_015,Done,Done,True
+YOLO11m-seg,test11_261226_normal_011,normal,NOTE_016,Done,Done,True
+YOLO11m-seg,test11_261226_normal_011,normal,NOTE_017,Done,Done,True
+YOLO11m-seg,test11_261226_normal_011,normal,NOTE_018,Done,Done,True
+YOLO11m-seg,test11_261226_normal_011,normal,NOTE_019,Done,Done,True
+YOLO11m-seg,test11_261226_normal_011,normal,NOTE_020,Done,Done,True
+GT mask,test1213_261228_bright_01213,bright,NOTE_001,Review,Review,True
+GT mask,test1213_261228_bright_01213,bright,NOTE_002,Review,Review,True
+GT mask,test1213_261228_bright_01213,bright,NOTE_003,Done,Done,True
+GT mask,test1213_261228_bright_01213,bright,NOTE_004,Done,Done,True
+GT mask,test1213_261228_bright_01213,bright,NOTE_005,Done,Done,True
+GT mask,test1213_261228_bright_01213,bright,NOTE_006,Done,Done,True
+GT mask,test1213_261228_bright_01213,bright,NOTE_007,Done,Done,True
+GT mask,test1213_261228_bright_01213,bright,NOTE_008,Done,Done,True
+GT mask,test1213_261228_bright_01213,bright,NOTE_009,Done,Done,True
+GT mask,test1213_261228_bright_01213,bright,NOTE_010,Done,Done,True
+GT mask,test1213_261228_bright_01213,bright,NOTE_011,Done,Done,True
+GT mask,test1213_261228_bright_01213,bright,NOTE_012,Done,Done,True
+GT mask,test1213_261228_bright_01213,bright,NOTE_013,Done,Done,True
+GT mask,test1213_261228_bright_01213,bright,NOTE_014,Done,Done,True
+GT mask,test1213_261228_bright_01213,bright,NOTE_015,Done,Done,True
+GT mask,test1213_261228_bright_01213,bright,NOTE_016,Done,Done,True
+GT mask,test1213_261228_bright_01213,bright,NOTE_017,Done,Done,True
+GT mask,test1213_261228_bright_01213,bright,NOTE_018,Done,Done,True
+GT mask,test1213_261228_bright_01213,bright,NOTE_019,Done,Done,True
+GT mask,test1213_261228_bright_01213,bright,NOTE_020,Done,Done,True
+GDINO+SAM2,test1213_261228_bright_01213,bright,NOTE_001,Review,Review,True
+GDINO+SAM2,test1213_261228_bright_01213,bright,NOTE_002,Review,Review,True
+GDINO+SAM2,test1213_261228_bright_01213,bright,NOTE_003,Done,Done,True
+GDINO+SAM2,test1213_261228_bright_01213,bright,NOTE_004,Done,Done,True
+GDINO+SAM2,test1213_261228_bright_01213,bright,NOTE_005,Done,Done,True
+GDINO+SAM2,test1213_261228_bright_01213,bright,NOTE_006,Done,Done,True
+GDINO+SAM2,test1213_261228_bright_01213,bright,NOTE_007,Done,Done,True
+GDINO+SAM2,test1213_261228_bright_01213,bright,NOTE_008,Done,Done,True
+GDINO+SAM2,test1213_261228_bright_01213,bright,NOTE_009,Done,Done,True
+GDINO+SAM2,test1213_261228_bright_01213,bright,NOTE_010,Done,Done,True
+GDINO+SAM2,test1213_261228_bright_01213,bright,NOTE_011,Done,Done,True
+GDINO+SAM2,test1213_261228_bright_01213,bright,NOTE_012,Done,Done,True
+GDINO+SAM2,test1213_261228_bright_01213,bright,NOTE_013,Done,Done,True
+GDINO+SAM2,test1213_261228_bright_01213,bright,NOTE_014,Done,Done,True
+GDINO+SAM2,test1213_261228_bright_01213,bright,NOTE_015,Done,Done,True
+GDINO+SAM2,test1213_261228_bright_01213,bright,NOTE_016,Done,Done,True
+GDINO+SAM2,test1213_261228_bright_01213,bright,NOTE_017,Done,Done,True
+GDINO+SAM2,test1213_261228_bright_01213,bright,NOTE_018,Done,Done,True
+GDINO+SAM2,test1213_261228_bright_01213,bright,NOTE_019,Done,Done,True
+GDINO+SAM2,test1213_261228_bright_01213,bright,NOTE_020,Done,Done,True
+Mask R-CNN,test1213_261228_bright_01213,bright,NOTE_001,Review,Review,True
+Mask R-CNN,test1213_261228_bright_01213,bright,NOTE_002,Review,Review,True
+Mask R-CNN,test1213_261228_bright_01213,bright,NOTE_003,Done,Done,True
+Mask R-CNN,test1213_261228_bright_01213,bright,NOTE_004,Done,Done,True
+Mask R-CNN,test1213_261228_bright_01213,bright,NOTE_005,Done,Done,True
+Mask R-CNN,test1213_261228_bright_01213,bright,NOTE_006,Done,Done,True
+Mask R-CNN,test1213_261228_bright_01213,bright,NOTE_007,Done,Done,True
+Mask R-CNN,test1213_261228_bright_01213,bright,NOTE_008,Done,Done,True
+Mask R-CNN,test1213_261228_bright_01213,bright,NOTE_009,Done,Done,True
+Mask R-CNN,test1213_261228_bright_01213,bright,NOTE_010,Done,Done,True
+Mask R-CNN,test1213_261228_bright_01213,bright,NOTE_011,Done,Done,True
+Mask R-CNN,test1213_261228_bright_01213,bright,NOTE_012,Done,Done,True
+Mask R-CNN,test1213_261228_bright_01213,bright,NOTE_013,Done,Done,True
+Mask R-CNN,test1213_261228_bright_01213,bright,NOTE_014,Done,Done,True
+Mask R-CNN,test1213_261228_bright_01213,bright,NOTE_015,Done,Done,True
+Mask R-CNN,test1213_261228_bright_01213,bright,NOTE_016,Done,Done,True
+Mask R-CNN,test1213_261228_bright_01213,bright,NOTE_017,Done,Done,True
+Mask R-CNN,test1213_261228_bright_01213,bright,NOTE_018,Done,Done,True
+Mask R-CNN,test1213_261228_bright_01213,bright,NOTE_019,Done,Done,True
+Mask R-CNN,test1213_261228_bright_01213,bright,NOTE_020,Done,Done,True
+YOLO11m-seg,test1213_261228_bright_01213,bright,NOTE_001,Review,Review,True
+YOLO11m-seg,test1213_261228_bright_01213,bright,NOTE_002,Review,Review,True
+YOLO11m-seg,test1213_261228_bright_01213,bright,NOTE_003,Done,Done,True
+YOLO11m-seg,test1213_261228_bright_01213,bright,NOTE_004,Done,Done,True
+YOLO11m-seg,test1213_261228_bright_01213,bright,NOTE_005,Done,Done,True
+YOLO11m-seg,test1213_261228_bright_01213,bright,NOTE_006,Done,Done,True
+YOLO11m-seg,test1213_261228_bright_01213,bright,NOTE_007,Done,Done,True
+YOLO11m-seg,test1213_261228_bright_01213,bright,NOTE_008,Done,Done,True
+YOLO11m-seg,test1213_261228_bright_01213,bright,NOTE_009,Done,Done,True
+YOLO11m-seg,test1213_261228_bright_01213,bright,NOTE_010,Done,Done,True
+YOLO11m-seg,test1213_261228_bright_01213,bright,NOTE_011,Done,Done,True
+YOLO11m-seg,test1213_261228_bright_01213,bright,NOTE_012,Done,Done,True
+YOLO11m-seg,test1213_261228_bright_01213,bright,NOTE_013,Done,Done,True
+YOLO11m-seg,test1213_261228_bright_01213,bright,NOTE_014,Done,Done,True
+YOLO11m-seg,test1213_261228_bright_01213,bright,NOTE_015,Done,Done,True
+YOLO11m-seg,test1213_261228_bright_01213,bright,NOTE_016,Done,Done,True
+YOLO11m-seg,test1213_261228_bright_01213,bright,NOTE_017,Done,Done,True
+YOLO11m-seg,test1213_261228_bright_01213,bright,NOTE_018,Done,Done,True
+YOLO11m-seg,test1213_261228_bright_01213,bright,NOTE_019,Done,Done,True
+YOLO11m-seg,test1213_261228_bright_01213,bright,NOTE_020,Done,Done,True
+GT mask,test1213_261228_low_light_01213,low_light,NOTE_001,Review,Review,True
+GT mask,test1213_261228_low_light_01213,low_light,NOTE_002,Review,Review,True
+GT mask,test1213_261228_low_light_01213,low_light,NOTE_003,Done,Done,True
+GT mask,test1213_261228_low_light_01213,low_light,NOTE_004,Done,Done,True
+GT mask,test1213_261228_low_light_01213,low_light,NOTE_005,Done,Done,True
+GT mask,test1213_261228_low_light_01213,low_light,NOTE_006,Done,Done,True
+GT mask,test1213_261228_low_light_01213,low_light,NOTE_007,Done,Done,True
+GT mask,test1213_261228_low_light_01213,low_light,NOTE_008,Done,Done,True
+GT mask,test1213_261228_low_light_01213,low_light,NOTE_009,Done,Done,True
+GT mask,test1213_261228_low_light_01213,low_light,NOTE_010,Done,Done,True
+GT mask,test1213_261228_low_light_01213,low_light,NOTE_011,Done,Done,True
+GT mask,test1213_261228_low_light_01213,low_light,NOTE_012,Done,Done,True
+GT mask,test1213_261228_low_light_01213,low_light,NOTE_013,Done,Done,True
+GT mask,test1213_261228_low_light_01213,low_light,NOTE_014,Done,Done,True
+GT mask,test1213_261228_low_light_01213,low_light,NOTE_015,Done,Done,True
+GT mask,test1213_261228_low_light_01213,low_light,NOTE_016,Done,Done,True
+GT mask,test1213_261228_low_light_01213,low_light,NOTE_017,Done,Done,True
+GT mask,test1213_261228_low_light_01213,low_light,NOTE_018,Done,Done,True
+GT mask,test1213_261228_low_light_01213,low_light,NOTE_019,Done,Done,True
+GT mask,test1213_261228_low_light_01213,low_light,NOTE_020,Done,Done,True
+GDINO+SAM2,test1213_261228_low_light_01213,low_light,NOTE_001,Review,Review,True
+GDINO+SAM2,test1213_261228_low_light_01213,low_light,NOTE_002,Review,Review,True
+GDINO+SAM2,test1213_261228_low_light_01213,low_light,NOTE_003,Done,Done,True
+GDINO+SAM2,test1213_261228_low_light_01213,low_light,NOTE_004,Done,Done,True
+GDINO+SAM2,test1213_261228_low_light_01213,low_light,NOTE_005,Done,Done,True
+GDINO+SAM2,test1213_261228_low_light_01213,low_light,NOTE_006,Done,Done,True
+GDINO+SAM2,test1213_261228_low_light_01213,low_light,NOTE_007,Done,Done,True
+GDINO+SAM2,test1213_261228_low_light_01213,low_light,NOTE_008,Done,Done,True
+GDINO+SAM2,test1213_261228_low_light_01213,low_light,NOTE_009,Done,Done,True
+GDINO+SAM2,test1213_261228_low_light_01213,low_light,NOTE_010,Done,Done,True
+GDINO+SAM2,test1213_261228_low_light_01213,low_light,NOTE_011,Done,Done,True
+GDINO+SAM2,test1213_261228_low_light_01213,low_light,NOTE_012,Done,Done,True
+GDINO+SAM2,test1213_261228_low_light_01213,low_light,NOTE_013,Done,Done,True
+GDINO+SAM2,test1213_261228_low_light_01213,low_light,NOTE_014,Done,Done,True
+GDINO+SAM2,test1213_261228_low_light_01213,low_light,NOTE_015,Done,Done,True
+GDINO+SAM2,test1213_261228_low_light_01213,low_light,NOTE_016,Done,Done,True
+GDINO+SAM2,test1213_261228_low_light_01213,low_light,NOTE_017,Done,Done,True
+GDINO+SAM2,test1213_261228_low_light_01213,low_light,NOTE_018,Done,Done,True
+GDINO+SAM2,test1213_261228_low_light_01213,low_light,NOTE_019,Done,Done,True
+GDINO+SAM2,test1213_261228_low_light_01213,low_light,NOTE_020,Done,Done,True
+Mask R-CNN,test1213_261228_low_light_01213,low_light,NOTE_001,Review,Review,True
+Mask R-CNN,test1213_261228_low_light_01213,low_light,NOTE_002,Review,Review,True
+Mask R-CNN,test1213_261228_low_light_01213,low_light,NOTE_003,Done,Done,True
+Mask R-CNN,test1213_261228_low_light_01213,low_light,NOTE_004,Done,Done,True
+Mask R-CNN,test1213_261228_low_light_01213,low_light,NOTE_005,Done,Done,True
+Mask R-CNN,test1213_261228_low_light_01213,low_light,NOTE_006,Done,Done,True
+Mask R-CNN,test1213_261228_low_light_01213,low_light,NOTE_007,Done,Done,True
+Mask R-CNN,test1213_261228_low_light_01213,low_light,NOTE_008,Done,Done,True
+Mask R-CNN,test1213_261228_low_light_01213,low_light,NOTE_009,Done,Done,True
+Mask R-CNN,test1213_261228_low_light_01213,low_light,NOTE_010,Done,Done,True
+Mask R-CNN,test1213_261228_low_light_01213,low_light,NOTE_011,Done,Done,True
+Mask R-CNN,test1213_261228_low_light_01213,low_light,NOTE_012,Done,Done,True
+Mask R-CNN,test1213_261228_low_light_01213,low_light,NOTE_013,Done,Done,True
+Mask R-CNN,test1213_261228_low_light_01213,low_light,NOTE_014,Done,Done,True
+Mask R-CNN,test1213_261228_low_light_01213,low_light,NOTE_015,Done,Done,True
+Mask R-CNN,test1213_261228_low_light_01213,low_light,NOTE_016,Done,Done,True
+Mask R-CNN,test1213_261228_low_light_01213,low_light,NOTE_017,Done,Done,True
+Mask R-CNN,test1213_261228_low_light_01213,low_light,NOTE_018,Done,Done,True
+Mask R-CNN,test1213_261228_low_light_01213,low_light,NOTE_019,Done,Done,True
+Mask R-CNN,test1213_261228_low_light_01213,low_light,NOTE_020,Done,Done,True
+YOLO11m-seg,test1213_261228_low_light_01213,low_light,NOTE_001,Review,Review,True
+YOLO11m-seg,test1213_261228_low_light_01213,low_light,NOTE_002,Review,Review,True
+YOLO11m-seg,test1213_261228_low_light_01213,low_light,NOTE_003,Done,Done,True
+YOLO11m-seg,test1213_261228_low_light_01213,low_light,NOTE_004,Done,Done,True
+YOLO11m-seg,test1213_261228_low_light_01213,low_light,NOTE_005,Done,Done,True
+YOLO11m-seg,test1213_261228_low_light_01213,low_light,NOTE_006,Done,Done,True
+YOLO11m-seg,test1213_261228_low_light_01213,low_light,NOTE_007,Done,Done,True
+YOLO11m-seg,test1213_261228_low_light_01213,low_light,NOTE_008,Done,Done,True
+YOLO11m-seg,test1213_261228_low_light_01213,low_light,NOTE_009,Done,Done,True
+YOLO11m-seg,test1213_261228_low_light_01213,low_light,NOTE_010,Done,Done,True
+YOLO11m-seg,test1213_261228_low_light_01213,low_light,NOTE_011,Done,Done,True
+YOLO11m-seg,test1213_261228_low_light_01213,low_light,NOTE_012,Done,Done,True
+YOLO11m-seg,test1213_261228_low_light_01213,low_light,NOTE_013,Done,Done,True
+YOLO11m-seg,test1213_261228_low_light_01213,low_light,NOTE_014,Done,Done,True
+YOLO11m-seg,test1213_261228_low_light_01213,low_light,NOTE_015,Done,Done,True
+YOLO11m-seg,test1213_261228_low_light_01213,low_light,NOTE_016,Done,Done,True
+YOLO11m-seg,test1213_261228_low_light_01213,low_light,NOTE_017,Done,Done,True
+YOLO11m-seg,test1213_261228_low_light_01213,low_light,NOTE_018,Done,Done,True
+YOLO11m-seg,test1213_261228_low_light_01213,low_light,NOTE_019,Done,Done,True
+YOLO11m-seg,test1213_261228_low_light_01213,low_light,NOTE_020,Done,Done,True
+GT mask,test14_261229_bright_014,bright,NOTE_001,Done,Done,True
+GT mask,test14_261229_bright_014,bright,NOTE_002,Done,Done,True
+GT mask,test14_261229_bright_014,bright,NOTE_003,Done,Done,True
+GT mask,test14_261229_bright_014,bright,NOTE_004,Done,Done,True
+GT mask,test14_261229_bright_014,bright,NOTE_005,Done,Done,True
+GT mask,test14_261229_bright_014,bright,NOTE_006,Done,Done,True
+GT mask,test14_261229_bright_014,bright,NOTE_007,Done,Done,True
+GT mask,test14_261229_bright_014,bright,NOTE_008,Done,Done,True
+GT mask,test14_261229_bright_014,bright,NOTE_009,Done,Done,True
+GT mask,test14_261229_bright_014,bright,NOTE_010,Done,Done,True
+GT mask,test14_261229_bright_014,bright,NOTE_011,Done,Done,True
+GT mask,test14_261229_bright_014,bright,NOTE_012,Done,Done,True
+GT mask,test14_261229_bright_014,bright,NOTE_013,Done,Done,True
+GT mask,test14_261229_bright_014,bright,NOTE_014,Done,Done,True
+GT mask,test14_261229_bright_014,bright,NOTE_015,Done,Done,True
+GT mask,test14_261229_bright_014,bright,NOTE_016,Done,Done,True
+GT mask,test14_261229_bright_014,bright,NOTE_017,Done,Done,True
+GT mask,test14_261229_bright_014,bright,NOTE_018,Done,Done,True
+GT mask,test14_261229_bright_014,bright,NOTE_019,Done,Done,True
+GT mask,test14_261229_bright_014,bright,NOTE_020,Done,Done,True
+GDINO+SAM2,test14_261229_bright_014,bright,NOTE_001,Done,Done,True
+GDINO+SAM2,test14_261229_bright_014,bright,NOTE_002,Done,Done,True
+GDINO+SAM2,test14_261229_bright_014,bright,NOTE_003,Done,Done,True
+GDINO+SAM2,test14_261229_bright_014,bright,NOTE_004,Done,Done,True
+GDINO+SAM2,test14_261229_bright_014,bright,NOTE_005,Done,Done,True
+GDINO+SAM2,test14_261229_bright_014,bright,NOTE_006,Done,Done,True
+GDINO+SAM2,test14_261229_bright_014,bright,NOTE_007,Done,Done,True
+GDINO+SAM2,test14_261229_bright_014,bright,NOTE_008,Done,Done,True
+GDINO+SAM2,test14_261229_bright_014,bright,NOTE_009,Done,Done,True
+GDINO+SAM2,test14_261229_bright_014,bright,NOTE_010,Done,Done,True
+GDINO+SAM2,test14_261229_bright_014,bright,NOTE_011,Done,Done,True
+GDINO+SAM2,test14_261229_bright_014,bright,NOTE_012,Done,Done,True
+GDINO+SAM2,test14_261229_bright_014,bright,NOTE_013,Done,Done,True
+GDINO+SAM2,test14_261229_bright_014,bright,NOTE_014,Done,Done,True
+GDINO+SAM2,test14_261229_bright_014,bright,NOTE_015,Done,Done,True
+GDINO+SAM2,test14_261229_bright_014,bright,NOTE_016,Done,Done,True
+GDINO+SAM2,test14_261229_bright_014,bright,NOTE_017,Done,Done,True
+GDINO+SAM2,test14_261229_bright_014,bright,NOTE_018,Done,Done,True
+GDINO+SAM2,test14_261229_bright_014,bright,NOTE_019,Done,Done,True
+GDINO+SAM2,test14_261229_bright_014,bright,NOTE_020,Done,Done,True
+Mask R-CNN,test14_261229_bright_014,bright,NOTE_001,Done,Done,True
+Mask R-CNN,test14_261229_bright_014,bright,NOTE_002,Done,Done,True
+Mask R-CNN,test14_261229_bright_014,bright,NOTE_003,Done,Done,True
+Mask R-CNN,test14_261229_bright_014,bright,NOTE_004,Done,Done,True
+Mask R-CNN,test14_261229_bright_014,bright,NOTE_005,Done,Done,True
+Mask R-CNN,test14_261229_bright_014,bright,NOTE_006,Done,Done,True
+Mask R-CNN,test14_261229_bright_014,bright,NOTE_007,Done,Done,True
+Mask R-CNN,test14_261229_bright_014,bright,NOTE_008,Done,Done,True
+Mask R-CNN,test14_261229_bright_014,bright,NOTE_009,Done,Done,True
+Mask R-CNN,test14_261229_bright_014,bright,NOTE_010,Done,Done,True
+Mask R-CNN,test14_261229_bright_014,bright,NOTE_011,Done,Done,True
+Mask R-CNN,test14_261229_bright_014,bright,NOTE_012,Done,Done,True
+Mask R-CNN,test14_261229_bright_014,bright,NOTE_013,Done,Done,True
+Mask R-CNN,test14_261229_bright_014,bright,NOTE_014,Done,Done,True
+Mask R-CNN,test14_261229_bright_014,bright,NOTE_015,Done,Done,True
+Mask R-CNN,test14_261229_bright_014,bright,NOTE_016,Done,Done,True
+Mask R-CNN,test14_261229_bright_014,bright,NOTE_017,Done,Done,True
+Mask R-CNN,test14_261229_bright_014,bright,NOTE_018,Done,Done,True
+Mask R-CNN,test14_261229_bright_014,bright,NOTE_019,Done,Done,True
+Mask R-CNN,test14_261229_bright_014,bright,NOTE_020,Done,Done,True
+YOLO11m-seg,test14_261229_bright_014,bright,NOTE_001,Done,Done,True
+YOLO11m-seg,test14_261229_bright_014,bright,NOTE_002,Done,Done,True
+YOLO11m-seg,test14_261229_bright_014,bright,NOTE_003,Done,Done,True
+YOLO11m-seg,test14_261229_bright_014,bright,NOTE_004,Done,Done,True
+YOLO11m-seg,test14_261229_bright_014,bright,NOTE_005,Done,Done,True
+YOLO11m-seg,test14_261229_bright_014,bright,NOTE_006,Done,Done,True
+YOLO11m-seg,test14_261229_bright_014,bright,NOTE_007,Done,Done,True
+YOLO11m-seg,test14_261229_bright_014,bright,NOTE_008,Done,Done,True
+YOLO11m-seg,test14_261229_bright_014,bright,NOTE_009,Done,Done,True
+YOLO11m-seg,test14_261229_bright_014,bright,NOTE_010,Done,Done,True
+YOLO11m-seg,test14_261229_bright_014,bright,NOTE_011,Done,Done,True
+YOLO11m-seg,test14_261229_bright_014,bright,NOTE_012,Done,Done,True
+YOLO11m-seg,test14_261229_bright_014,bright,NOTE_013,Done,Done,True
+YOLO11m-seg,test14_261229_bright_014,bright,NOTE_014,Done,Done,True
+YOLO11m-seg,test14_261229_bright_014,bright,NOTE_015,Done,Done,True
+YOLO11m-seg,test14_261229_bright_014,bright,NOTE_016,Done,Done,True
+YOLO11m-seg,test14_261229_bright_014,bright,NOTE_017,Done,Done,True
+YOLO11m-seg,test14_261229_bright_014,bright,NOTE_018,Done,Done,True
+YOLO11m-seg,test14_261229_bright_014,bright,NOTE_019,Done,Done,True
+YOLO11m-seg,test14_261229_bright_014,bright,NOTE_020,Done,Done,True
+GT mask,test14_261229_low_light_014,low_light,NOTE_001,Done,Done,True
+GT mask,test14_261229_low_light_014,low_light,NOTE_002,Done,Done,True
+GT mask,test14_261229_low_light_014,low_light,NOTE_003,Done,Done,True
+GT mask,test14_261229_low_light_014,low_light,NOTE_004,Done,Done,True
+GT mask,test14_261229_low_light_014,low_light,NOTE_005,Done,Done,True
+GT mask,test14_261229_low_light_014,low_light,NOTE_006,Done,Done,True
+GT mask,test14_261229_low_light_014,low_light,NOTE_007,Done,Done,True
+GT mask,test14_261229_low_light_014,low_light,NOTE_008,Done,Done,True
+GT mask,test14_261229_low_light_014,low_light,NOTE_009,Done,Done,True
+GT mask,test14_261229_low_light_014,low_light,NOTE_010,Done,Done,True
+GT mask,test14_261229_low_light_014,low_light,NOTE_011,Done,Done,True
+GT mask,test14_261229_low_light_014,low_light,NOTE_012,Done,Done,True
+GT mask,test14_261229_low_light_014,low_light,NOTE_013,Done,Done,True
+GT mask,test14_261229_low_light_014,low_light,NOTE_014,Done,Done,True
+GT mask,test14_261229_low_light_014,low_light,NOTE_015,Done,Done,True
+GT mask,test14_261229_low_light_014,low_light,NOTE_016,Done,Done,True
+GT mask,test14_261229_low_light_014,low_light,NOTE_017,Done,Done,True
+GT mask,test14_261229_low_light_014,low_light,NOTE_018,Done,Done,True
+GT mask,test14_261229_low_light_014,low_light,NOTE_019,Done,Done,True
+GT mask,test14_261229_low_light_014,low_light,NOTE_020,Done,Done,True
+GDINO+SAM2,test14_261229_low_light_014,low_light,NOTE_001,Done,Done,True
+GDINO+SAM2,test14_261229_low_light_014,low_light,NOTE_002,Done,Done,True
+GDINO+SAM2,test14_261229_low_light_014,low_light,NOTE_003,Done,Done,True
+GDINO+SAM2,test14_261229_low_light_014,low_light,NOTE_004,Done,Done,True
+GDINO+SAM2,test14_261229_low_light_014,low_light,NOTE_005,Done,Done,True
+GDINO+SAM2,test14_261229_low_light_014,low_light,NOTE_006,Done,Done,True
+GDINO+SAM2,test14_261229_low_light_014,low_light,NOTE_007,Done,Done,True
+GDINO+SAM2,test14_261229_low_light_014,low_light,NOTE_008,Done,Done,True
+GDINO+SAM2,test14_261229_low_light_014,low_light,NOTE_009,Done,Done,True
+GDINO+SAM2,test14_261229_low_light_014,low_light,NOTE_010,Done,Done,True
+GDINO+SAM2,test14_261229_low_light_014,low_light,NOTE_011,Done,Done,True
+GDINO+SAM2,test14_261229_low_light_014,low_light,NOTE_012,Done,Done,True
+GDINO+SAM2,test14_261229_low_light_014,low_light,NOTE_013,Done,Done,True
+GDINO+SAM2,test14_261229_low_light_014,low_light,NOTE_014,Done,Done,True
+GDINO+SAM2,test14_261229_low_light_014,low_light,NOTE_015,Done,Done,True
+GDINO+SAM2,test14_261229_low_light_014,low_light,NOTE_016,Done,Done,True
+GDINO+SAM2,test14_261229_low_light_014,low_light,NOTE_017,Done,Done,True
+GDINO+SAM2,test14_261229_low_light_014,low_light,NOTE_018,Done,Done,True
+GDINO+SAM2,test14_261229_low_light_014,low_light,NOTE_019,Done,Done,True
+GDINO+SAM2,test14_261229_low_light_014,low_light,NOTE_020,Done,Done,True
+Mask R-CNN,test14_261229_low_light_014,low_light,NOTE_001,Done,Done,True
+Mask R-CNN,test14_261229_low_light_014,low_light,NOTE_002,Done,Done,True
+Mask R-CNN,test14_261229_low_light_014,low_light,NOTE_003,Done,Done,True
+Mask R-CNN,test14_261229_low_light_014,low_light,NOTE_004,Done,Done,True
+Mask R-CNN,test14_261229_low_light_014,low_light,NOTE_005,Done,Done,True
+Mask R-CNN,test14_261229_low_light_014,low_light,NOTE_006,Done,Done,True
+Mask R-CNN,test14_261229_low_light_014,low_light,NOTE_007,Done,Done,True
+Mask R-CNN,test14_261229_low_light_014,low_light,NOTE_008,Done,Done,True
+Mask R-CNN,test14_261229_low_light_014,low_light,NOTE_009,Done,Done,True
+Mask R-CNN,test14_261229_low_light_014,low_light,NOTE_010,Done,Done,True
+Mask R-CNN,test14_261229_low_light_014,low_light,NOTE_011,Done,Done,True
+Mask R-CNN,test14_261229_low_light_014,low_light,NOTE_012,Done,Done,True
+Mask R-CNN,test14_261229_low_light_014,low_light,NOTE_013,Done,Done,True
+Mask R-CNN,test14_261229_low_light_014,low_light,NOTE_014,Done,Done,True
+Mask R-CNN,test14_261229_low_light_014,low_light,NOTE_015,Done,Done,True
+Mask R-CNN,test14_261229_low_light_014,low_light,NOTE_016,Done,Done,True
+Mask R-CNN,test14_261229_low_light_014,low_light,NOTE_017,Done,Done,True
+Mask R-CNN,test14_261229_low_light_014,low_light,NOTE_018,Done,Done,True
+Mask R-CNN,test14_261229_low_light_014,low_light,NOTE_019,Done,Done,True
+Mask R-CNN,test14_261229_low_light_014,low_light,NOTE_020,Done,Done,True
+YOLO11m-seg,test14_261229_low_light_014,low_light,NOTE_001,Done,Done,True
+YOLO11m-seg,test14_261229_low_light_014,low_light,NOTE_002,Done,Done,True
+YOLO11m-seg,test14_261229_low_light_014,low_light,NOTE_003,Done,Done,True
+YOLO11m-seg,test14_261229_low_light_014,low_light,NOTE_004,Done,Done,True
+YOLO11m-seg,test14_261229_low_light_014,low_light,NOTE_005,Done,Done,True
+YOLO11m-seg,test14_261229_low_light_014,low_light,NOTE_006,Done,Done,True
+YOLO11m-seg,test14_261229_low_light_014,low_light,NOTE_007,Done,Done,True
+YOLO11m-seg,test14_261229_low_light_014,low_light,NOTE_008,Done,Done,True
+YOLO11m-seg,test14_261229_low_light_014,low_light,NOTE_009,Done,Done,True
+YOLO11m-seg,test14_261229_low_light_014,low_light,NOTE_010,Done,Done,True
+YOLO11m-seg,test14_261229_low_light_014,low_light,NOTE_011,Done,Done,True
+YOLO11m-seg,test14_261229_low_light_014,low_light,NOTE_012,Done,Done,True
+YOLO11m-seg,test14_261229_low_light_014,low_light,NOTE_013,Done,Done,True
+YOLO11m-seg,test14_261229_low_light_014,low_light,NOTE_014,Done,Done,True
+YOLO11m-seg,test14_261229_low_light_014,low_light,NOTE_015,Done,Done,True
+YOLO11m-seg,test14_261229_low_light_014,low_light,NOTE_016,Done,Done,True
+YOLO11m-seg,test14_261229_low_light_014,low_light,NOTE_017,Done,Done,True
+YOLO11m-seg,test14_261229_low_light_014,low_light,NOTE_018,Done,Done,True
+YOLO11m-seg,test14_261229_low_light_014,low_light,NOTE_019,Done,Done,True
+YOLO11m-seg,test14_261229_low_light_014,low_light,NOTE_020,Done,Done,True
+GT mask,test14_261229_normal_014,normal,NOTE_001,Done,Done,True
+GT mask,test14_261229_normal_014,normal,NOTE_002,Done,Done,True
+GT mask,test14_261229_normal_014,normal,NOTE_003,Done,Done,True
+GT mask,test14_261229_normal_014,normal,NOTE_004,Done,Done,True
+GT mask,test14_261229_normal_014,normal,NOTE_005,Done,Done,True
+GT mask,test14_261229_normal_014,normal,NOTE_006,Done,Done,True
+GT mask,test14_261229_normal_014,normal,NOTE_007,Done,Done,True
+GT mask,test14_261229_normal_014,normal,NOTE_008,Done,Done,True
+GT mask,test14_261229_normal_014,normal,NOTE_009,Done,Done,True
+GT mask,test14_261229_normal_014,normal,NOTE_010,Done,Done,True
+GT mask,test14_261229_normal_014,normal,NOTE_011,Done,Done,True
+GT mask,test14_261229_normal_014,normal,NOTE_012,Done,Done,True
+GT mask,test14_261229_normal_014,normal,NOTE_013,Done,Done,True
+GT mask,test14_261229_normal_014,normal,NOTE_014,Done,Done,True
+GT mask,test14_261229_normal_014,normal,NOTE_015,Done,Done,True
+GT mask,test14_261229_normal_014,normal,NOTE_016,Done,Done,True
+GT mask,test14_261229_normal_014,normal,NOTE_017,Done,Done,True
+GT mask,test14_261229_normal_014,normal,NOTE_018,Done,Done,True
+GT mask,test14_261229_normal_014,normal,NOTE_019,Done,Done,True
+GT mask,test14_261229_normal_014,normal,NOTE_020,Done,Done,True
+GDINO+SAM2,test14_261229_normal_014,normal,NOTE_001,Done,Done,True
+GDINO+SAM2,test14_261229_normal_014,normal,NOTE_002,Done,Done,True
+GDINO+SAM2,test14_261229_normal_014,normal,NOTE_003,Done,Done,True
+GDINO+SAM2,test14_261229_normal_014,normal,NOTE_004,Done,Done,True
+GDINO+SAM2,test14_261229_normal_014,normal,NOTE_005,Done,Done,True
+GDINO+SAM2,test14_261229_normal_014,normal,NOTE_006,Done,Done,True
+GDINO+SAM2,test14_261229_normal_014,normal,NOTE_007,Done,Done,True
+GDINO+SAM2,test14_261229_normal_014,normal,NOTE_008,Done,Done,True
+GDINO+SAM2,test14_261229_normal_014,normal,NOTE_009,Done,Done,True
+GDINO+SAM2,test14_261229_normal_014,normal,NOTE_010,Done,Done,True
+GDINO+SAM2,test14_261229_normal_014,normal,NOTE_011,Done,Done,True
+GDINO+SAM2,test14_261229_normal_014,normal,NOTE_012,Done,Done,True
+GDINO+SAM2,test14_261229_normal_014,normal,NOTE_013,Done,Done,True
+GDINO+SAM2,test14_261229_normal_014,normal,NOTE_014,Done,Done,True
+GDINO+SAM2,test14_261229_normal_014,normal,NOTE_015,Done,Done,True
+GDINO+SAM2,test14_261229_normal_014,normal,NOTE_016,Done,Done,True
+GDINO+SAM2,test14_261229_normal_014,normal,NOTE_017,Done,Done,True
+GDINO+SAM2,test14_261229_normal_014,normal,NOTE_018,Done,Done,True
+GDINO+SAM2,test14_261229_normal_014,normal,NOTE_019,Done,Done,True
+GDINO+SAM2,test14_261229_normal_014,normal,NOTE_020,Done,Done,True
+Mask R-CNN,test14_261229_normal_014,normal,NOTE_001,Done,Done,True
+Mask R-CNN,test14_261229_normal_014,normal,NOTE_002,Done,Done,True
+Mask R-CNN,test14_261229_normal_014,normal,NOTE_003,Done,Done,True
+Mask R-CNN,test14_261229_normal_014,normal,NOTE_004,Done,Done,True
+Mask R-CNN,test14_261229_normal_014,normal,NOTE_005,Done,Done,True
+Mask R-CNN,test14_261229_normal_014,normal,NOTE_006,Done,Done,True
+Mask R-CNN,test14_261229_normal_014,normal,NOTE_007,Done,Done,True
+Mask R-CNN,test14_261229_normal_014,normal,NOTE_008,Done,Done,True
+Mask R-CNN,test14_261229_normal_014,normal,NOTE_009,Done,Done,True
+Mask R-CNN,test14_261229_normal_014,normal,NOTE_010,Done,Done,True
+Mask R-CNN,test14_261229_normal_014,normal,NOTE_011,Done,Done,True
+Mask R-CNN,test14_261229_normal_014,normal,NOTE_012,Done,Done,True
+Mask R-CNN,test14_261229_normal_014,normal,NOTE_013,Done,Done,True
+Mask R-CNN,test14_261229_normal_014,normal,NOTE_014,Done,Done,True
+Mask R-CNN,test14_261229_normal_014,normal,NOTE_015,Done,Done,True
+Mask R-CNN,test14_261229_normal_014,normal,NOTE_016,Done,Done,True
+Mask R-CNN,test14_261229_normal_014,normal,NOTE_017,Done,Done,True
+Mask R-CNN,test14_261229_normal_014,normal,NOTE_018,Done,Done,True
+Mask R-CNN,test14_261229_normal_014,normal,NOTE_019,Done,Done,True
+Mask R-CNN,test14_261229_normal_014,normal,NOTE_020,Done,Done,True
+YOLO11m-seg,test14_261229_normal_014,normal,NOTE_001,Done,Done,True
+YOLO11m-seg,test14_261229_normal_014,normal,NOTE_002,Done,Done,True
+YOLO11m-seg,test14_261229_normal_014,normal,NOTE_003,Done,Done,True
+YOLO11m-seg,test14_261229_normal_014,normal,NOTE_004,Done,Done,True
+YOLO11m-seg,test14_261229_normal_014,normal,NOTE_005,Done,Done,True
+YOLO11m-seg,test14_261229_normal_014,normal,NOTE_006,Done,Done,True
+YOLO11m-seg,test14_261229_normal_014,normal,NOTE_007,Done,Done,True
+YOLO11m-seg,test14_261229_normal_014,normal,NOTE_008,Done,Done,True
+YOLO11m-seg,test14_261229_normal_014,normal,NOTE_009,Done,Done,True
+YOLO11m-seg,test14_261229_normal_014,normal,NOTE_010,Done,Done,True
+YOLO11m-seg,test14_261229_normal_014,normal,NOTE_011,Done,Done,True
+YOLO11m-seg,test14_261229_normal_014,normal,NOTE_012,Done,Done,True
+YOLO11m-seg,test14_261229_normal_014,normal,NOTE_013,Done,Done,True
+YOLO11m-seg,test14_261229_normal_014,normal,NOTE_014,Done,Done,True
+YOLO11m-seg,test14_261229_normal_014,normal,NOTE_015,Done,Done,True
+YOLO11m-seg,test14_261229_normal_014,normal,NOTE_016,Done,Done,True
+YOLO11m-seg,test14_261229_normal_014,normal,NOTE_017,Done,Done,True
+YOLO11m-seg,test14_261229_normal_014,normal,NOTE_018,Done,Done,True
+YOLO11m-seg,test14_261229_normal_014,normal,NOTE_019,Done,Done,True
+YOLO11m-seg,test14_261229_normal_014,normal,NOTE_020,Done,Done,True
+GT mask,test1_261216_bright_001,bright,NOTE_001,Backlog,Backlog,True
+GT mask,test1_261216_bright_001,bright,NOTE_002,Backlog,Backlog,True
+GT mask,test1_261216_bright_001,bright,NOTE_003,Backlog,Backlog,True
+GT mask,test1_261216_bright_001,bright,NOTE_004,Backlog,Backlog,True
+GT mask,test1_261216_bright_001,bright,NOTE_005,Backlog,Backlog,True
+GT mask,test1_261216_bright_001,bright,NOTE_006,Backlog,Backlog,True
+GT mask,test1_261216_bright_001,bright,NOTE_007,Todo,Todo,True
+GT mask,test1_261216_bright_001,bright,NOTE_008,Todo,Todo,True
+GT mask,test1_261216_bright_001,bright,NOTE_009,Todo,Todo,True
+GT mask,test1_261216_bright_001,bright,NOTE_010,Todo,Todo,True
+GT mask,test1_261216_bright_001,bright,NOTE_011,Todo,Todo,True
+GT mask,test1_261216_bright_001,bright,NOTE_012,Todo,Todo,True
+GT mask,test1_261216_bright_001,bright,NOTE_013,Todo,Todo,True
+GT mask,test1_261216_bright_001,bright,NOTE_014,Todo,Todo,True
+GT mask,test1_261216_bright_001,bright,NOTE_015,Todo,Todo,True
+GT mask,test1_261216_bright_001,bright,NOTE_016,Todo,Todo,True
+GT mask,test1_261216_bright_001,bright,NOTE_017,Todo,Todo,True
+GT mask,test1_261216_bright_001,bright,NOTE_018,Doing,Doing,True
+GT mask,test1_261216_bright_001,bright,NOTE_019,Doing,Doing,True
+GT mask,test1_261216_bright_001,bright,NOTE_020,Doing,Doing,True
+GDINO+SAM2,test1_261216_bright_001,bright,NOTE_001,Backlog,Backlog,True
+GDINO+SAM2,test1_261216_bright_001,bright,NOTE_002,Backlog,Backlog,True
+GDINO+SAM2,test1_261216_bright_001,bright,NOTE_003,Backlog,Backlog,True
+GDINO+SAM2,test1_261216_bright_001,bright,NOTE_004,Backlog,Backlog,True
+GDINO+SAM2,test1_261216_bright_001,bright,NOTE_005,Backlog,Backlog,True
+GDINO+SAM2,test1_261216_bright_001,bright,NOTE_006,Backlog,Backlog,True
+GDINO+SAM2,test1_261216_bright_001,bright,NOTE_007,Todo,Todo,True
+GDINO+SAM2,test1_261216_bright_001,bright,NOTE_008,Todo,Todo,True
+GDINO+SAM2,test1_261216_bright_001,bright,NOTE_009,Todo,Todo,True
+GDINO+SAM2,test1_261216_bright_001,bright,NOTE_010,Todo,Todo,True
+GDINO+SAM2,test1_261216_bright_001,bright,NOTE_011,Todo,Todo,True
+GDINO+SAM2,test1_261216_bright_001,bright,NOTE_012,Todo,Todo,True
+GDINO+SAM2,test1_261216_bright_001,bright,NOTE_013,Todo,Todo,True
+GDINO+SAM2,test1_261216_bright_001,bright,NOTE_014,Todo,Todo,True
+GDINO+SAM2,test1_261216_bright_001,bright,NOTE_015,Todo,Todo,True
+GDINO+SAM2,test1_261216_bright_001,bright,NOTE_016,Todo,Todo,True
+GDINO+SAM2,test1_261216_bright_001,bright,NOTE_017,Todo,Todo,True
+GDINO+SAM2,test1_261216_bright_001,bright,NOTE_018,Doing,Doing,True
+GDINO+SAM2,test1_261216_bright_001,bright,NOTE_019,Doing,Doing,True
+GDINO+SAM2,test1_261216_bright_001,bright,NOTE_020,Doing,Doing,True
+Mask R-CNN,test1_261216_bright_001,bright,NOTE_001,Backlog,Backlog,True
+Mask R-CNN,test1_261216_bright_001,bright,NOTE_002,Backlog,Backlog,True
+Mask R-CNN,test1_261216_bright_001,bright,NOTE_003,Backlog,Backlog,True
+Mask R-CNN,test1_261216_bright_001,bright,NOTE_004,Backlog,Backlog,True
+Mask R-CNN,test1_261216_bright_001,bright,NOTE_005,Backlog,Backlog,True
+Mask R-CNN,test1_261216_bright_001,bright,NOTE_006,Backlog,Backlog,True
+Mask R-CNN,test1_261216_bright_001,bright,NOTE_007,Todo,Todo,True
+Mask R-CNN,test1_261216_bright_001,bright,NOTE_008,Todo,Todo,True
+Mask R-CNN,test1_261216_bright_001,bright,NOTE_009,Todo,Todo,True
+Mask R-CNN,test1_261216_bright_001,bright,NOTE_010,Todo,Todo,True
+Mask R-CNN,test1_261216_bright_001,bright,NOTE_011,Todo,Todo,True
+Mask R-CNN,test1_261216_bright_001,bright,NOTE_012,Todo,Todo,True
+Mask R-CNN,test1_261216_bright_001,bright,NOTE_013,Todo,Todo,True
+Mask R-CNN,test1_261216_bright_001,bright,NOTE_014,Todo,Todo,True
+Mask R-CNN,test1_261216_bright_001,bright,NOTE_015,Todo,Todo,True
+Mask R-CNN,test1_261216_bright_001,bright,NOTE_016,Todo,Todo,True
+Mask R-CNN,test1_261216_bright_001,bright,NOTE_017,Todo,Todo,True
+Mask R-CNN,test1_261216_bright_001,bright,NOTE_018,Doing,Doing,True
+Mask R-CNN,test1_261216_bright_001,bright,NOTE_019,Doing,Doing,True
+Mask R-CNN,test1_261216_bright_001,bright,NOTE_020,Doing,Doing,True
+YOLO11m-seg,test1_261216_bright_001,bright,NOTE_001,Backlog,Backlog,True
+YOLO11m-seg,test1_261216_bright_001,bright,NOTE_002,Backlog,Backlog,True
+YOLO11m-seg,test1_261216_bright_001,bright,NOTE_003,Backlog,Backlog,True
+YOLO11m-seg,test1_261216_bright_001,bright,NOTE_004,Backlog,Backlog,True
+YOLO11m-seg,test1_261216_bright_001,bright,NOTE_005,Backlog,Backlog,True
+YOLO11m-seg,test1_261216_bright_001,bright,NOTE_006,Backlog,Backlog,True
+YOLO11m-seg,test1_261216_bright_001,bright,NOTE_007,Todo,Todo,True
+YOLO11m-seg,test1_261216_bright_001,bright,NOTE_008,Todo,Todo,True
+YOLO11m-seg,test1_261216_bright_001,bright,NOTE_009,Todo,Todo,True
+YOLO11m-seg,test1_261216_bright_001,bright,NOTE_010,Todo,Todo,True
+YOLO11m-seg,test1_261216_bright_001,bright,NOTE_011,Todo,Todo,True
+YOLO11m-seg,test1_261216_bright_001,bright,NOTE_012,Todo,Todo,True
+YOLO11m-seg,test1_261216_bright_001,bright,NOTE_013,Todo,Todo,True
+YOLO11m-seg,test1_261216_bright_001,bright,NOTE_014,Todo,Todo,True
+YOLO11m-seg,test1_261216_bright_001,bright,NOTE_015,Todo,Todo,True
+YOLO11m-seg,test1_261216_bright_001,bright,NOTE_016,Todo,Todo,True
+YOLO11m-seg,test1_261216_bright_001,bright,NOTE_017,Todo,Todo,True
+YOLO11m-seg,test1_261216_bright_001,bright,NOTE_018,Doing,Doing,True
+YOLO11m-seg,test1_261216_bright_001,bright,NOTE_019,Doing,Doing,True
+YOLO11m-seg,test1_261216_bright_001,bright,NOTE_020,Doing,Doing,True
+GT mask,test2_261217_bright_002,bright,NOTE_001,Backlog,Backlog,True
+GT mask,test2_261217_bright_002,bright,NOTE_002,Backlog,Backlog,True
+GT mask,test2_261217_bright_002,bright,NOTE_003,Backlog,Backlog,True
+GT mask,test2_261217_bright_002,bright,NOTE_004,Backlog,Backlog,True
+GT mask,test2_261217_bright_002,bright,NOTE_005,Backlog,Backlog,True
+GT mask,test2_261217_bright_002,bright,NOTE_006,Backlog,Backlog,True
+GT mask,test2_261217_bright_002,bright,NOTE_007,Backlog,Backlog,True
+GT mask,test2_261217_bright_002,bright,NOTE_008,Backlog,Backlog,True
+GT mask,test2_261217_bright_002,bright,NOTE_009,Backlog,Backlog,True
+GT mask,test2_261217_bright_002,bright,NOTE_010,Backlog,Backlog,True
+GT mask,test2_261217_bright_002,bright,NOTE_011,Backlog,Backlog,True
+GT mask,test2_261217_bright_002,bright,NOTE_012,Backlog,Backlog,True
+GT mask,test2_261217_bright_002,bright,NOTE_013,Backlog,Backlog,True
+GT mask,test2_261217_bright_002,bright,NOTE_014,Backlog,Backlog,True
+GT mask,test2_261217_bright_002,bright,NOTE_015,Todo,Todo,True
+GT mask,test2_261217_bright_002,bright,NOTE_016,Todo,Todo,True
+GT mask,test2_261217_bright_002,bright,NOTE_017,Doing,Doing,True
+GT mask,test2_261217_bright_002,bright,NOTE_018,Doing,Doing,True
+GT mask,test2_261217_bright_002,bright,NOTE_019,Review,Review,True
+GT mask,test2_261217_bright_002,bright,NOTE_020,Review,Review,True
+GDINO+SAM2,test2_261217_bright_002,bright,NOTE_001,Backlog,Backlog,True
+GDINO+SAM2,test2_261217_bright_002,bright,NOTE_002,Backlog,Backlog,True
+GDINO+SAM2,test2_261217_bright_002,bright,NOTE_003,Backlog,Backlog,True
+GDINO+SAM2,test2_261217_bright_002,bright,NOTE_004,Backlog,Backlog,True
+GDINO+SAM2,test2_261217_bright_002,bright,NOTE_005,Backlog,Backlog,True
+GDINO+SAM2,test2_261217_bright_002,bright,NOTE_006,Backlog,Backlog,True
+GDINO+SAM2,test2_261217_bright_002,bright,NOTE_007,Backlog,Backlog,True
+GDINO+SAM2,test2_261217_bright_002,bright,NOTE_008,Backlog,Backlog,True
+GDINO+SAM2,test2_261217_bright_002,bright,NOTE_009,Backlog,Backlog,True
+GDINO+SAM2,test2_261217_bright_002,bright,NOTE_010,Backlog,Backlog,True
+GDINO+SAM2,test2_261217_bright_002,bright,NOTE_011,Backlog,Backlog,True
+GDINO+SAM2,test2_261217_bright_002,bright,NOTE_012,Backlog,Backlog,True
+GDINO+SAM2,test2_261217_bright_002,bright,NOTE_013,Backlog,Backlog,True
+GDINO+SAM2,test2_261217_bright_002,bright,NOTE_014,Backlog,Backlog,True
+GDINO+SAM2,test2_261217_bright_002,bright,NOTE_015,Todo,Todo,True
+GDINO+SAM2,test2_261217_bright_002,bright,NOTE_016,Todo,Todo,True
+GDINO+SAM2,test2_261217_bright_002,bright,NOTE_017,Doing,Doing,True
+GDINO+SAM2,test2_261217_bright_002,bright,NOTE_018,Doing,Doing,True
+GDINO+SAM2,test2_261217_bright_002,bright,NOTE_019,Review,Review,True
+GDINO+SAM2,test2_261217_bright_002,bright,NOTE_020,Review,Review,True
+Mask R-CNN,test2_261217_bright_002,bright,NOTE_001,Backlog,Backlog,True
+Mask R-CNN,test2_261217_bright_002,bright,NOTE_002,Backlog,Backlog,True
+Mask R-CNN,test2_261217_bright_002,bright,NOTE_003,Backlog,Backlog,True
+Mask R-CNN,test2_261217_bright_002,bright,NOTE_004,Backlog,Backlog,True
+Mask R-CNN,test2_261217_bright_002,bright,NOTE_005,Backlog,Backlog,True
+Mask R-CNN,test2_261217_bright_002,bright,NOTE_006,Backlog,Backlog,True
+Mask R-CNN,test2_261217_bright_002,bright,NOTE_007,Backlog,Backlog,True
+Mask R-CNN,test2_261217_bright_002,bright,NOTE_008,Backlog,Backlog,True
+Mask R-CNN,test2_261217_bright_002,bright,NOTE_009,Backlog,Backlog,True
+Mask R-CNN,test2_261217_bright_002,bright,NOTE_010,Backlog,Backlog,True
+Mask R-CNN,test2_261217_bright_002,bright,NOTE_011,Backlog,Backlog,True
+Mask R-CNN,test2_261217_bright_002,bright,NOTE_012,Backlog,Backlog,True
+Mask R-CNN,test2_261217_bright_002,bright,NOTE_013,Backlog,Backlog,True
+Mask R-CNN,test2_261217_bright_002,bright,NOTE_014,Backlog,Backlog,True
+Mask R-CNN,test2_261217_bright_002,bright,NOTE_015,Todo,Todo,True
+Mask R-CNN,test2_261217_bright_002,bright,NOTE_016,Todo,Todo,True
+Mask R-CNN,test2_261217_bright_002,bright,NOTE_017,Doing,Doing,True
+Mask R-CNN,test2_261217_bright_002,bright,NOTE_018,Doing,Doing,True
+Mask R-CNN,test2_261217_bright_002,bright,NOTE_019,Review,Review,True
+Mask R-CNN,test2_261217_bright_002,bright,NOTE_020,Review,Review,True
+YOLO11m-seg,test2_261217_bright_002,bright,NOTE_001,Backlog,Backlog,True
+YOLO11m-seg,test2_261217_bright_002,bright,NOTE_002,Backlog,Backlog,True
+YOLO11m-seg,test2_261217_bright_002,bright,NOTE_003,Backlog,Backlog,True
+YOLO11m-seg,test2_261217_bright_002,bright,NOTE_004,Backlog,Backlog,True
+YOLO11m-seg,test2_261217_bright_002,bright,NOTE_005,Backlog,Backlog,True
+YOLO11m-seg,test2_261217_bright_002,bright,NOTE_006,Backlog,Backlog,True
+YOLO11m-seg,test2_261217_bright_002,bright,NOTE_007,Backlog,Backlog,True
+YOLO11m-seg,test2_261217_bright_002,bright,NOTE_008,Backlog,Backlog,True
+YOLO11m-seg,test2_261217_bright_002,bright,NOTE_009,Backlog,Backlog,True
+YOLO11m-seg,test2_261217_bright_002,bright,NOTE_010,Backlog,Backlog,True
+YOLO11m-seg,test2_261217_bright_002,bright,NOTE_011,Backlog,Backlog,True
+YOLO11m-seg,test2_261217_bright_002,bright,NOTE_012,Backlog,Backlog,True
+YOLO11m-seg,test2_261217_bright_002,bright,NOTE_013,Backlog,Backlog,True
+YOLO11m-seg,test2_261217_bright_002,bright,NOTE_014,Backlog,Backlog,True
+YOLO11m-seg,test2_261217_bright_002,bright,NOTE_015,Todo,Todo,True
+YOLO11m-seg,test2_261217_bright_002,bright,NOTE_016,Todo,Todo,True
+YOLO11m-seg,test2_261217_bright_002,bright,NOTE_017,Doing,Doing,True
+YOLO11m-seg,test2_261217_bright_002,bright,NOTE_018,Doing,Doing,True
+YOLO11m-seg,test2_261217_bright_002,bright,NOTE_019,Review,Review,True
+YOLO11m-seg,test2_261217_bright_002,bright,NOTE_020,Review,Review,True
+GT mask,test2_261217_low_light_002,low_light,NOTE_001,Backlog,Backlog,True
+GT mask,test2_261217_low_light_002,low_light,NOTE_002,Backlog,Backlog,True
+GT mask,test2_261217_low_light_002,low_light,NOTE_003,Backlog,Backlog,True
+GT mask,test2_261217_low_light_002,low_light,NOTE_004,Backlog,Backlog,True
+GT mask,test2_261217_low_light_002,low_light,NOTE_005,Backlog,Backlog,True
+GT mask,test2_261217_low_light_002,low_light,NOTE_006,Backlog,Backlog,True
+GT mask,test2_261217_low_light_002,low_light,NOTE_007,Backlog,Backlog,True
+GT mask,test2_261217_low_light_002,low_light,NOTE_008,Backlog,Backlog,True
+GT mask,test2_261217_low_light_002,low_light,NOTE_009,Backlog,Backlog,True
+GT mask,test2_261217_low_light_002,low_light,NOTE_010,Backlog,Backlog,True
+GT mask,test2_261217_low_light_002,low_light,NOTE_011,Backlog,Backlog,True
+GT mask,test2_261217_low_light_002,low_light,NOTE_012,Backlog,Backlog,True
+GT mask,test2_261217_low_light_002,low_light,NOTE_013,Backlog,Backlog,True
+GT mask,test2_261217_low_light_002,low_light,NOTE_014,Backlog,Backlog,True
+GT mask,test2_261217_low_light_002,low_light,NOTE_015,Todo,Todo,True
+GT mask,test2_261217_low_light_002,low_light,NOTE_016,Todo,Todo,True
+GT mask,test2_261217_low_light_002,low_light,NOTE_017,Doing,Doing,True
+GT mask,test2_261217_low_light_002,low_light,NOTE_018,Doing,Doing,True
+GT mask,test2_261217_low_light_002,low_light,NOTE_019,Review,Review,True
+GT mask,test2_261217_low_light_002,low_light,NOTE_020,Review,Review,True
+GDINO+SAM2,test2_261217_low_light_002,low_light,NOTE_001,Backlog,Backlog,True
+GDINO+SAM2,test2_261217_low_light_002,low_light,NOTE_002,Backlog,Backlog,True
+GDINO+SAM2,test2_261217_low_light_002,low_light,NOTE_003,Backlog,Backlog,True
+GDINO+SAM2,test2_261217_low_light_002,low_light,NOTE_004,Backlog,Backlog,True
+GDINO+SAM2,test2_261217_low_light_002,low_light,NOTE_005,Backlog,Backlog,True
+GDINO+SAM2,test2_261217_low_light_002,low_light,NOTE_006,Backlog,Backlog,True
+GDINO+SAM2,test2_261217_low_light_002,low_light,NOTE_007,Backlog,Backlog,True
+GDINO+SAM2,test2_261217_low_light_002,low_light,NOTE_008,Backlog,Backlog,True
+GDINO+SAM2,test2_261217_low_light_002,low_light,NOTE_009,Backlog,Backlog,True
+GDINO+SAM2,test2_261217_low_light_002,low_light,NOTE_010,Backlog,Backlog,True
+GDINO+SAM2,test2_261217_low_light_002,low_light,NOTE_011,Backlog,Backlog,True
+GDINO+SAM2,test2_261217_low_light_002,low_light,NOTE_012,Backlog,Backlog,True
+GDINO+SAM2,test2_261217_low_light_002,low_light,NOTE_013,Backlog,Backlog,True
+GDINO+SAM2,test2_261217_low_light_002,low_light,NOTE_014,Backlog,Backlog,True
+GDINO+SAM2,test2_261217_low_light_002,low_light,NOTE_015,Todo,Todo,True
+GDINO+SAM2,test2_261217_low_light_002,low_light,NOTE_016,Todo,Todo,True
+GDINO+SAM2,test2_261217_low_light_002,low_light,NOTE_017,Doing,Doing,True
+GDINO+SAM2,test2_261217_low_light_002,low_light,NOTE_018,Doing,Doing,True
+GDINO+SAM2,test2_261217_low_light_002,low_light,NOTE_019,Review,Review,True
+GDINO+SAM2,test2_261217_low_light_002,low_light,NOTE_020,Review,Review,True
+Mask R-CNN,test2_261217_low_light_002,low_light,NOTE_001,Backlog,Backlog,True
+Mask R-CNN,test2_261217_low_light_002,low_light,NOTE_002,Backlog,Backlog,True
+Mask R-CNN,test2_261217_low_light_002,low_light,NOTE_003,Backlog,Backlog,True
+Mask R-CNN,test2_261217_low_light_002,low_light,NOTE_004,Backlog,Backlog,True
+Mask R-CNN,test2_261217_low_light_002,low_light,NOTE_005,Backlog,Backlog,True
+Mask R-CNN,test2_261217_low_light_002,low_light,NOTE_006,Backlog,Backlog,True
+Mask R-CNN,test2_261217_low_light_002,low_light,NOTE_007,Backlog,Backlog,True
+Mask R-CNN,test2_261217_low_light_002,low_light,NOTE_008,Backlog,Backlog,True
+Mask R-CNN,test2_261217_low_light_002,low_light,NOTE_009,Backlog,Backlog,True
+Mask R-CNN,test2_261217_low_light_002,low_light,NOTE_010,Backlog,Backlog,True
+Mask R-CNN,test2_261217_low_light_002,low_light,NOTE_011,Backlog,Backlog,True
+Mask R-CNN,test2_261217_low_light_002,low_light,NOTE_012,Backlog,Backlog,True
+Mask R-CNN,test2_261217_low_light_002,low_light,NOTE_013,Backlog,Backlog,True
+Mask R-CNN,test2_261217_low_light_002,low_light,NOTE_014,Backlog,Backlog,True
+Mask R-CNN,test2_261217_low_light_002,low_light,NOTE_015,Todo,Todo,True
+Mask R-CNN,test2_261217_low_light_002,low_light,NOTE_016,Todo,Todo,True
+Mask R-CNN,test2_261217_low_light_002,low_light,NOTE_017,Doing,Doing,True
+Mask R-CNN,test2_261217_low_light_002,low_light,NOTE_018,Doing,Doing,True
+Mask R-CNN,test2_261217_low_light_002,low_light,NOTE_019,Review,Review,True
+Mask R-CNN,test2_261217_low_light_002,low_light,NOTE_020,Review,Review,True
+YOLO11m-seg,test2_261217_low_light_002,low_light,NOTE_001,Backlog,Backlog,True
+YOLO11m-seg,test2_261217_low_light_002,low_light,NOTE_002,Backlog,Backlog,True
+YOLO11m-seg,test2_261217_low_light_002,low_light,NOTE_003,Backlog,Backlog,True
+YOLO11m-seg,test2_261217_low_light_002,low_light,NOTE_004,Backlog,Backlog,True
+YOLO11m-seg,test2_261217_low_light_002,low_light,NOTE_005,Backlog,Backlog,True
+YOLO11m-seg,test2_261217_low_light_002,low_light,NOTE_006,Backlog,Backlog,True
+YOLO11m-seg,test2_261217_low_light_002,low_light,NOTE_007,Backlog,Backlog,True
+YOLO11m-seg,test2_261217_low_light_002,low_light,NOTE_008,Backlog,Backlog,True
+YOLO11m-seg,test2_261217_low_light_002,low_light,NOTE_009,Backlog,Backlog,True
+YOLO11m-seg,test2_261217_low_light_002,low_light,NOTE_010,Backlog,Backlog,True
+YOLO11m-seg,test2_261217_low_light_002,low_light,NOTE_011,Backlog,Backlog,True
+YOLO11m-seg,test2_261217_low_light_002,low_light,NOTE_012,Backlog,Backlog,True
+YOLO11m-seg,test2_261217_low_light_002,low_light,NOTE_013,Backlog,Backlog,True
+YOLO11m-seg,test2_261217_low_light_002,low_light,NOTE_014,Backlog,Backlog,True
+YOLO11m-seg,test2_261217_low_light_002,low_light,NOTE_015,Todo,Todo,True
+YOLO11m-seg,test2_261217_low_light_002,low_light,NOTE_016,Todo,Todo,True
+YOLO11m-seg,test2_261217_low_light_002,low_light,NOTE_017,Doing,Doing,True
+YOLO11m-seg,test2_261217_low_light_002,low_light,NOTE_018,Doing,Doing,True
+YOLO11m-seg,test2_261217_low_light_002,low_light,NOTE_019,Review,Review,True
+YOLO11m-seg,test2_261217_low_light_002,low_light,NOTE_020,Review,Review,True
+GT mask,test3_261218_bright_003,bright,NOTE_001,Backlog,Backlog,True
+GT mask,test3_261218_bright_003,bright,NOTE_002,Backlog,Backlog,True
+GT mask,test3_261218_bright_003,bright,NOTE_003,Backlog,Backlog,True
+GT mask,test3_261218_bright_003,bright,NOTE_004,Backlog,Backlog,True
+GT mask,test3_261218_bright_003,bright,NOTE_005,Backlog,Backlog,True
+GT mask,test3_261218_bright_003,bright,NOTE_006,Backlog,Backlog,True
+GT mask,test3_261218_bright_003,bright,NOTE_007,Backlog,Backlog,True
+GT mask,test3_261218_bright_003,bright,NOTE_008,Backlog,Backlog,True
+GT mask,test3_261218_bright_003,bright,NOTE_009,Backlog,Backlog,True
+GT mask,test3_261218_bright_003,bright,NOTE_010,Backlog,Backlog,True
+GT mask,test3_261218_bright_003,bright,NOTE_011,Backlog,Backlog,True
+GT mask,test3_261218_bright_003,bright,NOTE_012,Backlog,Backlog,True
+GT mask,test3_261218_bright_003,bright,NOTE_013,Todo,Todo,True
+GT mask,test3_261218_bright_003,bright,NOTE_014,Todo,Todo,True
+GT mask,test3_261218_bright_003,bright,NOTE_015,Doing,Doing,True
+GT mask,test3_261218_bright_003,bright,NOTE_016,Doing,Doing,True
+GT mask,test3_261218_bright_003,bright,NOTE_017,Review,Review,True
+GT mask,test3_261218_bright_003,bright,NOTE_018,Review,Review,True
+GT mask,test3_261218_bright_003,bright,NOTE_019,Done,Done,True
+GT mask,test3_261218_bright_003,bright,NOTE_020,Done,Done,True
+GDINO+SAM2,test3_261218_bright_003,bright,NOTE_001,Backlog,Backlog,True
+GDINO+SAM2,test3_261218_bright_003,bright,NOTE_002,Backlog,Backlog,True
+GDINO+SAM2,test3_261218_bright_003,bright,NOTE_003,Backlog,Backlog,True
+GDINO+SAM2,test3_261218_bright_003,bright,NOTE_004,Backlog,Backlog,True
+GDINO+SAM2,test3_261218_bright_003,bright,NOTE_005,Backlog,Backlog,True
+GDINO+SAM2,test3_261218_bright_003,bright,NOTE_006,Backlog,Backlog,True
+GDINO+SAM2,test3_261218_bright_003,bright,NOTE_007,Backlog,Backlog,True
+GDINO+SAM2,test3_261218_bright_003,bright,NOTE_008,Backlog,Backlog,True
+GDINO+SAM2,test3_261218_bright_003,bright,NOTE_009,Backlog,Backlog,True
+GDINO+SAM2,test3_261218_bright_003,bright,NOTE_010,Backlog,Backlog,True
+GDINO+SAM2,test3_261218_bright_003,bright,NOTE_011,Backlog,Backlog,True
+GDINO+SAM2,test3_261218_bright_003,bright,NOTE_012,Backlog,Backlog,True
+GDINO+SAM2,test3_261218_bright_003,bright,NOTE_013,Todo,Todo,True
+GDINO+SAM2,test3_261218_bright_003,bright,NOTE_014,Todo,Todo,True
+GDINO+SAM2,test3_261218_bright_003,bright,NOTE_015,Doing,Doing,True
+GDINO+SAM2,test3_261218_bright_003,bright,NOTE_016,Doing,Doing,True
+GDINO+SAM2,test3_261218_bright_003,bright,NOTE_017,Review,Review,True
+GDINO+SAM2,test3_261218_bright_003,bright,NOTE_018,Review,Review,True
+GDINO+SAM2,test3_261218_bright_003,bright,NOTE_019,Done,Done,True
+GDINO+SAM2,test3_261218_bright_003,bright,NOTE_020,Done,Done,True
+Mask R-CNN,test3_261218_bright_003,bright,NOTE_001,Backlog,Backlog,True
+Mask R-CNN,test3_261218_bright_003,bright,NOTE_002,Backlog,Backlog,True
+Mask R-CNN,test3_261218_bright_003,bright,NOTE_003,Backlog,Backlog,True
+Mask R-CNN,test3_261218_bright_003,bright,NOTE_004,Backlog,Backlog,True
+Mask R-CNN,test3_261218_bright_003,bright,NOTE_005,Backlog,Backlog,True
+Mask R-CNN,test3_261218_bright_003,bright,NOTE_006,Backlog,Backlog,True
+Mask R-CNN,test3_261218_bright_003,bright,NOTE_007,Backlog,Backlog,True
+Mask R-CNN,test3_261218_bright_003,bright,NOTE_008,Backlog,Backlog,True
+Mask R-CNN,test3_261218_bright_003,bright,NOTE_009,Backlog,Backlog,True
+Mask R-CNN,test3_261218_bright_003,bright,NOTE_010,Backlog,Backlog,True
+Mask R-CNN,test3_261218_bright_003,bright,NOTE_011,Backlog,Backlog,True
+Mask R-CNN,test3_261218_bright_003,bright,NOTE_012,Backlog,Backlog,True
+Mask R-CNN,test3_261218_bright_003,bright,NOTE_013,Todo,Todo,True
+Mask R-CNN,test3_261218_bright_003,bright,NOTE_014,Todo,Todo,True
+Mask R-CNN,test3_261218_bright_003,bright,NOTE_015,Doing,Doing,True
+Mask R-CNN,test3_261218_bright_003,bright,NOTE_016,Doing,Doing,True
+Mask R-CNN,test3_261218_bright_003,bright,NOTE_017,Review,Review,True
+Mask R-CNN,test3_261218_bright_003,bright,NOTE_018,Review,Review,True
+Mask R-CNN,test3_261218_bright_003,bright,NOTE_019,Done,Done,True
+Mask R-CNN,test3_261218_bright_003,bright,NOTE_020,Done,Done,True
+YOLO11m-seg,test3_261218_bright_003,bright,NOTE_001,Backlog,Backlog,True
+YOLO11m-seg,test3_261218_bright_003,bright,NOTE_002,Backlog,Backlog,True
+YOLO11m-seg,test3_261218_bright_003,bright,NOTE_003,Backlog,Backlog,True
+YOLO11m-seg,test3_261218_bright_003,bright,NOTE_004,Backlog,Backlog,True
+YOLO11m-seg,test3_261218_bright_003,bright,NOTE_005,Backlog,Backlog,True
+YOLO11m-seg,test3_261218_bright_003,bright,NOTE_006,Backlog,Backlog,True
+YOLO11m-seg,test3_261218_bright_003,bright,NOTE_007,Backlog,Backlog,True
+YOLO11m-seg,test3_261218_bright_003,bright,NOTE_008,Backlog,Backlog,True
+YOLO11m-seg,test3_261218_bright_003,bright,NOTE_009,Backlog,Backlog,True
+YOLO11m-seg,test3_261218_bright_003,bright,NOTE_010,Backlog,Backlog,True
+YOLO11m-seg,test3_261218_bright_003,bright,NOTE_011,Backlog,Backlog,True
+YOLO11m-seg,test3_261218_bright_003,bright,NOTE_012,Backlog,Backlog,True
+YOLO11m-seg,test3_261218_bright_003,bright,NOTE_013,Todo,Todo,True
+YOLO11m-seg,test3_261218_bright_003,bright,NOTE_014,Todo,Todo,True
+YOLO11m-seg,test3_261218_bright_003,bright,NOTE_015,Doing,Doing,True
+YOLO11m-seg,test3_261218_bright_003,bright,NOTE_016,Doing,Doing,True
+YOLO11m-seg,test3_261218_bright_003,bright,NOTE_017,Review,Review,True
+YOLO11m-seg,test3_261218_bright_003,bright,NOTE_018,Review,Review,True
+YOLO11m-seg,test3_261218_bright_003,bright,NOTE_019,Done,Done,True
+YOLO11m-seg,test3_261218_bright_003,bright,NOTE_020,Done,Done,True
+GT mask,test4_261219_normal_004,normal,NOTE_001,Backlog,Backlog,True
+GT mask,test4_261219_normal_004,normal,NOTE_002,Backlog,Backlog,True
+GT mask,test4_261219_normal_004,normal,NOTE_003,Backlog,Backlog,True
+GT mask,test4_261219_normal_004,normal,NOTE_004,Backlog,Backlog,True
+GT mask,test4_261219_normal_004,normal,NOTE_005,Backlog,Backlog,True
+GT mask,test4_261219_normal_004,normal,NOTE_006,Backlog,Backlog,True
+GT mask,test4_261219_normal_004,normal,NOTE_007,Backlog,Backlog,True
+GT mask,test4_261219_normal_004,normal,NOTE_008,Backlog,Backlog,True
+GT mask,test4_261219_normal_004,normal,NOTE_009,Backlog,Backlog,True
+GT mask,test4_261219_normal_004,normal,NOTE_010,Backlog,Backlog,True
+GT mask,test4_261219_normal_004,normal,NOTE_011,Todo,Todo,True
+GT mask,test4_261219_normal_004,normal,NOTE_012,Todo,Todo,True
+GT mask,test4_261219_normal_004,normal,NOTE_013,Doing,Doing,True
+GT mask,test4_261219_normal_004,normal,NOTE_014,Doing,Doing,True
+GT mask,test4_261219_normal_004,normal,NOTE_015,Review,Review,True
+GT mask,test4_261219_normal_004,normal,NOTE_016,Review,Review,True
+GT mask,test4_261219_normal_004,normal,NOTE_017,Done,Done,True
+GT mask,test4_261219_normal_004,normal,NOTE_018,Done,Done,True
+GT mask,test4_261219_normal_004,normal,NOTE_019,Done,Done,True
+GT mask,test4_261219_normal_004,normal,NOTE_020,Done,Done,True
+GDINO+SAM2,test4_261219_normal_004,normal,NOTE_001,Backlog,Backlog,True
+GDINO+SAM2,test4_261219_normal_004,normal,NOTE_002,Backlog,Backlog,True
+GDINO+SAM2,test4_261219_normal_004,normal,NOTE_003,Backlog,Backlog,True
+GDINO+SAM2,test4_261219_normal_004,normal,NOTE_004,Backlog,Backlog,True
+GDINO+SAM2,test4_261219_normal_004,normal,NOTE_005,Backlog,Backlog,True
+GDINO+SAM2,test4_261219_normal_004,normal,NOTE_006,Backlog,Backlog,True
+GDINO+SAM2,test4_261219_normal_004,normal,NOTE_007,Backlog,Backlog,True
+GDINO+SAM2,test4_261219_normal_004,normal,NOTE_008,Backlog,Backlog,True
+GDINO+SAM2,test4_261219_normal_004,normal,NOTE_009,Backlog,Backlog,True
+GDINO+SAM2,test4_261219_normal_004,normal,NOTE_010,Backlog,Backlog,True
+GDINO+SAM2,test4_261219_normal_004,normal,NOTE_011,Todo,Todo,True
+GDINO+SAM2,test4_261219_normal_004,normal,NOTE_012,Todo,Todo,True
+GDINO+SAM2,test4_261219_normal_004,normal,NOTE_013,Doing,Doing,True
+GDINO+SAM2,test4_261219_normal_004,normal,NOTE_014,Doing,Doing,True
+GDINO+SAM2,test4_261219_normal_004,normal,NOTE_015,Review,Review,True
+GDINO+SAM2,test4_261219_normal_004,normal,NOTE_016,Review,Review,True
+GDINO+SAM2,test4_261219_normal_004,normal,NOTE_017,Done,Done,True
+GDINO+SAM2,test4_261219_normal_004,normal,NOTE_018,Done,Done,True
+GDINO+SAM2,test4_261219_normal_004,normal,NOTE_019,Done,Done,True
+GDINO+SAM2,test4_261219_normal_004,normal,NOTE_020,Done,Done,True
+Mask R-CNN,test4_261219_normal_004,normal,NOTE_001,Backlog,Backlog,True
+Mask R-CNN,test4_261219_normal_004,normal,NOTE_002,Backlog,Backlog,True
+Mask R-CNN,test4_261219_normal_004,normal,NOTE_003,Backlog,Backlog,True
+Mask R-CNN,test4_261219_normal_004,normal,NOTE_004,Backlog,Backlog,True
+Mask R-CNN,test4_261219_normal_004,normal,NOTE_005,Backlog,Backlog,True
+Mask R-CNN,test4_261219_normal_004,normal,NOTE_006,Backlog,Backlog,True
+Mask R-CNN,test4_261219_normal_004,normal,NOTE_007,Backlog,Backlog,True
+Mask R-CNN,test4_261219_normal_004,normal,NOTE_008,Backlog,Backlog,True
+Mask R-CNN,test4_261219_normal_004,normal,NOTE_009,Backlog,Backlog,True
+Mask R-CNN,test4_261219_normal_004,normal,NOTE_010,Backlog,Backlog,True
+Mask R-CNN,test4_261219_normal_004,normal,NOTE_011,Todo,Todo,True
+Mask R-CNN,test4_261219_normal_004,normal,NOTE_012,Todo,Todo,True
+Mask R-CNN,test4_261219_normal_004,normal,NOTE_013,Doing,Doing,True
+Mask R-CNN,test4_261219_normal_004,normal,NOTE_014,Doing,Doing,True
+Mask R-CNN,test4_261219_normal_004,normal,NOTE_015,Review,Review,True
+Mask R-CNN,test4_261219_normal_004,normal,NOTE_016,Review,Review,True
+Mask R-CNN,test4_261219_normal_004,normal,NOTE_017,Done,Done,True
+Mask R-CNN,test4_261219_normal_004,normal,NOTE_018,Done,Done,True
+Mask R-CNN,test4_261219_normal_004,normal,NOTE_019,Done,Done,True
+Mask R-CNN,test4_261219_normal_004,normal,NOTE_020,Done,Done,True
+YOLO11m-seg,test4_261219_normal_004,normal,NOTE_001,Backlog,Backlog,True
+YOLO11m-seg,test4_261219_normal_004,normal,NOTE_002,Backlog,Backlog,True
+YOLO11m-seg,test4_261219_normal_004,normal,NOTE_003,Backlog,Backlog,True
+YOLO11m-seg,test4_261219_normal_004,normal,NOTE_004,Backlog,Backlog,True
+YOLO11m-seg,test4_261219_normal_004,normal,NOTE_005,Backlog,Backlog,True
+YOLO11m-seg,test4_261219_normal_004,normal,NOTE_006,Backlog,Backlog,True
+YOLO11m-seg,test4_261219_normal_004,normal,NOTE_007,Backlog,Backlog,True
+YOLO11m-seg,test4_261219_normal_004,normal,NOTE_008,Backlog,Backlog,True
+YOLO11m-seg,test4_261219_normal_004,normal,NOTE_009,Backlog,Backlog,True
+YOLO11m-seg,test4_261219_normal_004,normal,NOTE_010,Backlog,Backlog,True
+YOLO11m-seg,test4_261219_normal_004,normal,NOTE_011,Todo,Todo,True
+YOLO11m-seg,test4_261219_normal_004,normal,NOTE_012,Todo,Todo,True
+YOLO11m-seg,test4_261219_normal_004,normal,NOTE_013,Doing,Doing,True
+YOLO11m-seg,test4_261219_normal_004,normal,NOTE_014,Doing,Doing,True
+YOLO11m-seg,test4_261219_normal_004,normal,NOTE_015,Review,Review,True
+YOLO11m-seg,test4_261219_normal_004,normal,NOTE_016,Review,Review,True
+YOLO11m-seg,test4_261219_normal_004,normal,NOTE_017,Done,Done,True
+YOLO11m-seg,test4_261219_normal_004,normal,NOTE_018,Done,Done,True
+YOLO11m-seg,test4_261219_normal_004,normal,NOTE_019,Done,Done,True
+YOLO11m-seg,test4_261219_normal_004,normal,NOTE_020,Done,Done,True
+GT mask,test5_261220_bright_005,bright,NOTE_001,Backlog,Backlog,True
+GT mask,test5_261220_bright_005,bright,NOTE_002,Backlog,Backlog,True
+GT mask,test5_261220_bright_005,bright,NOTE_003,Backlog,Backlog,True
+GT mask,test5_261220_bright_005,bright,NOTE_004,Backlog,Backlog,True
+GT mask,test5_261220_bright_005,bright,NOTE_005,Backlog,Backlog,True
+GT mask,test5_261220_bright_005,bright,NOTE_006,Backlog,Backlog,True
+GT mask,test5_261220_bright_005,bright,NOTE_007,Backlog,Backlog,True
+GT mask,test5_261220_bright_005,bright,NOTE_008,Backlog,Backlog,True
+GT mask,test5_261220_bright_005,bright,NOTE_009,Todo,Todo,True
+GT mask,test5_261220_bright_005,bright,NOTE_010,Todo,Todo,True
+GT mask,test5_261220_bright_005,bright,NOTE_011,Doing,Doing,True
+GT mask,test5_261220_bright_005,bright,NOTE_012,Doing,Doing,True
+GT mask,test5_261220_bright_005,bright,NOTE_013,Review,Review,True
+GT mask,test5_261220_bright_005,bright,NOTE_014,Review,Review,True
+GT mask,test5_261220_bright_005,bright,NOTE_015,Done,Done,True
+GT mask,test5_261220_bright_005,bright,NOTE_016,Done,Done,True
+GT mask,test5_261220_bright_005,bright,NOTE_017,Done,Done,True
+GT mask,test5_261220_bright_005,bright,NOTE_018,Done,Done,True
+GT mask,test5_261220_bright_005,bright,NOTE_019,Done,Done,True
+GT mask,test5_261220_bright_005,bright,NOTE_020,Done,Done,True
+GDINO+SAM2,test5_261220_bright_005,bright,NOTE_001,Backlog,Backlog,True
+GDINO+SAM2,test5_261220_bright_005,bright,NOTE_002,Backlog,Backlog,True
+GDINO+SAM2,test5_261220_bright_005,bright,NOTE_003,Backlog,Backlog,True
+GDINO+SAM2,test5_261220_bright_005,bright,NOTE_004,Backlog,Backlog,True
+GDINO+SAM2,test5_261220_bright_005,bright,NOTE_005,Backlog,Backlog,True
+GDINO+SAM2,test5_261220_bright_005,bright,NOTE_006,Backlog,Backlog,True
+GDINO+SAM2,test5_261220_bright_005,bright,NOTE_007,Backlog,Backlog,True
+GDINO+SAM2,test5_261220_bright_005,bright,NOTE_008,Backlog,Backlog,True
+GDINO+SAM2,test5_261220_bright_005,bright,NOTE_009,Todo,Todo,True
+GDINO+SAM2,test5_261220_bright_005,bright,NOTE_010,Todo,Todo,True
+GDINO+SAM2,test5_261220_bright_005,bright,NOTE_011,Doing,Doing,True
+GDINO+SAM2,test5_261220_bright_005,bright,NOTE_012,Doing,Doing,True
+GDINO+SAM2,test5_261220_bright_005,bright,NOTE_013,Review,Review,True
+GDINO+SAM2,test5_261220_bright_005,bright,NOTE_014,Review,Review,True
+GDINO+SAM2,test5_261220_bright_005,bright,NOTE_015,Done,Done,True
+GDINO+SAM2,test5_261220_bright_005,bright,NOTE_016,Done,Done,True
+GDINO+SAM2,test5_261220_bright_005,bright,NOTE_017,Done,Done,True
+GDINO+SAM2,test5_261220_bright_005,bright,NOTE_018,Done,Done,True
+GDINO+SAM2,test5_261220_bright_005,bright,NOTE_019,Done,Done,True
+GDINO+SAM2,test5_261220_bright_005,bright,NOTE_020,Done,Done,True
+Mask R-CNN,test5_261220_bright_005,bright,NOTE_001,Backlog,Backlog,True
+Mask R-CNN,test5_261220_bright_005,bright,NOTE_002,Backlog,Backlog,True
+Mask R-CNN,test5_261220_bright_005,bright,NOTE_003,Backlog,Backlog,True
+Mask R-CNN,test5_261220_bright_005,bright,NOTE_004,Backlog,Backlog,True
+Mask R-CNN,test5_261220_bright_005,bright,NOTE_005,Backlog,Backlog,True
+Mask R-CNN,test5_261220_bright_005,bright,NOTE_006,Backlog,Backlog,True
+Mask R-CNN,test5_261220_bright_005,bright,NOTE_007,Backlog,Backlog,True
+Mask R-CNN,test5_261220_bright_005,bright,NOTE_008,Backlog,Backlog,True
+Mask R-CNN,test5_261220_bright_005,bright,NOTE_009,Todo,Todo,True
+Mask R-CNN,test5_261220_bright_005,bright,NOTE_010,Todo,Todo,True
+Mask R-CNN,test5_261220_bright_005,bright,NOTE_011,Doing,Doing,True
+Mask R-CNN,test5_261220_bright_005,bright,NOTE_012,Doing,Doing,True
+Mask R-CNN,test5_261220_bright_005,bright,NOTE_013,Review,Review,True
+Mask R-CNN,test5_261220_bright_005,bright,NOTE_014,Review,Review,True
+Mask R-CNN,test5_261220_bright_005,bright,NOTE_015,Done,Done,True
+Mask R-CNN,test5_261220_bright_005,bright,NOTE_016,Done,Done,True
+Mask R-CNN,test5_261220_bright_005,bright,NOTE_017,Done,Done,True
+Mask R-CNN,test5_261220_bright_005,bright,NOTE_018,Done,Done,True
+Mask R-CNN,test5_261220_bright_005,bright,NOTE_019,Done,Done,True
+Mask R-CNN,test5_261220_bright_005,bright,NOTE_020,Done,Done,True
+YOLO11m-seg,test5_261220_bright_005,bright,NOTE_001,Backlog,Backlog,True
+YOLO11m-seg,test5_261220_bright_005,bright,NOTE_002,Backlog,Backlog,True
+YOLO11m-seg,test5_261220_bright_005,bright,NOTE_003,Backlog,Backlog,True
+YOLO11m-seg,test5_261220_bright_005,bright,NOTE_004,Backlog,Backlog,True
+YOLO11m-seg,test5_261220_bright_005,bright,NOTE_005,Backlog,Backlog,True
+YOLO11m-seg,test5_261220_bright_005,bright,NOTE_006,Backlog,Backlog,True
+YOLO11m-seg,test5_261220_bright_005,bright,NOTE_007,Backlog,Backlog,True
+YOLO11m-seg,test5_261220_bright_005,bright,NOTE_008,Backlog,Backlog,True
+YOLO11m-seg,test5_261220_bright_005,bright,NOTE_009,Todo,Todo,True
+YOLO11m-seg,test5_261220_bright_005,bright,NOTE_010,Todo,Todo,True
+YOLO11m-seg,test5_261220_bright_005,bright,NOTE_011,Doing,Doing,True
+YOLO11m-seg,test5_261220_bright_005,bright,NOTE_012,Doing,Doing,True
+YOLO11m-seg,test5_261220_bright_005,bright,NOTE_013,Review,Review,True
+YOLO11m-seg,test5_261220_bright_005,bright,NOTE_014,Review,Review,True
+YOLO11m-seg,test5_261220_bright_005,bright,NOTE_015,Done,Done,True
+YOLO11m-seg,test5_261220_bright_005,bright,NOTE_016,Done,Done,True
+YOLO11m-seg,test5_261220_bright_005,bright,NOTE_017,Done,Done,True
+YOLO11m-seg,test5_261220_bright_005,bright,NOTE_018,Done,Done,True
+YOLO11m-seg,test5_261220_bright_005,bright,NOTE_019,Done,Done,True
+YOLO11m-seg,test5_261220_bright_005,bright,NOTE_020,Done,Done,True
+GT mask,test5_261220_low_light_005,low_light,NOTE_001,Backlog,Backlog,True
+GT mask,test5_261220_low_light_005,low_light,NOTE_002,Backlog,Backlog,True
+GT mask,test5_261220_low_light_005,low_light,NOTE_003,Backlog,Backlog,True
+GT mask,test5_261220_low_light_005,low_light,NOTE_004,Backlog,Backlog,True
+GT mask,test5_261220_low_light_005,low_light,NOTE_005,Backlog,Backlog,True
+GT mask,test5_261220_low_light_005,low_light,NOTE_006,Backlog,Backlog,True
+GT mask,test5_261220_low_light_005,low_light,NOTE_007,Backlog,Backlog,True
+GT mask,test5_261220_low_light_005,low_light,NOTE_008,Backlog,Backlog,True
+GT mask,test5_261220_low_light_005,low_light,NOTE_009,Todo,Todo,True
+GT mask,test5_261220_low_light_005,low_light,NOTE_010,Todo,Todo,True
+GT mask,test5_261220_low_light_005,low_light,NOTE_011,Doing,Doing,True
+GT mask,test5_261220_low_light_005,low_light,NOTE_012,Doing,Doing,True
+GT mask,test5_261220_low_light_005,low_light,NOTE_013,Review,Review,True
+GT mask,test5_261220_low_light_005,low_light,NOTE_014,Review,Review,True
+GT mask,test5_261220_low_light_005,low_light,NOTE_015,Done,Done,True
+GT mask,test5_261220_low_light_005,low_light,NOTE_016,Done,Done,True
+GT mask,test5_261220_low_light_005,low_light,NOTE_017,Done,Done,True
+GT mask,test5_261220_low_light_005,low_light,NOTE_018,Done,Done,True
+GT mask,test5_261220_low_light_005,low_light,NOTE_019,Done,Done,True
+GT mask,test5_261220_low_light_005,low_light,NOTE_020,Done,Done,True
+GDINO+SAM2,test5_261220_low_light_005,low_light,NOTE_001,Backlog,Backlog,True
+GDINO+SAM2,test5_261220_low_light_005,low_light,NOTE_002,Backlog,Backlog,True
+GDINO+SAM2,test5_261220_low_light_005,low_light,NOTE_003,Backlog,Backlog,True
+GDINO+SAM2,test5_261220_low_light_005,low_light,NOTE_004,Backlog,Backlog,True
+GDINO+SAM2,test5_261220_low_light_005,low_light,NOTE_005,Backlog,Backlog,True
+GDINO+SAM2,test5_261220_low_light_005,low_light,NOTE_006,Backlog,Backlog,True
+GDINO+SAM2,test5_261220_low_light_005,low_light,NOTE_007,Backlog,Backlog,True
+GDINO+SAM2,test5_261220_low_light_005,low_light,NOTE_008,Backlog,Backlog,True
+GDINO+SAM2,test5_261220_low_light_005,low_light,NOTE_009,Todo,Todo,True
+GDINO+SAM2,test5_261220_low_light_005,low_light,NOTE_010,Todo,Todo,True
+GDINO+SAM2,test5_261220_low_light_005,low_light,NOTE_011,Doing,Doing,True
+GDINO+SAM2,test5_261220_low_light_005,low_light,NOTE_012,Doing,Doing,True
+GDINO+SAM2,test5_261220_low_light_005,low_light,NOTE_013,Review,Review,True
+GDINO+SAM2,test5_261220_low_light_005,low_light,NOTE_014,Review,Review,True
+GDINO+SAM2,test5_261220_low_light_005,low_light,NOTE_015,Done,Done,True
+GDINO+SAM2,test5_261220_low_light_005,low_light,NOTE_016,Done,Done,True
+GDINO+SAM2,test5_261220_low_light_005,low_light,NOTE_017,Done,Done,True
+GDINO+SAM2,test5_261220_low_light_005,low_light,NOTE_018,Done,Done,True
+GDINO+SAM2,test5_261220_low_light_005,low_light,NOTE_019,Done,Done,True
+GDINO+SAM2,test5_261220_low_light_005,low_light,NOTE_020,Done,Done,True
+Mask R-CNN,test5_261220_low_light_005,low_light,NOTE_001,Backlog,Backlog,True
+Mask R-CNN,test5_261220_low_light_005,low_light,NOTE_002,Backlog,Backlog,True
+Mask R-CNN,test5_261220_low_light_005,low_light,NOTE_003,Backlog,Backlog,True
+Mask R-CNN,test5_261220_low_light_005,low_light,NOTE_004,Backlog,Backlog,True
+Mask R-CNN,test5_261220_low_light_005,low_light,NOTE_005,Backlog,Backlog,True
+Mask R-CNN,test5_261220_low_light_005,low_light,NOTE_006,Backlog,Backlog,True
+Mask R-CNN,test5_261220_low_light_005,low_light,NOTE_007,Backlog,Backlog,True
+Mask R-CNN,test5_261220_low_light_005,low_light,NOTE_008,Backlog,Backlog,True
+Mask R-CNN,test5_261220_low_light_005,low_light,NOTE_009,Todo,Todo,True
+Mask R-CNN,test5_261220_low_light_005,low_light,NOTE_010,Todo,Todo,True
+Mask R-CNN,test5_261220_low_light_005,low_light,NOTE_011,Doing,Doing,True
+Mask R-CNN,test5_261220_low_light_005,low_light,NOTE_012,Doing,Doing,True
+Mask R-CNN,test5_261220_low_light_005,low_light,NOTE_013,Review,Review,True
+Mask R-CNN,test5_261220_low_light_005,low_light,NOTE_014,Review,Review,True
+Mask R-CNN,test5_261220_low_light_005,low_light,NOTE_015,Done,Done,True
+Mask R-CNN,test5_261220_low_light_005,low_light,NOTE_016,Done,Done,True
+Mask R-CNN,test5_261220_low_light_005,low_light,NOTE_017,Done,Done,True
+Mask R-CNN,test5_261220_low_light_005,low_light,NOTE_018,Done,Done,True
+Mask R-CNN,test5_261220_low_light_005,low_light,NOTE_019,Done,Done,True
+Mask R-CNN,test5_261220_low_light_005,low_light,NOTE_020,Done,Done,True
+YOLO11m-seg,test5_261220_low_light_005,low_light,NOTE_001,Backlog,Backlog,True
+YOLO11m-seg,test5_261220_low_light_005,low_light,NOTE_002,Backlog,Backlog,True
+YOLO11m-seg,test5_261220_low_light_005,low_light,NOTE_003,Backlog,Backlog,True
+YOLO11m-seg,test5_261220_low_light_005,low_light,NOTE_004,Backlog,Backlog,True
+YOLO11m-seg,test5_261220_low_light_005,low_light,NOTE_005,Backlog,Backlog,True
+YOLO11m-seg,test5_261220_low_light_005,low_light,NOTE_006,Backlog,Backlog,True
+YOLO11m-seg,test5_261220_low_light_005,low_light,NOTE_007,Backlog,Backlog,True
+YOLO11m-seg,test5_261220_low_light_005,low_light,NOTE_008,Backlog,Backlog,True
+YOLO11m-seg,test5_261220_low_light_005,low_light,NOTE_009,Todo,Todo,True
+YOLO11m-seg,test5_261220_low_light_005,low_light,NOTE_010,Todo,Todo,True
+YOLO11m-seg,test5_261220_low_light_005,low_light,NOTE_011,Doing,Doing,True
+YOLO11m-seg,test5_261220_low_light_005,low_light,NOTE_012,Doing,Doing,True
+YOLO11m-seg,test5_261220_low_light_005,low_light,NOTE_013,Review,Review,True
+YOLO11m-seg,test5_261220_low_light_005,low_light,NOTE_014,Review,Review,True
+YOLO11m-seg,test5_261220_low_light_005,low_light,NOTE_015,Done,Done,True
+YOLO11m-seg,test5_261220_low_light_005,low_light,NOTE_016,Done,Done,True
+YOLO11m-seg,test5_261220_low_light_005,low_light,NOTE_017,Done,Done,True
+YOLO11m-seg,test5_261220_low_light_005,low_light,NOTE_018,Done,Done,True
+YOLO11m-seg,test5_261220_low_light_005,low_light,NOTE_019,Done,Done,True
+YOLO11m-seg,test5_261220_low_light_005,low_light,NOTE_020,Done,Done,True
+GT mask,test5_261220_normal_005,normal,NOTE_001,Backlog,Backlog,True
+GT mask,test5_261220_normal_005,normal,NOTE_002,Backlog,Backlog,True
+GT mask,test5_261220_normal_005,normal,NOTE_003,Backlog,Backlog,True
+GT mask,test5_261220_normal_005,normal,NOTE_004,Backlog,Backlog,True
+GT mask,test5_261220_normal_005,normal,NOTE_005,Backlog,Backlog,True
+GT mask,test5_261220_normal_005,normal,NOTE_006,Backlog,Backlog,True
+GT mask,test5_261220_normal_005,normal,NOTE_007,Backlog,Backlog,True
+GT mask,test5_261220_normal_005,normal,NOTE_008,Backlog,Backlog,True
+GT mask,test5_261220_normal_005,normal,NOTE_009,Todo,Todo,True
+GT mask,test5_261220_normal_005,normal,NOTE_010,Todo,Todo,True
+GT mask,test5_261220_normal_005,normal,NOTE_011,Doing,Doing,True
+GT mask,test5_261220_normal_005,normal,NOTE_012,Doing,Doing,True
+GT mask,test5_261220_normal_005,normal,NOTE_013,Review,Review,True
+GT mask,test5_261220_normal_005,normal,NOTE_014,Review,Review,True
+GT mask,test5_261220_normal_005,normal,NOTE_015,Done,Done,True
+GT mask,test5_261220_normal_005,normal,NOTE_016,Done,Done,True
+GT mask,test5_261220_normal_005,normal,NOTE_017,Done,Done,True
+GT mask,test5_261220_normal_005,normal,NOTE_018,Done,Done,True
+GT mask,test5_261220_normal_005,normal,NOTE_019,Done,Done,True
+GT mask,test5_261220_normal_005,normal,NOTE_020,Done,Done,True
+GDINO+SAM2,test5_261220_normal_005,normal,NOTE_001,Backlog,Backlog,True
+GDINO+SAM2,test5_261220_normal_005,normal,NOTE_002,Backlog,Backlog,True
+GDINO+SAM2,test5_261220_normal_005,normal,NOTE_003,Backlog,Backlog,True
+GDINO+SAM2,test5_261220_normal_005,normal,NOTE_004,Backlog,Backlog,True
+GDINO+SAM2,test5_261220_normal_005,normal,NOTE_005,Backlog,Backlog,True
+GDINO+SAM2,test5_261220_normal_005,normal,NOTE_006,Backlog,Backlog,True
+GDINO+SAM2,test5_261220_normal_005,normal,NOTE_007,Backlog,Backlog,True
+GDINO+SAM2,test5_261220_normal_005,normal,NOTE_008,Backlog,Backlog,True
+GDINO+SAM2,test5_261220_normal_005,normal,NOTE_009,Todo,Todo,True
+GDINO+SAM2,test5_261220_normal_005,normal,NOTE_010,Todo,Todo,True
+GDINO+SAM2,test5_261220_normal_005,normal,NOTE_011,Doing,Doing,True
+GDINO+SAM2,test5_261220_normal_005,normal,NOTE_012,Doing,Doing,True
+GDINO+SAM2,test5_261220_normal_005,normal,NOTE_013,Review,Review,True
+GDINO+SAM2,test5_261220_normal_005,normal,NOTE_014,Review,Review,True
+GDINO+SAM2,test5_261220_normal_005,normal,NOTE_015,Done,Done,True
+GDINO+SAM2,test5_261220_normal_005,normal,NOTE_016,Done,Done,True
+GDINO+SAM2,test5_261220_normal_005,normal,NOTE_017,Done,Done,True
+GDINO+SAM2,test5_261220_normal_005,normal,NOTE_018,Done,Done,True
+GDINO+SAM2,test5_261220_normal_005,normal,NOTE_019,Done,Done,True
+GDINO+SAM2,test5_261220_normal_005,normal,NOTE_020,Done,Done,True
+Mask R-CNN,test5_261220_normal_005,normal,NOTE_001,Backlog,Backlog,True
+Mask R-CNN,test5_261220_normal_005,normal,NOTE_002,Backlog,Backlog,True
+Mask R-CNN,test5_261220_normal_005,normal,NOTE_003,Backlog,Backlog,True
+Mask R-CNN,test5_261220_normal_005,normal,NOTE_004,Backlog,Backlog,True
+Mask R-CNN,test5_261220_normal_005,normal,NOTE_005,Backlog,Backlog,True
+Mask R-CNN,test5_261220_normal_005,normal,NOTE_006,Backlog,Backlog,True
+Mask R-CNN,test5_261220_normal_005,normal,NOTE_007,Backlog,Backlog,True
+Mask R-CNN,test5_261220_normal_005,normal,NOTE_008,Backlog,Backlog,True
+Mask R-CNN,test5_261220_normal_005,normal,NOTE_009,Todo,Todo,True
+Mask R-CNN,test5_261220_normal_005,normal,NOTE_010,Todo,Todo,True
+Mask R-CNN,test5_261220_normal_005,normal,NOTE_011,Doing,Doing,True
+Mask R-CNN,test5_261220_normal_005,normal,NOTE_012,Doing,Doing,True
+Mask R-CNN,test5_261220_normal_005,normal,NOTE_013,Review,Review,True
+Mask R-CNN,test5_261220_normal_005,normal,NOTE_014,Review,Review,True
+Mask R-CNN,test5_261220_normal_005,normal,NOTE_015,Done,Done,True
+Mask R-CNN,test5_261220_normal_005,normal,NOTE_016,Done,Done,True
+Mask R-CNN,test5_261220_normal_005,normal,NOTE_017,Done,Done,True
+Mask R-CNN,test5_261220_normal_005,normal,NOTE_018,Done,Done,True
+Mask R-CNN,test5_261220_normal_005,normal,NOTE_019,Done,Done,True
+Mask R-CNN,test5_261220_normal_005,normal,NOTE_020,Done,Done,True
+YOLO11m-seg,test5_261220_normal_005,normal,NOTE_001,Backlog,Backlog,True
+YOLO11m-seg,test5_261220_normal_005,normal,NOTE_002,Backlog,Backlog,True
+YOLO11m-seg,test5_261220_normal_005,normal,NOTE_003,Backlog,Backlog,True
+YOLO11m-seg,test5_261220_normal_005,normal,NOTE_004,Backlog,Backlog,True
+YOLO11m-seg,test5_261220_normal_005,normal,NOTE_005,Backlog,Backlog,True
+YOLO11m-seg,test5_261220_normal_005,normal,NOTE_006,Backlog,Backlog,True
+YOLO11m-seg,test5_261220_normal_005,normal,NOTE_007,Backlog,Backlog,True
+YOLO11m-seg,test5_261220_normal_005,normal,NOTE_008,Backlog,Backlog,True
+YOLO11m-seg,test5_261220_normal_005,normal,NOTE_009,Todo,Todo,True
+YOLO11m-seg,test5_261220_normal_005,normal,NOTE_010,Todo,Todo,True
+YOLO11m-seg,test5_261220_normal_005,normal,NOTE_011,Doing,Doing,True
+YOLO11m-seg,test5_261220_normal_005,normal,NOTE_012,Doing,Doing,True
+YOLO11m-seg,test5_261220_normal_005,normal,NOTE_013,Review,Review,True
+YOLO11m-seg,test5_261220_normal_005,normal,NOTE_014,Review,Review,True
+YOLO11m-seg,test5_261220_normal_005,normal,NOTE_015,Done,Done,True
+YOLO11m-seg,test5_261220_normal_005,normal,NOTE_016,Done,Done,True
+YOLO11m-seg,test5_261220_normal_005,normal,NOTE_017,Done,Done,True
+YOLO11m-seg,test5_261220_normal_005,normal,NOTE_018,Done,Done,True
+YOLO11m-seg,test5_261220_normal_005,normal,NOTE_019,Done,Done,True
+YOLO11m-seg,test5_261220_normal_005,normal,NOTE_020,Done,Done,True
+GT mask,test6_261221_normal_006,normal,NOTE_001,Backlog,Backlog,True
+GT mask,test6_261221_normal_006,normal,NOTE_002,Backlog,Backlog,True
+GT mask,test6_261221_normal_006,normal,NOTE_003,Backlog,Backlog,True
+GT mask,test6_261221_normal_006,normal,NOTE_004,Backlog,Backlog,True
+GT mask,test6_261221_normal_006,normal,NOTE_005,Backlog,Backlog,True
+GT mask,test6_261221_normal_006,normal,NOTE_006,Backlog,Backlog,True
+GT mask,test6_261221_normal_006,normal,NOTE_007,Backlog,Backlog,True
+GT mask,test6_261221_normal_006,normal,NOTE_008,Todo,Todo,True
+GT mask,test6_261221_normal_006,normal,NOTE_009,Todo,Todo,True
+GT mask,test6_261221_normal_006,normal,NOTE_010,Doing,Doing,True
+GT mask,test6_261221_normal_006,normal,NOTE_011,Doing,Doing,True
+GT mask,test6_261221_normal_006,normal,NOTE_012,Review,Review,True
+GT mask,test6_261221_normal_006,normal,NOTE_013,Review,Review,True
+GT mask,test6_261221_normal_006,normal,NOTE_014,Review,Review,True
+GT mask,test6_261221_normal_006,normal,NOTE_015,Review,Review,True
+GT mask,test6_261221_normal_006,normal,NOTE_016,Done,Done,True
+GT mask,test6_261221_normal_006,normal,NOTE_017,Done,Done,True
+GT mask,test6_261221_normal_006,normal,NOTE_018,Done,Done,True
+GT mask,test6_261221_normal_006,normal,NOTE_019,Done,Done,True
+GT mask,test6_261221_normal_006,normal,NOTE_020,Done,Done,True
+GT mask,test6_261221_normal_006,normal,NOTE_021,Done,Done,True
+GDINO+SAM2,test6_261221_normal_006,normal,NOTE_001,Backlog,Backlog,True
+GDINO+SAM2,test6_261221_normal_006,normal,NOTE_002,Backlog,Backlog,True
+GDINO+SAM2,test6_261221_normal_006,normal,NOTE_003,Backlog,Backlog,True
+GDINO+SAM2,test6_261221_normal_006,normal,NOTE_004,Backlog,Backlog,True
+GDINO+SAM2,test6_261221_normal_006,normal,NOTE_005,Backlog,Backlog,True
+GDINO+SAM2,test6_261221_normal_006,normal,NOTE_006,Backlog,Backlog,True
+GDINO+SAM2,test6_261221_normal_006,normal,NOTE_007,Backlog,Backlog,True
+GDINO+SAM2,test6_261221_normal_006,normal,NOTE_008,Todo,Todo,True
+GDINO+SAM2,test6_261221_normal_006,normal,NOTE_009,Todo,Todo,True
+GDINO+SAM2,test6_261221_normal_006,normal,NOTE_010,Doing,Doing,True
+GDINO+SAM2,test6_261221_normal_006,normal,NOTE_011,Doing,Doing,True
+GDINO+SAM2,test6_261221_normal_006,normal,NOTE_012,Review,Review,True
+GDINO+SAM2,test6_261221_normal_006,normal,NOTE_013,Review,Review,True
+GDINO+SAM2,test6_261221_normal_006,normal,NOTE_014,Review,Review,True
+GDINO+SAM2,test6_261221_normal_006,normal,NOTE_015,Review,Review,True
+GDINO+SAM2,test6_261221_normal_006,normal,NOTE_016,Done,Done,True
+GDINO+SAM2,test6_261221_normal_006,normal,NOTE_017,Done,Done,True
+GDINO+SAM2,test6_261221_normal_006,normal,NOTE_018,Done,Done,True
+GDINO+SAM2,test6_261221_normal_006,normal,NOTE_019,Done,Done,True
+GDINO+SAM2,test6_261221_normal_006,normal,NOTE_020,Done,Done,True
+GDINO+SAM2,test6_261221_normal_006,normal,NOTE_021,Done,Done,True
+Mask R-CNN,test6_261221_normal_006,normal,NOTE_001,Backlog,Backlog,True
+Mask R-CNN,test6_261221_normal_006,normal,NOTE_002,Backlog,Backlog,True
+Mask R-CNN,test6_261221_normal_006,normal,NOTE_003,Backlog,Backlog,True
+Mask R-CNN,test6_261221_normal_006,normal,NOTE_004,Backlog,Backlog,True
+Mask R-CNN,test6_261221_normal_006,normal,NOTE_005,Backlog,Backlog,True
+Mask R-CNN,test6_261221_normal_006,normal,NOTE_006,Backlog,Backlog,True
+Mask R-CNN,test6_261221_normal_006,normal,NOTE_007,Backlog,Backlog,True
+Mask R-CNN,test6_261221_normal_006,normal,NOTE_008,Todo,Todo,True
+Mask R-CNN,test6_261221_normal_006,normal,NOTE_009,Todo,Todo,True
+Mask R-CNN,test6_261221_normal_006,normal,NOTE_010,Doing,Doing,True
+Mask R-CNN,test6_261221_normal_006,normal,NOTE_011,Doing,Doing,True
+Mask R-CNN,test6_261221_normal_006,normal,NOTE_012,Review,Review,True
+Mask R-CNN,test6_261221_normal_006,normal,NOTE_013,Review,Review,True
+Mask R-CNN,test6_261221_normal_006,normal,NOTE_014,Review,Review,True
+Mask R-CNN,test6_261221_normal_006,normal,NOTE_015,Review,Review,True
+Mask R-CNN,test6_261221_normal_006,normal,NOTE_016,Done,Done,True
+Mask R-CNN,test6_261221_normal_006,normal,NOTE_017,Done,Done,True
+Mask R-CNN,test6_261221_normal_006,normal,NOTE_018,Done,Done,True
+Mask R-CNN,test6_261221_normal_006,normal,NOTE_019,Done,Done,True
+Mask R-CNN,test6_261221_normal_006,normal,NOTE_020,Done,Done,True
+Mask R-CNN,test6_261221_normal_006,normal,NOTE_021,Done,Done,True
+YOLO11m-seg,test6_261221_normal_006,normal,NOTE_001,Backlog,Backlog,True
+YOLO11m-seg,test6_261221_normal_006,normal,NOTE_002,Backlog,Backlog,True
+YOLO11m-seg,test6_261221_normal_006,normal,NOTE_003,Backlog,Backlog,True
+YOLO11m-seg,test6_261221_normal_006,normal,NOTE_004,Backlog,Backlog,True
+YOLO11m-seg,test6_261221_normal_006,normal,NOTE_005,Backlog,Backlog,True
+YOLO11m-seg,test6_261221_normal_006,normal,NOTE_006,Backlog,Backlog,True
+YOLO11m-seg,test6_261221_normal_006,normal,NOTE_007,Backlog,Backlog,True
+YOLO11m-seg,test6_261221_normal_006,normal,NOTE_008,Todo,Todo,True
+YOLO11m-seg,test6_261221_normal_006,normal,NOTE_009,Todo,Todo,True
+YOLO11m-seg,test6_261221_normal_006,normal,NOTE_010,Doing,Doing,True
+YOLO11m-seg,test6_261221_normal_006,normal,NOTE_011,Doing,Doing,True
+YOLO11m-seg,test6_261221_normal_006,normal,NOTE_012,Review,Review,True
+YOLO11m-seg,test6_261221_normal_006,normal,NOTE_013,Review,Review,True
+YOLO11m-seg,test6_261221_normal_006,normal,NOTE_014,Review,Review,True
+YOLO11m-seg,test6_261221_normal_006,normal,NOTE_015,Review,Review,True
+YOLO11m-seg,test6_261221_normal_006,normal,NOTE_016,Done,Done,True
+YOLO11m-seg,test6_261221_normal_006,normal,NOTE_017,Done,Done,True
+YOLO11m-seg,test6_261221_normal_006,normal,NOTE_018,Done,Done,True
+YOLO11m-seg,test6_261221_normal_006,normal,NOTE_019,Done,Done,True
+YOLO11m-seg,test6_261221_normal_006,normal,NOTE_020,Done,Done,True
+YOLO11m-seg,test6_261221_normal_006,normal,NOTE_021,Done,Done,True
+GT mask,test7_261222_bright_007,bright,NOTE_001,Backlog,Backlog,True
+GT mask,test7_261222_bright_007,bright,NOTE_002,Backlog,Backlog,True
+GT mask,test7_261222_bright_007,bright,NOTE_003,Backlog,Backlog,True
+GT mask,test7_261222_bright_007,bright,NOTE_004,Backlog,Backlog,True
+GT mask,test7_261222_bright_007,bright,NOTE_005,Backlog,Backlog,True
+GT mask,test7_261222_bright_007,bright,NOTE_006,Todo,Todo,True
+GT mask,test7_261222_bright_007,bright,NOTE_007,Doing,Doing,True
+GT mask,test7_261222_bright_007,bright,NOTE_008,Doing,Doing,True
+GT mask,test7_261222_bright_007,bright,NOTE_009,Doing,Doing,True
+GT mask,test7_261222_bright_007,bright,NOTE_010,Review,Review,True
+GT mask,test7_261222_bright_007,bright,NOTE_011,Review,Review,True
+GT mask,test7_261222_bright_007,bright,NOTE_012,Review,Review,True
+GT mask,test7_261222_bright_007,bright,NOTE_013,Done,Done,True
+GT mask,test7_261222_bright_007,bright,NOTE_014,Done,Done,True
+GT mask,test7_261222_bright_007,bright,NOTE_015,Done,Done,True
+GT mask,test7_261222_bright_007,bright,NOTE_016,Done,Done,True
+GT mask,test7_261222_bright_007,bright,NOTE_017,Done,Done,True
+GT mask,test7_261222_bright_007,bright,NOTE_018,Done,Done,True
+GT mask,test7_261222_bright_007,bright,NOTE_019,Done,Done,True
+GT mask,test7_261222_bright_007,bright,NOTE_020,Done,Done,True
+GDINO+SAM2,test7_261222_bright_007,bright,NOTE_001,Backlog,Backlog,True
+GDINO+SAM2,test7_261222_bright_007,bright,NOTE_002,Backlog,Backlog,True
+GDINO+SAM2,test7_261222_bright_007,bright,NOTE_003,Backlog,Backlog,True
+GDINO+SAM2,test7_261222_bright_007,bright,NOTE_004,Backlog,Backlog,True
+GDINO+SAM2,test7_261222_bright_007,bright,NOTE_005,Backlog,Backlog,True
+GDINO+SAM2,test7_261222_bright_007,bright,NOTE_006,Todo,Todo,True
+GDINO+SAM2,test7_261222_bright_007,bright,NOTE_007,Doing,Doing,True
+GDINO+SAM2,test7_261222_bright_007,bright,NOTE_008,Doing,Doing,True
+GDINO+SAM2,test7_261222_bright_007,bright,NOTE_009,Doing,Doing,True
+GDINO+SAM2,test7_261222_bright_007,bright,NOTE_010,Review,Review,True
+GDINO+SAM2,test7_261222_bright_007,bright,NOTE_011,Review,Review,True
+GDINO+SAM2,test7_261222_bright_007,bright,NOTE_012,Review,Review,True
+GDINO+SAM2,test7_261222_bright_007,bright,NOTE_013,Done,Done,True
+GDINO+SAM2,test7_261222_bright_007,bright,NOTE_014,Done,Done,True
+GDINO+SAM2,test7_261222_bright_007,bright,NOTE_015,Done,Done,True
+GDINO+SAM2,test7_261222_bright_007,bright,NOTE_016,Done,Done,True
+GDINO+SAM2,test7_261222_bright_007,bright,NOTE_017,Done,Done,True
+GDINO+SAM2,test7_261222_bright_007,bright,NOTE_018,Done,Done,True
+GDINO+SAM2,test7_261222_bright_007,bright,NOTE_019,Done,Done,True
+GDINO+SAM2,test7_261222_bright_007,bright,NOTE_020,Done,Done,True
+Mask R-CNN,test7_261222_bright_007,bright,NOTE_001,Backlog,Backlog,True
+Mask R-CNN,test7_261222_bright_007,bright,NOTE_002,Backlog,Backlog,True
+Mask R-CNN,test7_261222_bright_007,bright,NOTE_003,Backlog,Backlog,True
+Mask R-CNN,test7_261222_bright_007,bright,NOTE_004,Backlog,Backlog,True
+Mask R-CNN,test7_261222_bright_007,bright,NOTE_005,Backlog,Backlog,True
+Mask R-CNN,test7_261222_bright_007,bright,NOTE_006,Todo,Todo,True
+Mask R-CNN,test7_261222_bright_007,bright,NOTE_007,Doing,Doing,True
+Mask R-CNN,test7_261222_bright_007,bright,NOTE_008,Doing,Doing,True
+Mask R-CNN,test7_261222_bright_007,bright,NOTE_009,Doing,Doing,True
+Mask R-CNN,test7_261222_bright_007,bright,NOTE_010,Review,Review,True
+Mask R-CNN,test7_261222_bright_007,bright,NOTE_011,Review,Review,True
+Mask R-CNN,test7_261222_bright_007,bright,NOTE_012,Review,Review,True
+Mask R-CNN,test7_261222_bright_007,bright,NOTE_013,Done,Done,True
+Mask R-CNN,test7_261222_bright_007,bright,NOTE_014,Done,Done,True
+Mask R-CNN,test7_261222_bright_007,bright,NOTE_015,Done,Done,True
+Mask R-CNN,test7_261222_bright_007,bright,NOTE_016,Done,Done,True
+Mask R-CNN,test7_261222_bright_007,bright,NOTE_017,Done,Done,True
+Mask R-CNN,test7_261222_bright_007,bright,NOTE_018,Done,Done,True
+Mask R-CNN,test7_261222_bright_007,bright,NOTE_019,Done,Done,True
+Mask R-CNN,test7_261222_bright_007,bright,NOTE_020,Done,Done,True
+YOLO11m-seg,test7_261222_bright_007,bright,NOTE_001,Backlog,Backlog,True
+YOLO11m-seg,test7_261222_bright_007,bright,NOTE_002,Backlog,Backlog,True
+YOLO11m-seg,test7_261222_bright_007,bright,NOTE_003,Backlog,Backlog,True
+YOLO11m-seg,test7_261222_bright_007,bright,NOTE_004,Backlog,Backlog,True
+YOLO11m-seg,test7_261222_bright_007,bright,NOTE_005,Backlog,Backlog,True
+YOLO11m-seg,test7_261222_bright_007,bright,NOTE_006,Todo,Todo,True
+YOLO11m-seg,test7_261222_bright_007,bright,NOTE_007,Doing,Doing,True
+YOLO11m-seg,test7_261222_bright_007,bright,NOTE_008,Doing,Doing,True
+YOLO11m-seg,test7_261222_bright_007,bright,NOTE_009,Doing,Doing,True
+YOLO11m-seg,test7_261222_bright_007,bright,NOTE_010,Review,Review,True
+YOLO11m-seg,test7_261222_bright_007,bright,NOTE_011,Review,Review,True
+YOLO11m-seg,test7_261222_bright_007,bright,NOTE_012,Review,Review,True
+YOLO11m-seg,test7_261222_bright_007,bright,NOTE_013,Done,Done,True
+YOLO11m-seg,test7_261222_bright_007,bright,NOTE_014,Done,Done,True
+YOLO11m-seg,test7_261222_bright_007,bright,NOTE_015,Done,Done,True
+YOLO11m-seg,test7_261222_bright_007,bright,NOTE_016,Done,Done,True
+YOLO11m-seg,test7_261222_bright_007,bright,NOTE_017,Done,Done,True
+YOLO11m-seg,test7_261222_bright_007,bright,NOTE_018,Done,Done,True
+YOLO11m-seg,test7_261222_bright_007,bright,NOTE_019,Done,Done,True
+YOLO11m-seg,test7_261222_bright_007,bright,NOTE_020,Done,Done,True
+GT mask,test7_261222_low_light_007,low_light,NOTE_001,Backlog,Backlog,True
+GT mask,test7_261222_low_light_007,low_light,NOTE_002,Backlog,Backlog,True
+GT mask,test7_261222_low_light_007,low_light,NOTE_003,Backlog,Backlog,True
+GT mask,test7_261222_low_light_007,low_light,NOTE_004,Backlog,Backlog,True
+GT mask,test7_261222_low_light_007,low_light,NOTE_005,Backlog,Backlog,True
+GT mask,test7_261222_low_light_007,low_light,NOTE_006,Todo,Todo,True
+GT mask,test7_261222_low_light_007,low_light,NOTE_007,Doing,Doing,True
+GT mask,test7_261222_low_light_007,low_light,NOTE_008,Doing,Doing,True
+GT mask,test7_261222_low_light_007,low_light,NOTE_009,Doing,Doing,True
+GT mask,test7_261222_low_light_007,low_light,NOTE_010,Review,Review,True
+GT mask,test7_261222_low_light_007,low_light,NOTE_011,Review,Review,True
+GT mask,test7_261222_low_light_007,low_light,NOTE_012,Review,Review,True
+GT mask,test7_261222_low_light_007,low_light,NOTE_013,Done,Done,True
+GT mask,test7_261222_low_light_007,low_light,NOTE_014,Done,Done,True
+GT mask,test7_261222_low_light_007,low_light,NOTE_015,Done,Done,True
+GT mask,test7_261222_low_light_007,low_light,NOTE_016,Done,Done,True
+GT mask,test7_261222_low_light_007,low_light,NOTE_017,Done,Done,True
+GT mask,test7_261222_low_light_007,low_light,NOTE_018,Done,Done,True
+GT mask,test7_261222_low_light_007,low_light,NOTE_019,Done,Done,True
+GT mask,test7_261222_low_light_007,low_light,NOTE_020,Done,Done,True
+GDINO+SAM2,test7_261222_low_light_007,low_light,NOTE_001,Backlog,Backlog,True
+GDINO+SAM2,test7_261222_low_light_007,low_light,NOTE_002,Backlog,Backlog,True
+GDINO+SAM2,test7_261222_low_light_007,low_light,NOTE_003,Backlog,Backlog,True
+GDINO+SAM2,test7_261222_low_light_007,low_light,NOTE_004,Backlog,Backlog,True
+GDINO+SAM2,test7_261222_low_light_007,low_light,NOTE_005,Backlog,Backlog,True
+GDINO+SAM2,test7_261222_low_light_007,low_light,NOTE_006,Todo,Todo,True
+GDINO+SAM2,test7_261222_low_light_007,low_light,NOTE_007,Doing,Doing,True
+GDINO+SAM2,test7_261222_low_light_007,low_light,NOTE_008,Doing,Doing,True
+GDINO+SAM2,test7_261222_low_light_007,low_light,NOTE_009,Doing,Doing,True
+GDINO+SAM2,test7_261222_low_light_007,low_light,NOTE_010,Review,Review,True
+GDINO+SAM2,test7_261222_low_light_007,low_light,NOTE_011,Review,Review,True
+GDINO+SAM2,test7_261222_low_light_007,low_light,NOTE_012,Review,Review,True
+GDINO+SAM2,test7_261222_low_light_007,low_light,NOTE_013,Done,Done,True
+GDINO+SAM2,test7_261222_low_light_007,low_light,NOTE_014,Done,Done,True
+GDINO+SAM2,test7_261222_low_light_007,low_light,NOTE_015,Done,Done,True
+GDINO+SAM2,test7_261222_low_light_007,low_light,NOTE_016,Done,Done,True
+GDINO+SAM2,test7_261222_low_light_007,low_light,NOTE_017,Done,Done,True
+GDINO+SAM2,test7_261222_low_light_007,low_light,NOTE_018,Done,Done,True
+GDINO+SAM2,test7_261222_low_light_007,low_light,NOTE_019,Done,Done,True
+GDINO+SAM2,test7_261222_low_light_007,low_light,NOTE_020,Done,Done,True
+Mask R-CNN,test7_261222_low_light_007,low_light,NOTE_001,Backlog,Backlog,True
+Mask R-CNN,test7_261222_low_light_007,low_light,NOTE_002,Backlog,Backlog,True
+Mask R-CNN,test7_261222_low_light_007,low_light,NOTE_003,Backlog,Backlog,True
+Mask R-CNN,test7_261222_low_light_007,low_light,NOTE_004,Backlog,Backlog,True
+Mask R-CNN,test7_261222_low_light_007,low_light,NOTE_005,Backlog,Backlog,True
+Mask R-CNN,test7_261222_low_light_007,low_light,NOTE_006,Todo,Todo,True
+Mask R-CNN,test7_261222_low_light_007,low_light,NOTE_007,Doing,Doing,True
+Mask R-CNN,test7_261222_low_light_007,low_light,NOTE_008,Doing,Doing,True
+Mask R-CNN,test7_261222_low_light_007,low_light,NOTE_009,Doing,Doing,True
+Mask R-CNN,test7_261222_low_light_007,low_light,NOTE_010,Review,Review,True
+Mask R-CNN,test7_261222_low_light_007,low_light,NOTE_011,Review,Review,True
+Mask R-CNN,test7_261222_low_light_007,low_light,NOTE_012,Review,Review,True
+Mask R-CNN,test7_261222_low_light_007,low_light,NOTE_013,Done,Done,True
+Mask R-CNN,test7_261222_low_light_007,low_light,NOTE_014,Done,Done,True
+Mask R-CNN,test7_261222_low_light_007,low_light,NOTE_015,Done,Done,True
+Mask R-CNN,test7_261222_low_light_007,low_light,NOTE_016,Done,Done,True
+Mask R-CNN,test7_261222_low_light_007,low_light,NOTE_017,Done,Done,True
+Mask R-CNN,test7_261222_low_light_007,low_light,NOTE_018,Done,Done,True
+Mask R-CNN,test7_261222_low_light_007,low_light,NOTE_019,Done,Done,True
+Mask R-CNN,test7_261222_low_light_007,low_light,NOTE_020,Done,Done,True
+YOLO11m-seg,test7_261222_low_light_007,low_light,NOTE_001,Backlog,Backlog,True
+YOLO11m-seg,test7_261222_low_light_007,low_light,NOTE_002,Backlog,Backlog,True
+YOLO11m-seg,test7_261222_low_light_007,low_light,NOTE_003,Backlog,Backlog,True
+YOLO11m-seg,test7_261222_low_light_007,low_light,NOTE_004,Backlog,Backlog,True
+YOLO11m-seg,test7_261222_low_light_007,low_light,NOTE_005,Backlog,Backlog,True
+YOLO11m-seg,test7_261222_low_light_007,low_light,NOTE_006,Todo,Todo,True
+YOLO11m-seg,test7_261222_low_light_007,low_light,NOTE_007,Doing,Doing,True
+YOLO11m-seg,test7_261222_low_light_007,low_light,NOTE_008,Doing,Doing,True
+YOLO11m-seg,test7_261222_low_light_007,low_light,NOTE_009,Doing,Doing,True
+YOLO11m-seg,test7_261222_low_light_007,low_light,NOTE_010,Review,Review,True
+YOLO11m-seg,test7_261222_low_light_007,low_light,NOTE_011,Review,Review,True
+YOLO11m-seg,test7_261222_low_light_007,low_light,NOTE_012,Review,Review,True
+YOLO11m-seg,test7_261222_low_light_007,low_light,NOTE_013,Done,Done,True
+YOLO11m-seg,test7_261222_low_light_007,low_light,NOTE_014,Done,Done,True
+YOLO11m-seg,test7_261222_low_light_007,low_light,NOTE_015,Done,Done,True
+YOLO11m-seg,test7_261222_low_light_007,low_light,NOTE_016,Done,Done,True
+YOLO11m-seg,test7_261222_low_light_007,low_light,NOTE_017,Done,Done,True
+YOLO11m-seg,test7_261222_low_light_007,low_light,NOTE_018,Done,Done,True
+YOLO11m-seg,test7_261222_low_light_007,low_light,NOTE_019,Done,Done,True
+YOLO11m-seg,test7_261222_low_light_007,low_light,NOTE_020,Done,Done,True
+GT mask,test8_261223_low_light_008,low_light,NOTE_001,Backlog,Backlog,True
+GT mask,test8_261223_low_light_008,low_light,NOTE_002,Backlog,Backlog,True
+GT mask,test8_261223_low_light_008,low_light,NOTE_003,Backlog,Backlog,True
+GT mask,test8_261223_low_light_008,low_light,NOTE_004,Todo,Todo,True
+GT mask,test8_261223_low_light_008,low_light,NOTE_005,Todo,Todo,True
+GT mask,test8_261223_low_light_008,low_light,NOTE_006,Doing,Doing,True
+GT mask,test8_261223_low_light_008,low_light,NOTE_007,Review,Review,True
+GT mask,test8_261223_low_light_008,low_light,NOTE_008,Review,Review,True
+GT mask,test8_261223_low_light_008,low_light,NOTE_009,Review,Review,True
+GT mask,test8_261223_low_light_008,low_light,NOTE_010,Review,Review,True
+GT mask,test8_261223_low_light_008,low_light,NOTE_011,Done,Done,True
+GT mask,test8_261223_low_light_008,low_light,NOTE_012,Done,Done,True
+GT mask,test8_261223_low_light_008,low_light,NOTE_013,Done,Done,True
+GT mask,test8_261223_low_light_008,low_light,NOTE_014,Done,Done,True
+GT mask,test8_261223_low_light_008,low_light,NOTE_015,Done,Done,True
+GT mask,test8_261223_low_light_008,low_light,NOTE_016,Done,Done,True
+GT mask,test8_261223_low_light_008,low_light,NOTE_017,Done,Done,True
+GT mask,test8_261223_low_light_008,low_light,NOTE_018,Done,Done,True
+GT mask,test8_261223_low_light_008,low_light,NOTE_019,Done,Done,True
+GT mask,test8_261223_low_light_008,low_light,NOTE_020,Done,Done,True
+GDINO+SAM2,test8_261223_low_light_008,low_light,NOTE_001,Backlog,Backlog,True
+GDINO+SAM2,test8_261223_low_light_008,low_light,NOTE_002,Backlog,Backlog,True
+GDINO+SAM2,test8_261223_low_light_008,low_light,NOTE_003,Backlog,Backlog,True
+GDINO+SAM2,test8_261223_low_light_008,low_light,NOTE_004,Todo,Todo,True
+GDINO+SAM2,test8_261223_low_light_008,low_light,NOTE_005,Todo,Todo,True
+GDINO+SAM2,test8_261223_low_light_008,low_light,NOTE_006,Doing,Doing,True
+GDINO+SAM2,test8_261223_low_light_008,low_light,NOTE_007,Review,Review,True
+GDINO+SAM2,test8_261223_low_light_008,low_light,NOTE_008,Review,Review,True
+GDINO+SAM2,test8_261223_low_light_008,low_light,NOTE_009,Review,Review,True
+GDINO+SAM2,test8_261223_low_light_008,low_light,NOTE_010,Review,Review,True
+GDINO+SAM2,test8_261223_low_light_008,low_light,NOTE_011,Done,Done,True
+GDINO+SAM2,test8_261223_low_light_008,low_light,NOTE_012,Done,Done,True
+GDINO+SAM2,test8_261223_low_light_008,low_light,NOTE_013,Done,Done,True
+GDINO+SAM2,test8_261223_low_light_008,low_light,NOTE_014,Done,Done,True
+GDINO+SAM2,test8_261223_low_light_008,low_light,NOTE_015,Done,Done,True
+GDINO+SAM2,test8_261223_low_light_008,low_light,NOTE_016,Done,Done,True
+GDINO+SAM2,test8_261223_low_light_008,low_light,NOTE_017,Done,Done,True
+GDINO+SAM2,test8_261223_low_light_008,low_light,NOTE_018,Done,Done,True
+GDINO+SAM2,test8_261223_low_light_008,low_light,NOTE_019,Done,Done,True
+GDINO+SAM2,test8_261223_low_light_008,low_light,NOTE_020,Done,Done,True
+Mask R-CNN,test8_261223_low_light_008,low_light,NOTE_001,Backlog,Backlog,True
+Mask R-CNN,test8_261223_low_light_008,low_light,NOTE_002,Backlog,Backlog,True
+Mask R-CNN,test8_261223_low_light_008,low_light,NOTE_003,Backlog,Backlog,True
+Mask R-CNN,test8_261223_low_light_008,low_light,NOTE_004,Todo,Todo,True
+Mask R-CNN,test8_261223_low_light_008,low_light,NOTE_005,Todo,Todo,True
+Mask R-CNN,test8_261223_low_light_008,low_light,NOTE_006,Doing,Doing,True
+Mask R-CNN,test8_261223_low_light_008,low_light,NOTE_007,Review,Review,True
+Mask R-CNN,test8_261223_low_light_008,low_light,NOTE_008,Review,Review,True
+Mask R-CNN,test8_261223_low_light_008,low_light,NOTE_009,Review,Review,True
+Mask R-CNN,test8_261223_low_light_008,low_light,NOTE_010,Review,Review,True
+Mask R-CNN,test8_261223_low_light_008,low_light,NOTE_011,Done,Done,True
+Mask R-CNN,test8_261223_low_light_008,low_light,NOTE_012,Done,Done,True
+Mask R-CNN,test8_261223_low_light_008,low_light,NOTE_013,Done,Done,True
+Mask R-CNN,test8_261223_low_light_008,low_light,NOTE_014,Done,Done,True
+Mask R-CNN,test8_261223_low_light_008,low_light,NOTE_015,Done,Done,True
+Mask R-CNN,test8_261223_low_light_008,low_light,NOTE_016,Done,Done,True
+Mask R-CNN,test8_261223_low_light_008,low_light,NOTE_017,Done,Done,True
+Mask R-CNN,test8_261223_low_light_008,low_light,NOTE_018,Done,Done,True
+Mask R-CNN,test8_261223_low_light_008,low_light,NOTE_019,Done,Done,True
+Mask R-CNN,test8_261223_low_light_008,low_light,NOTE_020,Done,Done,True
+YOLO11m-seg,test8_261223_low_light_008,low_light,NOTE_001,Backlog,Backlog,True
+YOLO11m-seg,test8_261223_low_light_008,low_light,NOTE_002,Backlog,Backlog,True
+YOLO11m-seg,test8_261223_low_light_008,low_light,NOTE_003,Backlog,Backlog,True
+YOLO11m-seg,test8_261223_low_light_008,low_light,NOTE_004,Todo,Todo,True
+YOLO11m-seg,test8_261223_low_light_008,low_light,NOTE_005,Todo,Todo,True
+YOLO11m-seg,test8_261223_low_light_008,low_light,NOTE_006,Doing,Doing,True
+YOLO11m-seg,test8_261223_low_light_008,low_light,NOTE_007,Review,Review,True
+YOLO11m-seg,test8_261223_low_light_008,low_light,NOTE_008,Review,Review,True
+YOLO11m-seg,test8_261223_low_light_008,low_light,NOTE_009,Review,Review,True
+YOLO11m-seg,test8_261223_low_light_008,low_light,NOTE_010,Review,Review,True
+YOLO11m-seg,test8_261223_low_light_008,low_light,NOTE_011,Done,Done,True
+YOLO11m-seg,test8_261223_low_light_008,low_light,NOTE_012,Done,Done,True
+YOLO11m-seg,test8_261223_low_light_008,low_light,NOTE_013,Done,Done,True
+YOLO11m-seg,test8_261223_low_light_008,low_light,NOTE_014,Done,Done,True
+YOLO11m-seg,test8_261223_low_light_008,low_light,NOTE_015,Done,Done,True
+YOLO11m-seg,test8_261223_low_light_008,low_light,NOTE_016,Done,Done,True
+YOLO11m-seg,test8_261223_low_light_008,low_light,NOTE_017,Done,Done,True
+YOLO11m-seg,test8_261223_low_light_008,low_light,NOTE_018,Done,Done,True
+YOLO11m-seg,test8_261223_low_light_008,low_light,NOTE_019,Done,Done,True
+YOLO11m-seg,test8_261223_low_light_008,low_light,NOTE_020,Done,Done,True
+GT mask,test8_261223_normal_008,normal,NOTE_001,Backlog,Backlog,True
+GT mask,test8_261223_normal_008,normal,NOTE_002,Backlog,Backlog,True
+GT mask,test8_261223_normal_008,normal,NOTE_003,Backlog,Backlog,True
+GT mask,test8_261223_normal_008,normal,NOTE_004,Todo,Todo,True
+GT mask,test8_261223_normal_008,normal,NOTE_005,Todo,Todo,True
+GT mask,test8_261223_normal_008,normal,NOTE_006,Doing,Doing,True
+GT mask,test8_261223_normal_008,normal,NOTE_007,Review,Review,True
+GT mask,test8_261223_normal_008,normal,NOTE_008,Review,Review,True
+GT mask,test8_261223_normal_008,normal,NOTE_009,Review,Review,True
+GT mask,test8_261223_normal_008,normal,NOTE_010,Review,Review,True
+GT mask,test8_261223_normal_008,normal,NOTE_011,Done,Done,True
+GT mask,test8_261223_normal_008,normal,NOTE_012,Done,Done,True
+GT mask,test8_261223_normal_008,normal,NOTE_013,Done,Done,True
+GT mask,test8_261223_normal_008,normal,NOTE_014,Done,Done,True
+GT mask,test8_261223_normal_008,normal,NOTE_015,Done,Done,True
+GT mask,test8_261223_normal_008,normal,NOTE_016,Done,Done,True
+GT mask,test8_261223_normal_008,normal,NOTE_017,Done,Done,True
+GT mask,test8_261223_normal_008,normal,NOTE_018,Done,Done,True
+GT mask,test8_261223_normal_008,normal,NOTE_019,Done,Done,True
+GT mask,test8_261223_normal_008,normal,NOTE_020,Done,Done,True
+GDINO+SAM2,test8_261223_normal_008,normal,NOTE_001,Backlog,Backlog,True
+GDINO+SAM2,test8_261223_normal_008,normal,NOTE_002,Backlog,Backlog,True
+GDINO+SAM2,test8_261223_normal_008,normal,NOTE_003,Backlog,Backlog,True
+GDINO+SAM2,test8_261223_normal_008,normal,NOTE_004,Todo,Todo,True
+GDINO+SAM2,test8_261223_normal_008,normal,NOTE_005,Todo,Todo,True
+GDINO+SAM2,test8_261223_normal_008,normal,NOTE_006,Doing,Doing,True
+GDINO+SAM2,test8_261223_normal_008,normal,NOTE_007,Review,Review,True
+GDINO+SAM2,test8_261223_normal_008,normal,NOTE_008,Review,Review,True
+GDINO+SAM2,test8_261223_normal_008,normal,NOTE_009,Review,Review,True
+GDINO+SAM2,test8_261223_normal_008,normal,NOTE_010,Review,Review,True
+GDINO+SAM2,test8_261223_normal_008,normal,NOTE_011,Done,Done,True
+GDINO+SAM2,test8_261223_normal_008,normal,NOTE_012,Done,Done,True
+GDINO+SAM2,test8_261223_normal_008,normal,NOTE_013,Done,Done,True
+GDINO+SAM2,test8_261223_normal_008,normal,NOTE_014,Done,Done,True
+GDINO+SAM2,test8_261223_normal_008,normal,NOTE_015,Done,Done,True
+GDINO+SAM2,test8_261223_normal_008,normal,NOTE_016,Done,Done,True
+GDINO+SAM2,test8_261223_normal_008,normal,NOTE_017,Done,Done,True
+GDINO+SAM2,test8_261223_normal_008,normal,NOTE_018,Done,Done,True
+GDINO+SAM2,test8_261223_normal_008,normal,NOTE_019,Done,Done,True
+GDINO+SAM2,test8_261223_normal_008,normal,NOTE_020,Done,Done,True
+Mask R-CNN,test8_261223_normal_008,normal,NOTE_001,Backlog,Backlog,True
+Mask R-CNN,test8_261223_normal_008,normal,NOTE_002,Backlog,Backlog,True
+Mask R-CNN,test8_261223_normal_008,normal,NOTE_003,Backlog,Backlog,True
+Mask R-CNN,test8_261223_normal_008,normal,NOTE_004,Todo,Todo,True
+Mask R-CNN,test8_261223_normal_008,normal,NOTE_005,Todo,Todo,True
+Mask R-CNN,test8_261223_normal_008,normal,NOTE_006,Doing,Doing,True
+Mask R-CNN,test8_261223_normal_008,normal,NOTE_007,Review,Review,True
+Mask R-CNN,test8_261223_normal_008,normal,NOTE_008,Review,Review,True
+Mask R-CNN,test8_261223_normal_008,normal,NOTE_009,Review,Review,True
+Mask R-CNN,test8_261223_normal_008,normal,NOTE_010,Review,Review,True
+Mask R-CNN,test8_261223_normal_008,normal,NOTE_011,Done,Done,True
+Mask R-CNN,test8_261223_normal_008,normal,NOTE_012,Done,Done,True
+Mask R-CNN,test8_261223_normal_008,normal,NOTE_013,Done,Done,True
+Mask R-CNN,test8_261223_normal_008,normal,NOTE_014,Done,Done,True
+Mask R-CNN,test8_261223_normal_008,normal,NOTE_015,Done,Done,True
+Mask R-CNN,test8_261223_normal_008,normal,NOTE_016,Done,Done,True
+Mask R-CNN,test8_261223_normal_008,normal,NOTE_017,Done,Done,True
+Mask R-CNN,test8_261223_normal_008,normal,NOTE_018,Done,Done,True
+Mask R-CNN,test8_261223_normal_008,normal,NOTE_019,Done,Done,True
+Mask R-CNN,test8_261223_normal_008,normal,NOTE_020,Done,Done,True
+YOLO11m-seg,test8_261223_normal_008,normal,NOTE_001,Backlog,Backlog,True
+YOLO11m-seg,test8_261223_normal_008,normal,NOTE_002,Backlog,Backlog,True
+YOLO11m-seg,test8_261223_normal_008,normal,NOTE_003,Backlog,Backlog,True
+YOLO11m-seg,test8_261223_normal_008,normal,NOTE_004,Todo,Todo,True
+YOLO11m-seg,test8_261223_normal_008,normal,NOTE_005,Todo,Todo,True
+YOLO11m-seg,test8_261223_normal_008,normal,NOTE_006,Doing,Doing,True
+YOLO11m-seg,test8_261223_normal_008,normal,NOTE_007,Review,Review,True
+YOLO11m-seg,test8_261223_normal_008,normal,NOTE_008,Review,Review,True
+YOLO11m-seg,test8_261223_normal_008,normal,NOTE_009,Review,Review,True
+YOLO11m-seg,test8_261223_normal_008,normal,NOTE_010,Review,Review,True
+YOLO11m-seg,test8_261223_normal_008,normal,NOTE_011,Done,Done,True
+YOLO11m-seg,test8_261223_normal_008,normal,NOTE_012,Done,Done,True
+YOLO11m-seg,test8_261223_normal_008,normal,NOTE_013,Done,Done,True
+YOLO11m-seg,test8_261223_normal_008,normal,NOTE_014,Done,Done,True
+YOLO11m-seg,test8_261223_normal_008,normal,NOTE_015,Done,Done,True
+YOLO11m-seg,test8_261223_normal_008,normal,NOTE_016,Done,Done,True
+YOLO11m-seg,test8_261223_normal_008,normal,NOTE_017,Done,Done,True
+YOLO11m-seg,test8_261223_normal_008,normal,NOTE_018,Done,Done,True
+YOLO11m-seg,test8_261223_normal_008,normal,NOTE_019,Done,Done,True
+YOLO11m-seg,test8_261223_normal_008,normal,NOTE_020,Done,Done,True
+GT mask,test9_261224_low_light_009,low_light,NOTE_001,Backlog,Backlog,True
+GT mask,test9_261224_low_light_009,low_light,NOTE_002,Backlog,Backlog,True
+GT mask,test9_261224_low_light_009,low_light,NOTE_003,Todo,Todo,True
+GT mask,test9_261224_low_light_009,low_light,NOTE_004,Doing,Doing,True
+GT mask,test9_261224_low_light_009,low_light,NOTE_005,Doing,Doing,True
+GT mask,test9_261224_low_light_009,low_light,NOTE_006,Review,Review,True
+GT mask,test9_261224_low_light_009,low_light,NOTE_007,Review,Review,True
+GT mask,test9_261224_low_light_009,low_light,NOTE_008,Review,Review,True
+GT mask,test9_261224_low_light_009,low_light,NOTE_009,Review,Review,True
+GT mask,test9_261224_low_light_009,low_light,NOTE_010,Done,Done,True
+GT mask,test9_261224_low_light_009,low_light,NOTE_011,Done,Done,True
+GT mask,test9_261224_low_light_009,low_light,NOTE_012,Done,Done,True
+GT mask,test9_261224_low_light_009,low_light,NOTE_013,Done,Done,True
+GT mask,test9_261224_low_light_009,low_light,NOTE_014,Done,Done,True
+GT mask,test9_261224_low_light_009,low_light,NOTE_015,Done,Done,True
+GT mask,test9_261224_low_light_009,low_light,NOTE_016,Done,Done,True
+GT mask,test9_261224_low_light_009,low_light,NOTE_017,Done,Done,True
+GT mask,test9_261224_low_light_009,low_light,NOTE_018,Done,Done,True
+GT mask,test9_261224_low_light_009,low_light,NOTE_019,Done,Done,True
+GT mask,test9_261224_low_light_009,low_light,NOTE_020,Done,Done,True
+GDINO+SAM2,test9_261224_low_light_009,low_light,NOTE_001,Backlog,Backlog,True
+GDINO+SAM2,test9_261224_low_light_009,low_light,NOTE_002,Backlog,Backlog,True
+GDINO+SAM2,test9_261224_low_light_009,low_light,NOTE_003,Todo,Todo,True
+GDINO+SAM2,test9_261224_low_light_009,low_light,NOTE_004,Doing,Doing,True
+GDINO+SAM2,test9_261224_low_light_009,low_light,NOTE_005,Doing,Doing,True
+GDINO+SAM2,test9_261224_low_light_009,low_light,NOTE_006,Review,Review,True
+GDINO+SAM2,test9_261224_low_light_009,low_light,NOTE_007,Review,Review,True
+GDINO+SAM2,test9_261224_low_light_009,low_light,NOTE_008,Review,Review,True
+GDINO+SAM2,test9_261224_low_light_009,low_light,NOTE_009,Review,Review,True
+GDINO+SAM2,test9_261224_low_light_009,low_light,NOTE_010,Done,Done,True
+GDINO+SAM2,test9_261224_low_light_009,low_light,NOTE_011,Done,Done,True
+GDINO+SAM2,test9_261224_low_light_009,low_light,NOTE_012,Done,Done,True
+GDINO+SAM2,test9_261224_low_light_009,low_light,NOTE_013,Done,Done,True
+GDINO+SAM2,test9_261224_low_light_009,low_light,NOTE_014,Done,Done,True
+GDINO+SAM2,test9_261224_low_light_009,low_light,NOTE_015,Done,Done,True
+GDINO+SAM2,test9_261224_low_light_009,low_light,NOTE_016,Done,Done,True
+GDINO+SAM2,test9_261224_low_light_009,low_light,NOTE_017,Done,Done,True
+GDINO+SAM2,test9_261224_low_light_009,low_light,NOTE_018,Done,Done,True
+GDINO+SAM2,test9_261224_low_light_009,low_light,NOTE_019,Done,Done,True
+GDINO+SAM2,test9_261224_low_light_009,low_light,NOTE_020,Done,Done,True
+Mask R-CNN,test9_261224_low_light_009,low_light,NOTE_001,Backlog,Backlog,True
+Mask R-CNN,test9_261224_low_light_009,low_light,NOTE_002,Backlog,Backlog,True
+Mask R-CNN,test9_261224_low_light_009,low_light,NOTE_003,Todo,Todo,True
+Mask R-CNN,test9_261224_low_light_009,low_light,NOTE_004,Doing,Doing,True
+Mask R-CNN,test9_261224_low_light_009,low_light,NOTE_005,Doing,Doing,True
+Mask R-CNN,test9_261224_low_light_009,low_light,NOTE_006,Review,Review,True
+Mask R-CNN,test9_261224_low_light_009,low_light,NOTE_007,Review,Review,True
+Mask R-CNN,test9_261224_low_light_009,low_light,NOTE_008,Review,Review,True
+Mask R-CNN,test9_261224_low_light_009,low_light,NOTE_009,Review,Review,True
+Mask R-CNN,test9_261224_low_light_009,low_light,NOTE_010,Done,Done,True
+Mask R-CNN,test9_261224_low_light_009,low_light,NOTE_011,Done,Done,True
+Mask R-CNN,test9_261224_low_light_009,low_light,NOTE_012,Done,Done,True
+Mask R-CNN,test9_261224_low_light_009,low_light,NOTE_013,Done,Done,True
+Mask R-CNN,test9_261224_low_light_009,low_light,NOTE_014,Done,Done,True
+Mask R-CNN,test9_261224_low_light_009,low_light,NOTE_015,Done,Done,True
+Mask R-CNN,test9_261224_low_light_009,low_light,NOTE_016,Done,Done,True
+Mask R-CNN,test9_261224_low_light_009,low_light,NOTE_017,Done,Done,True
+Mask R-CNN,test9_261224_low_light_009,low_light,NOTE_018,Done,Done,True
+Mask R-CNN,test9_261224_low_light_009,low_light,NOTE_019,Done,Done,True
+Mask R-CNN,test9_261224_low_light_009,low_light,NOTE_020,Done,Done,True
+YOLO11m-seg,test9_261224_low_light_009,low_light,NOTE_001,Backlog,Backlog,True
+YOLO11m-seg,test9_261224_low_light_009,low_light,NOTE_002,Backlog,Backlog,True
+YOLO11m-seg,test9_261224_low_light_009,low_light,NOTE_003,Todo,Todo,True
+YOLO11m-seg,test9_261224_low_light_009,low_light,NOTE_004,Doing,Doing,True
+YOLO11m-seg,test9_261224_low_light_009,low_light,NOTE_005,Doing,Doing,True
+YOLO11m-seg,test9_261224_low_light_009,low_light,NOTE_006,Review,Review,True
+YOLO11m-seg,test9_261224_low_light_009,low_light,NOTE_007,Review,Review,True
+YOLO11m-seg,test9_261224_low_light_009,low_light,NOTE_008,Review,Review,True
+YOLO11m-seg,test9_261224_low_light_009,low_light,NOTE_009,Review,Review,True
+YOLO11m-seg,test9_261224_low_light_009,low_light,NOTE_010,Done,Done,True
+YOLO11m-seg,test9_261224_low_light_009,low_light,NOTE_011,Done,Done,True
+YOLO11m-seg,test9_261224_low_light_009,low_light,NOTE_012,Done,Done,True
+YOLO11m-seg,test9_261224_low_light_009,low_light,NOTE_013,Done,Done,True
+YOLO11m-seg,test9_261224_low_light_009,low_light,NOTE_014,Done,Done,True
+YOLO11m-seg,test9_261224_low_light_009,low_light,NOTE_015,Done,Done,True
+YOLO11m-seg,test9_261224_low_light_009,low_light,NOTE_016,Done,Done,True
+YOLO11m-seg,test9_261224_low_light_009,low_light,NOTE_017,Done,Done,True
+YOLO11m-seg,test9_261224_low_light_009,low_light,NOTE_018,Done,Done,True
+YOLO11m-seg,test9_261224_low_light_009,low_light,NOTE_019,Done,Done,True
+YOLO11m-seg,test9_261224_low_light_009,low_light,NOTE_020,Done,Done,True

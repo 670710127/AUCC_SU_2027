@@ -1,0 +1,43 @@
+{
+ "variants": "note:280,note:140,grid6:560,grid20:1120,note:560",
+ "tile": 448,
+ "ocr": {
+  "engine": "gemma4",
+  "backend": "transformers",
+  "model": "google/gemma-4-31B-it",
+  "quant": "4bit",
+  "soft_tokens": 560,
+  "max_tokens": 128,
+  "min_long_side": 896,
+  "prompt": "อ่านข้อความที่เขียนด้วยลายมือบนกระดาษโน้ตในภาพนี้ ตอบเฉพาะข้อความตามที่เขียนจริงทุกตัวอักษร (ไทยและ/หรืออังกฤษ) ขึ้นบรรทัดใหม่ตามในภาพ ห้ามแปล ห้ามแก้คำ ห้ามอธิบาย ถ้าไม่มีข้อความให้ตอบว่างเปล่า",
+  "same_as": "E2 ocr_bench_v1 (gemma4-31b-4bit)"
+ },
+ "grid_prompt": "ภาพนี้มีกระดาษโน้ตหลายใบ แต่ละใบมีหมายเลขสีแดงอยู่ด้านบน อ่านข้อความที่เขียนด้วยลายมือบนโน้ตแต่ละใบ ตอบเป็น JSON array เท่านั้น เช่น [{\"id\": 1, \"text\": \"ข้อความ\"}] ให้ครบทุกหมายเลข ข้อความต้องตรงตามที่เขียนจริงทุกตัวอักษร (ไทยและ/หรืออังกฤษ) ห้ามแปล ห้ามแก้คำ ห้ามอธิบาย ถ้าโน้ตไม่มีข้อความให้ใส่ข้อความว่าง",
+ "images": [
+  "test10_261225_normal_010",
+  "test11_261226_bright_011",
+  "test11_261226_low_light_011",
+  "test11_261226_normal_011",
+  "test1213_261228_bright_01213",
+  "test1213_261228_low_light_01213",
+  "test14_261229_bright_014",
+  "test14_261229_low_light_014",
+  "test14_261229_normal_014",
+  "test1_261216_bright_001",
+  "test2_261217_bright_002",
+  "test2_261217_low_light_002",
+  "test3_261218_bright_003",
+  "test4_261219_normal_004",
+  "test5_261220_bright_005",
+  "test5_261220_low_light_005",
+  "test5_261220_normal_005",
+  "test6_261221_normal_006",
+  "test7_261222_bright_007",
+  "test7_261222_low_light_007",
+  "test8_261223_low_light_008",
+  "test8_261223_normal_008",
+  "test9_261224_low_light_009"
+ ],
+ "seg_conf": 0.9268,
+ "weights": "/content/aucc/final/seg/weights/best.pth"
+}
