@@ -28,7 +28,9 @@ experiment; it contains no personal or project data.
 | `paper/results/` | Raw outputs behind every number in the paper (per-note CSVs, tables, configs) |
 | `config/threshold.json` | Threshold selection record (chosen on `data/val_real`, never on test) |
 | `data/test_real/` | Real test set: 23 board photos, 461 notes, 3 lighting conditions |
-| `data/test_synth_cond/` | Synthetic test set: 60 images, 929 notes, 6 conditions |
+| `data/test_synth_cond/` | Synthetic test set: 60 images, 929 notes, 6 conditions (built from the warna seed notes, see *Third-party data*) |
+| `data/final/train/` | 42 seed sticky-note photos + polygon labels from the third-party [warna](https://universe.roboflow.com/cybersecurity-7fbyz/warna-ur1dj-5ibkv) dataset (CC BY 4.0) |
+| `data/final/train_recolor/` | 210 recoloured versions of those 42 photos (modified, CC BY 4.0) |
 | `data/val_real/` | Real validation set: 11 photos (used only to choose the threshold) |
 | `data/boards/` | Empty board photos + column polygons used by the synthetic generator |
 | `data/fonts/` | Thai handwriting fonts (SIL OFL 1.1, see `data/fonts/OFL.txt`) |
@@ -115,16 +117,36 @@ Notes:
 1. Generate the synthetic training set:
    `python scripts/data_pipeline/prepare_experiment.py` → `data/final/`.
    This needs a folder of seed sticky-note photos with polygon labels in
-   `data/original/train/{images,labels}` (YOLO-seg format). The seed set used
-   in the paper comes from a third-party sticky-note dataset and is not
-   redistributed here.
+   `data/original/train/{images,labels}` (YOLO-seg format). The 42 seed photos
+   used in the paper are included in `data/final/train/` (from the warna
+   dataset, see *Third-party data*); copy them to `data/original/train/` to
+   regenerate. The 400 synthetic training boards are not in the repository;
+   the generator recreates them.
 2. Zip `data/final`, upload to Google Drive and run
    `train/train_maskrcnn_colab.ipynb` (and `train/train_yolo11s_colab.ipynb`).
 
 ## Licence
 
-Code: MIT (see `LICENSE`). Images and annotations in `data/` (except fonts): CC BY 4.0.
-Fonts in `data/fonts/`: SIL Open Font License 1.1.
+- **Code:** MIT (see `LICENSE`). The MIT licence covers the code only, not the images.
+- **Our own images and annotations** (`data/test_real/`, `data/val_real/`, `data/boards/`): CC BY 4.0.
+- **Third-party images** (`data/final/train/`, `data/final/train_recolor/`, `data/test_synth_cond/`): CC BY 4.0 from the original authors, see below.
+- **Fonts** in `data/fonts/`: SIL Open Font License 1.1 (`data/fonts/OFL.txt`).
+
+## Third-party data
+
+The 42 seed sticky-note photos and their polygon labels come from the
+**warna** dataset by the *CyberSecurity* workspace on Roboflow Universe:
+https://universe.roboflow.com/cybersecurity-7fbyz/warna-ur1dj-5ibkv ,
+licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+| Path | Relation to the original |
+|---|---|
+| `data/final/train/` | Original photos and labels, unchanged (file names as exported by Roboflow) |
+| `data/final/train_recolor/` | **Modified:** note colour changed (5 colours per photo) by the generator in `scripts/data_pipeline/` |
+| `data/test_synth_cond/` | **Modified:** notes cut from the photos, augmented and composited onto our own board photos by the generator in `scripts/data_pipeline/` |
+
+The original authors do not endorse this work. Redistribution of these files
+must keep this attribution and the CC BY 4.0 licence.
 
 ## Citation
 

@@ -19,3 +19,13 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---------------------------------------------------------------------------
+The MIT licence above applies to the source code only. It does not apply to
+the images and annotations in data/. See README.md, sections "Licence" and
+"Third-party data": data/final/train, data/final/train_recolor and
+data/test_synth_cond contain or are derived from the "warna" dataset
+(CyberSecurity, Roboflow Universe,
+https://universe.roboflow.com/cybersecurity-7fbyz/warna-ur1dj-5ibkv),
+licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+Fonts in data/fonts are under the SIL Open Font License 1.1.
